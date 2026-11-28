@@ -76,10 +76,23 @@ captured and audited, including failures.
 
 ## Progress can be real without completing a case
 
-The latest [Fuss audit](evidence/fuss-continuation-audit-20261128.json) adds 62
-complete trajectories, for 1,666 in total, while preserving every previous
-array. Its 395 complete branches pass all 2,370 comparisons. The full
-1,309-branch, eighteen-case replay still requires additional evidence.
+The [Fuss audit of all requested outputs](evidence/fuss-terminal-output-audit-20261128.json)
+adds 119 complete trajectories, for 1,785 in total, while preserving every
+previous array. Its 427 completed branches pass all 2,562 comparisons. All 32
+selected jobs are terminal and every output is audited, yet every partition
+still contains unfinished computations. The full 1,309-branch, eighteen-case
+plan requires 5,236 trajectories. Finishing a time-limited cloud job therefore
+does not mean that its assigned scientific computation has finished.
+
+The [five new Rohwer recovery outputs](evidence/rohwer-recovery-output-audit-20261128.json)
+contain 218 complete trajectories: 74 preserved from their parents and 144
+additions. The previously missing partition supplies 46 complete trajectories.
+The original 512-partition control selection and 123-case scope are retained.
+The [combined audit across both stages](evidence/rohwer-combined-audit-20261128.json)
+now verifies 8,766 complete trajectories and 2,018 terminal diagnostic outcomes,
+including retained disagreements and integration failures. It has no verification
+errors, but 9,656 required branch outcomes remain incomplete. The full case replay
+has therefore not run, and no case recovery is claimed.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited

@@ -36,11 +36,16 @@ scientific validation. This avoids maintaining conflicting copies of the same
 large status table in two files.
 
 The latest additions are the [complete François native-capture audit](docs/evidence/francois-native-capture-audit-20261128.json),
-[1,666 verified Fuss trajectories](docs/evidence/fuss-continuation-audit-20261128.json),
+[1,785 verified Fuss trajectories from all requested outputs](docs/evidence/fuss-terminal-output-audit-20261128.json),
 and [all five latest Vilar checkpoint outputs](docs/evidence/vilar-terminal-checkpoint-audit-20261128.json),
 including four newly audited attempts that add 2,088 samples.
-None adds a whole-model pass. The [validation guide](docs/kinetics-validation.md)
-explains their scientific value and limits. No local numerical worker was resumed.
+The [Rohwer recovery-output audit](docs/evidence/rohwer-recovery-output-audit-20261128.json)
+adds 144 complete trajectories while retaining 74 parent arrays. The [combined
+audit](docs/evidence/rohwer-combined-audit-20261128.json) verifies 8,766 trajectories
+across both stages; the full case replay remains incomplete. None adds a whole-model pass. The [validation guide](docs/kinetics-validation.md)
+explains their scientific value and limits. [Ciliberto’s recovered partition 43](docs/evidence/ciliberto-recovered-output43-audit-20261128.json)
+adds 108 verified trajectories and closes its missing-output gap; the full
+74-case replay remains open. No local numerical worker was resumed.
 
 ## Earlier evidence and execution history
 

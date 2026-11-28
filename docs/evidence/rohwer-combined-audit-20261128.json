@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-11-28T20:29:14.430452+00:00",
+  "source_revision": "988d39156ee4eb758f9a788d8b84c1e235143a39",
+  "model_id": "BIOMD0000000038",
+  "network": 35,
+  "status": "incomplete",
+  "required_branches": 11674,
+  "selected_cases": 123,
+  "audit_sha256": "f8e5ebf97f20909ea5e302427394ac4462a8b0e3f9a1e2b567e0f901ed189fed",
+  "scope_sha256": "f160378dcbccabbeaf0c2ab5a823ccc3aa2b5db29a3f7652e84b1a38d50bce99",
+  "branch_index_sha256": "6135246c2943ef02354042fe1e284dbf0c14a6dfdd37fd0e3209128b4a988075",
+  "source_descriptor_sha256": "dbe7ea94e6ef3cd62762af29788f63fc41ac35ea6d2bbecdf6be0785ec344022",
+  "audit_script_sha256": "de4c75fb571217aefdbcb18d534beb0640fa7ce0a681414b0d59391474f322e9",
+  "case_math_sha256": "0de4c611e96a63f08b737d18bbbd12771615910b2f0eb9a129821a71a7b84057",
+  "collector_sha256": {
+    "diagnostics": "65751ee00e66c30f9efed0cc6ee13091b356a2567f4eb3c4cb2383c6cf49c4de",
+    "controls": "a9b0de777196422c56e55ec95a0c57c956ebf520c7f7e587696632875b92d8fe"
+  },
+  "verified_arrays": 8766,
+  "complete_branch_outcomes": 2018,
+  "missing_or_incomplete_branches": 9656,
+  "complete_selected_control_inventory": false,
+  "stages": {
+    "diagnostics": {
+      "archive_partitions": 32,
+      "pending_partitions": 0,
+      "terminal_statuses": {
+        "confirmed": 427,
+        "mismatch": 36,
+        "incomplete": 68
+      },
+      "unfinished_statuses": {
+        "not_started": 138,
+        "interrupted": 81
+      },
+      "branch_records": 750,
+      "verified_arrays": 2235,
+      "complete_diagnostics": 531,
+      "comparisons": 3097,
+      "passing_comparisons": 2932
+    },
+    "controls": {
+      "archive_partitions": 240,
+      "pending_partitions": 272,
+      "terminal_statuses": {
+        "confirmed": 1401,
+        "mismatch": 48,
+        "incomplete": 38
+      },
+      "unfinished_statuses": {
+        "not_started": 3430,
+        "interrupted": 242,
+        "no_checkpoint": 1
+      },
+      "branch_records": 5160,
+      "verified_arrays": 6531,
+      "complete_diagnostics": 1487,
+      "comparisons": 9324,
+      "passing_comparisons": 9161
+    }
+  },
+  "new_later_arrays": 144,
+  "preserved_parent_arrays_in_five_new_outputs": 74,
+  "new_output_audit_sha256": "aeb1d375a648b5225f36408277fdc158ea5a1f4ce025eea6ddc4f449af89fd9c",
+  "recovered_selected_cases": 0,
+  "full_model_coverage_claimed": false,
+  "original_passing_cases_included": false,
+  "baseline_passed": null,
+  "cross_run_native_array_agreement_claimed": false,
+  "case_replay_performed": false,
+  "verification_errors": [],
+  "numerical_integrations_performed": 0
+}

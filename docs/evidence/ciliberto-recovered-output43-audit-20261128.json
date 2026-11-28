@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-28T20:30:26.178151+00:00",
+  "network": 28,
+  "model_id": "BIOMD0000000697",
+  "run_id": 45906265133,
+  "job_id": 140308609002,
+  "artifact_id": 15204762935,
+  "source_revision": "3eb1a191bd9531435cbd949680c1637ab3c9529c",
+  "archive_sha256": "sha256:e394c3223ea0f771ffefbfaf45189db9bdb35bf03529ac57067db2af94829ad0",
+  "original_archive_bytes": 2451266803,
+  "expanded_bytes": 2451202321,
+  "audit_sha256": "13b472523672cc4a2ae071efd9bfb6a88125ea56726860b3a48d291ddd116eb2",
+  "binding_sha256": "b68ea8428bdbf117f217cc9f2b77e144b6cc4ef2f64d3d79233963469dd3258e",
+  "original_missing_job_id": 135288259512,
+  "unchanged_original_selections": 255,
+  "full_selected_partitions": 256,
+  "required_later_control_branches": 6859,
+  "required_full_case_branches": 7334,
+  "required_cases": 74,
+  "complete_partition_diagnostics": true,
+  "selected_branches": 27,
+  "terminal_diagnostics": 27,
+  "verified_arrays": 108,
+  "branch_statuses": {
+    "confirmed": 27
+  },
+  "comparisons": 162,
+  "passing_comparisons": 162,
+  "collection_errors": [],
+  "numerical_integrations_performed": 0,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}

@@ -1,0 +1,142 @@
+{
+  "checked_at": "2026-11-28T20:03:28.382892+00:00",
+  "model_id": "BIOMD0000000038",
+  "network": 35,
+  "stage": "later_controls",
+  "source_revision": "762d8812b516c10e90892a230a0baee3423988b6",
+  "independent_new_output_audit_sha256": "aeb1d375a648b5225f36408277fdc158ea5a1f4ce025eea6ddc4f449af89fd9c",
+  "prior_full_later_audit_sha256": "35f5bed76f53817be66560da89848d8c092643d6f040764e309aeac356631d8f",
+  "full_selected_partitions": 512,
+  "required_later_control_branches": 10924,
+  "required_full_case_branches": 11674,
+  "required_cases": 123,
+  "audited_output_indices": [
+    0,
+    1,
+    2,
+    23,
+    44
+  ],
+  "original_output_archives": 5,
+  "original_output_bytes": 645655281,
+  "verified_arrays_in_five_outputs": 218,
+  "parent_arrays_preserved": 74,
+  "new_verified_arrays": 144,
+  "terminal_diagnostics_in_five_outputs": 49,
+  "new_terminal_diagnostics": 33,
+  "partitions": [
+    {
+      "index": 0,
+      "run_id": 45910304847,
+      "job_id": 140350466110,
+      "artifact_id": 15214270836,
+      "archive_sha256": "sha256:bea8d5366e395407bdbf9afbfa68fe6fca0a311493a6a2b1afbf1a763cac84e4",
+      "archive_bytes": 84224992,
+      "verified_arrays": 47,
+      "parent_arrays_preserved": 26,
+      "new_arrays": 21,
+      "terminal_diagnostics": 11,
+      "parent_terminal_diagnostics_preserved": 6,
+      "terminal_status_counts": {
+        "confirmed": 10,
+        "incomplete": 1
+      },
+      "unfinished_status_counts": {
+        "interrupted": 2,
+        "not_started": 9
+      }
+    },
+    {
+      "index": 1,
+      "run_id": 45910304847,
+      "job_id": 140350466159,
+      "artifact_id": 15229992115,
+      "archive_sha256": "sha256:20f2cdcab2ff5df5a0806daa13db483985392cb36716c930f83af304fc030e3b",
+      "archive_bytes": 183159051,
+      "verified_arrays": 50,
+      "parent_arrays_preserved": 19,
+      "new_arrays": 31,
+      "terminal_diagnostics": 11,
+      "parent_terminal_diagnostics_preserved": 4,
+      "terminal_status_counts": {
+        "confirmed": 11
+      },
+      "unfinished_status_counts": {
+        "interrupted": 2,
+        "not_started": 9
+      }
+    },
+    {
+      "index": 2,
+      "run_id": 45910304847,
+      "job_id": 140350466137,
+      "artifact_id": 15239125931,
+      "archive_sha256": "sha256:c3ff67e9da8f65fbe8bed85920f3a52924a3864883e8de327150433948e6c3ea",
+      "archive_bytes": 88067291,
+      "verified_arrays": 22,
+      "parent_arrays_preserved": 19,
+      "new_arrays": 3,
+      "terminal_diagnostics": 4,
+      "parent_terminal_diagnostics_preserved": 4,
+      "terminal_status_counts": {
+        "confirmed": 4
+      },
+      "unfinished_status_counts": {
+        "interrupted": 2,
+        "not_started": 16
+      }
+    },
+    {
+      "index": 23,
+      "run_id": 45907634050,
+      "job_id": 140374741197,
+      "artifact_id": 15215552361,
+      "archive_sha256": "sha256:b085c6da46aea797f6b1f1a960352bb6c023bcdc3eb13285175f39fc248febed",
+      "archive_bytes": 126875015,
+      "verified_arrays": 46,
+      "parent_arrays_preserved": 0,
+      "new_arrays": 46,
+      "terminal_diagnostics": 11,
+      "parent_terminal_diagnostics_preserved": 0,
+      "terminal_status_counts": {
+        "confirmed": 10,
+        "incomplete": 1
+      },
+      "unfinished_status_counts": {
+        "interrupted": 1,
+        "not_started": 10
+      }
+    },
+    {
+      "index": 44,
+      "run_id": 45910304847,
+      "job_id": 140350466125,
+      "artifact_id": 15229122783,
+      "archive_sha256": "sha256:cbd468c6029a1368f2c30db5e618ab6f5f34aa3cb22a8f058c232547bd7dd6b6",
+      "archive_bytes": 163328932,
+      "verified_arrays": 53,
+      "parent_arrays_preserved": 10,
+      "new_arrays": 43,
+      "terminal_diagnostics": 12,
+      "parent_terminal_diagnostics_preserved": 2,
+      "terminal_status_counts": {
+        "confirmed": 11,
+        "mismatch": 1
+      },
+      "unfinished_status_counts": {
+        "interrupted": 2,
+        "not_started": 8
+      }
+    }
+  ],
+  "previously_missing_partition23_archive_recovered": true,
+  "all_earlier_terminal_diagnostics_in_replaced_partitions_unchanged": true,
+  "combined_full_scope_audit_status": "running",
+  "collection_errors": [],
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "numerical_integrations_performed": 0,
+  "workflows_dispatched": 0,
+  "goal_complete": false,
+  "local_summary_sha256": "8ecb5cd7ad912eb6bb0210672d2b5cb2d050b00afdf980b83290cea3631cac56"
+}
