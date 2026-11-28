@@ -92,11 +92,22 @@ The [combined audit across both stages](evidence/rohwer-combined-audit-20261128.
 now verifies 8,766 complete trajectories and 2,018 terminal diagnostic outcomes,
 including retained disagreements and integration failures. It has no verification
 errors, but 9,656 required branch outcomes remain incomplete. The full case replay
-has therefore not run, and no case recovery is claimed. A [later first-stage
-audit](evidence/rohwer-generation3-four-output-audit-20261128.json) adds 53
-complete trajectories and preserves all 2,235 earlier first-stage arrays. Its
-2,288-trajectory first-stage total is reported separately from the preceding
-combined snapshot; no additional full-case result is inferred from the sum.
+has therefore not run, and no case recovery is claimed. The [latest first-stage
+audit](evidence/rohwer-generation3-complete-output-audit-20261128.json) now checks
+all 32 generation-3 outputs. The last ten add 118 complete trajectories while
+preserving all 2,288 preceding arrays. Its 2,406-trajectory first-stage total is
+reported separately from the older combined snapshot, which predates the newest
+171 first-stage trajectories. The first stage retains 39 mismatches, 75 integration
+failures and 174 unfinished branches. No additional full-case result is inferred
+from these counts.
+
+Evidence preservation is another distinct milestone. [Ciliberto's 42 audited
+transfer receipts](evidence/ciliberto-receipt-audit-20261128.json) bind 102.6 GB of
+original ZIPs to their releases. [Fresh manifest downloads](evidence/ciliberto-fresh-manifest-verification-20261128.json)
+match the captured bytes, and current server metadata matches all 210 chunk
+sizes and checksums. Those checks establish the archive identities and the
+recorded transfer provenance. Independent reconstruction and numerical audit of
+the full archives are still required before adding scientific results.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited

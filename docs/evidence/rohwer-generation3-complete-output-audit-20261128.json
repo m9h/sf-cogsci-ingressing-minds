@@ -1,0 +1,433 @@
+{
+  "checked_at": "2026-11-28T21:25:20.982729+00:00",
+  "network": 35,
+  "model_id": "BIOMD0000000038",
+  "run_id": 45703326499,
+  "producer_revision": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+  "binding_sha256": "700ff6ac98c8caf12111527e508b6cc8a0f803a2068f2eaa3cf22c714960bb76",
+  "selection_sha256": "71b8f9685a16e392a090787327a2a340f62a04ff8b3d95c692bd4abb738b7575",
+  "previous_full_audit_summary_sha256": "1f89ac7cf27b57c49fe9384c059299bf559e64cdbff1c597a7116f9c775d7367",
+  "first_stage_inventory_sha256": "1db857ff49228338e145125da99005ab695830e7d58ed727e28ff313920f65aa",
+  "new_output_indices": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "new_output_stats": {
+    "partitions": 10,
+    "branches": 230,
+    "verified_arrays": 785,
+    "complete_terminal_diagnostics": 189,
+    "branch_status_counts": {
+      "confirmed": 149,
+      "mismatch": 18,
+      "incomplete": 22,
+      "interrupted": 23,
+      "not_started": 18
+    },
+    "terminal_status_counts": {
+      "confirmed": 149,
+      "mismatch": 18,
+      "incomplete": 22
+    },
+    "available_comparisons": 1101,
+    "passing_available_comparisons": 1033
+  },
+  "new_output_parent_arrays_preserved": 667,
+  "previous_complete_arrays_preserved": 2288,
+  "new_complete_arrays": 118,
+  "latest_available_full_first_stage": {
+    "partitions": 32,
+    "branches": 750,
+    "verified_arrays": 2406,
+    "complete_terminal_diagnostics": 576,
+    "branch_status_counts": {
+      "interrupted": 82,
+      "confirmed": 462,
+      "incomplete": 75,
+      "not_started": 92,
+      "mismatch": 39
+    },
+    "terminal_status_counts": {
+      "confirmed": 462,
+      "incomplete": 75,
+      "mismatch": 39
+    },
+    "available_comparisons": 3339,
+    "passing_available_comparisons": 3162
+  },
+  "latest_available_registry": [
+    {
+      "index": 0,
+      "generation": 3,
+      "job_id": 139546687823,
+      "artifact_id": 15094552301,
+      "archive_sha256": "sha256:2eb6b212897b633ca963a1c404bac3e0f3f7a6e825729cf6c996a0674402b8b4",
+      "execution_sha256": "a0e8a1829a3ee717cde22990152f2a8a5bff5126b2bac13e78fcd3073792461e",
+      "verified_arrays": 65,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15094552301/evidence"
+    },
+    {
+      "index": 1,
+      "generation": 3,
+      "job_id": 139546687782,
+      "artifact_id": 15101987709,
+      "archive_sha256": "sha256:b948d46f52f402dabe9cdc3ff95b20f234588df10262779cf229d2eb98df55ea",
+      "execution_sha256": "0c57d10997d73cc8397e1d5a18ecacba61f0db49f942c46d94d153216a4a49df",
+      "verified_arrays": 84,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15101987709/evidence"
+    },
+    {
+      "index": 2,
+      "generation": 3,
+      "job_id": 139546687649,
+      "artifact_id": 15095403656,
+      "archive_sha256": "sha256:64ff61d9c929e7c14b2fed963526e59b385975f85b81b6cb957348403fc8fbe6",
+      "execution_sha256": "191c857b8bdd83cb1383256479f7e4629565bf65b24d396041653a3a03180d93",
+      "verified_arrays": 84,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15095403656/evidence"
+    },
+    {
+      "index": 3,
+      "generation": 3,
+      "job_id": 139546687828,
+      "artifact_id": 15096643912,
+      "archive_sha256": "sha256:f73164bfec1da643f59c5d012d1749399e27728a7c8fb1583fdb4d8ee5d8c7f8",
+      "execution_sha256": "c66f09b424e4a1b10b5cfe23fd2a0c74e8819904f05d05de66b389f50309f114",
+      "verified_arrays": 80,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15096643912/evidence"
+    },
+    {
+      "index": 4,
+      "generation": 3,
+      "job_id": 139546687617,
+      "artifact_id": 15089373003,
+      "archive_sha256": "sha256:ff21fe70b4ccb321f7110ab417cf84037c37fe8d292923a102fe77fa1cd3cea6",
+      "execution_sha256": "7b2efbb2e5f9ecf1bc2fb2f8c6af5a0ca08ef105dd044e730e3fc79e4550d291",
+      "verified_arrays": 74,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15089373003/evidence"
+    },
+    {
+      "index": 5,
+      "generation": 3,
+      "job_id": 139546687606,
+      "artifact_id": 15085590882,
+      "archive_sha256": "sha256:898e006548761c684e0ce464fada509c519a2ebde5c62698a67e16af75b3e235",
+      "execution_sha256": "5c10025fa66a26e668f21323758f8cb33007c32b85195d7bcaf61e96d64fe6a9",
+      "verified_arrays": 62,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15085590882/evidence"
+    },
+    {
+      "index": 6,
+      "generation": 3,
+      "job_id": 139546687684,
+      "artifact_id": 15086290257,
+      "archive_sha256": "sha256:a40eced114a26744f3eba452adbc663de28274ef659220dfc061b5e221612ad1",
+      "execution_sha256": "b8c7c4f8ce9ff59953688855772b00cf348ee46e81f5fd7eacfdb7a7e0412810",
+      "verified_arrays": 73,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15086290257/evidence"
+    },
+    {
+      "index": 7,
+      "generation": 3,
+      "job_id": 139546687666,
+      "artifact_id": 15089298656,
+      "archive_sha256": "sha256:33462e962fce593bec3cbcf504a24475a446ea566475c8a339e81da5cec67d78",
+      "execution_sha256": "00476211567223ba8e39ab0fa026ecf9a574b32e5a36dd898134d599c902a974",
+      "verified_arrays": 94,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15089298656/evidence"
+    },
+    {
+      "index": 8,
+      "generation": 3,
+      "job_id": 139546687710,
+      "artifact_id": 15127416725,
+      "archive_sha256": "sha256:1990f0d7b91aa492c2b1da4683f044c408925b19a8afb00ffa5276df3415d931",
+      "execution_sha256": "9c8e1a0a72f4e72b5a7db147df89780dcf27ba2d04a67cbe2ee673ed11ed44d4",
+      "verified_arrays": 65,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15127416725/evidence"
+    },
+    {
+      "index": 9,
+      "generation": 3,
+      "job_id": 139546687680,
+      "artifact_id": 15126798805,
+      "archive_sha256": "sha256:7f141edc1d8b1e5e9667c0bc5ca7685511afda8f810cf58dbbab70e8d51c30ec",
+      "execution_sha256": "8c38f2dcdbdee0bcdd322f2d39e2495dae3eabed2dd40c474921883266f3b23a",
+      "verified_arrays": 43,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15126798805/evidence"
+    },
+    {
+      "index": 10,
+      "generation": 3,
+      "job_id": 139546687708,
+      "artifact_id": 15141151594,
+      "archive_sha256": "sha256:74cdabb977f72d1ea33ee18406c5dc11c097e8ce3a16b47b3df5d4db3b0f6ef4",
+      "execution_sha256": "d307ba6776ba67bad2ed2ca2c6a05f62192384dd0ed50f94281b7a2d7e33404f",
+      "verified_arrays": 84,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15141151594/evidence"
+    },
+    {
+      "index": 11,
+      "generation": 3,
+      "job_id": 139546687667,
+      "artifact_id": 15139487743,
+      "archive_sha256": "sha256:1ccc7b85e7da378d585d9a8170cfdc63768ba0f8a929c2992ad6ebeb1b68eaf9",
+      "execution_sha256": "1131fbe365e4e2717edde13b37e339e1546eea19bf58552b27184ba925f4fb66",
+      "verified_arrays": 92,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15139487743/evidence"
+    },
+    {
+      "index": 12,
+      "generation": 3,
+      "job_id": 139546687750,
+      "artifact_id": 15120561594,
+      "archive_sha256": "sha256:f6e3192d828a994fdd8200ff849b4c1d83b4941e489ce54574ee5f4b2be92156",
+      "execution_sha256": "d3fdb0596c9c00ee1498b1f7f909dba1e7d3bf71ec763a0f634f5b87a0cc7e10",
+      "verified_arrays": 93,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15120561594/evidence"
+    },
+    {
+      "index": 13,
+      "generation": 3,
+      "job_id": 139546687811,
+      "artifact_id": 15122649478,
+      "archive_sha256": "sha256:9020010d966c7f25904831164b284fa1f605aa3722148a7fb03478be09fb37a7",
+      "execution_sha256": "b4bd4735159a2178de118dd4eb32417d01516430dec3ff59b929c6a7c68d4342",
+      "verified_arrays": 96,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15122649478/evidence"
+    },
+    {
+      "index": 14,
+      "generation": 3,
+      "job_id": 139546687751,
+      "artifact_id": 15150457542,
+      "archive_sha256": "sha256:8778f82fcde3f8ec67b59e44416f8ce1398bef146c2ef1b69cbec92b29cf7705",
+      "execution_sha256": "b44c42e9e363cd31819ae779a07e231dc3f58b3a4b2b9013ad87b236b8068a4e",
+      "verified_arrays": 88,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15150457542/evidence"
+    },
+    {
+      "index": 15,
+      "generation": 3,
+      "job_id": 139546687946,
+      "artifact_id": 15142673289,
+      "archive_sha256": "sha256:7cf1d84ef6ab7393457af70332ab8d9c01cebe909a63c506522e98254446f91c",
+      "execution_sha256": "bff469e09e7229a4f80d21083119a1767a59982d012982fc24669c53366bfe02",
+      "verified_arrays": 87,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15142673289/evidence"
+    },
+    {
+      "index": 16,
+      "generation": 3,
+      "job_id": 139546687698,
+      "artifact_id": 15160733801,
+      "archive_sha256": "sha256:bd23b8bbf3b727462c6d022ce2464e20ab7ad806e87ab04f73a30910a720979c",
+      "execution_sha256": "aa0aa2c902af3e0ad88e7e2ef88d1ae8f9bc61d5d405e87aefe608670166e090",
+      "verified_arrays": 79,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-output16-observed-20261127T0118/evidence"
+    },
+    {
+      "index": 17,
+      "generation": 3,
+      "job_id": 139546687705,
+      "artifact_id": 15150927466,
+      "archive_sha256": "sha256:daa1e53b5c912ab282dd9fa0208d01b71c70a12765a2b3d22a83d14dd64424a8",
+      "execution_sha256": "477dc670962990235f24e8b7c2d36579198c42e08e0604fb51f2c4c15ce6ddb7",
+      "verified_arrays": 87,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-collection-20261126T2105/collection/45703326499/attempt-1/artifact-15150927466/evidence"
+    },
+    {
+      "index": 18,
+      "generation": 3,
+      "job_id": 139546690188,
+      "artifact_id": 15170449364,
+      "archive_sha256": "sha256:d1fda2b0182c614bf167d98a7623e50de900f73ed4eb2189e6f085e99c70c752",
+      "execution_sha256": "7db573ed4064a8a82b05b5065d2ba4ffae99ac33a0bbc0de80124a83bb6a143e",
+      "verified_arrays": 39,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-final-collection-20261128T2045/cache/45703326499/attempt-1/artifact-15170449364/evidence"
+    },
+    {
+      "index": 19,
+      "generation": 3,
+      "job_id": 139546690256,
+      "artifact_id": 15179466006,
+      "archive_sha256": "sha256:f882720bc009d60aff512824dfca13ba2b79d3a323d80abe25c4274b599a038c",
+      "execution_sha256": "120de1fbd1023b00c0e3725c119c7be75a0006a82af360636cc9fc6541b48014",
+      "verified_arrays": 59,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-final-collection-20261128T2045/cache/45703326499/attempt-1/artifact-15179466006/evidence"
+    },
+    {
+      "index": 20,
+      "generation": 3,
+      "job_id": 139546690335,
+      "artifact_id": 15186456232,
+      "archive_sha256": "sha256:57d14fb28f829d2a730d8e7ed631d178a0285c2ba788c0f3fd77642251d5f83b",
+      "execution_sha256": "0986f70e36c6bc6585dd5483ab3e5b91bf5a3252ac6789cfb30bfda782af0840",
+      "verified_arrays": 51,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-final-collection-20261128T2045/cache/45703326499/attempt-1/artifact-15186456232/evidence"
+    },
+    {
+      "index": 21,
+      "generation": 3,
+      "job_id": 139546690473,
+      "artifact_id": 15186524065,
+      "archive_sha256": "sha256:f17c5c404c8b2e4a3c42b0b5743bdbd5be747b48cf0507a0ab70bffbec80d562",
+      "execution_sha256": "b5b21350cb04ab553464235da3fe9a47252d0ccc9548548eb01d1710fe39c506",
+      "verified_arrays": 42,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-final-collection-20261128T2045/cache/45703326499/attempt-1/artifact-15186524065/evidence"
+    },
+    {
+      "index": 22,
+      "generation": 3,
+      "job_id": 139546690587,
+      "artifact_id": 15190766866,
+      "archive_sha256": "sha256:759ef2ae3709982cca2b55bf2f383cd276fbb02d7c07938eed99e3ad249cf414",
+      "execution_sha256": "37d2bbf17b0add47efc1b744fae5eabf0238f1db16670da96f778fcf1faca1f5",
+      "verified_arrays": 86,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15190766866/evidence"
+    },
+    {
+      "index": 23,
+      "generation": 3,
+      "job_id": 139546690513,
+      "artifact_id": 15191995910,
+      "archive_sha256": "sha256:795203bc0dbe40d20c38f14c1ab3f8ded33b7a96846845aed5e27f804b52f4a0",
+      "execution_sha256": "5a6281e0a112a4c565ae57d85c441fef8323c795f40dabc485420b1a95f5b9c7",
+      "verified_arrays": 61,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15191995910/evidence"
+    },
+    {
+      "index": 24,
+      "generation": 3,
+      "job_id": 139546690613,
+      "artifact_id": 15197524476,
+      "archive_sha256": "sha256:a0625d82fca327a2a411cb923ae7a7b417d80d21f54adfd091df94253bb80c7e",
+      "execution_sha256": "b6ddfc5ac3d204f0c5791969061816dba3777181ff060d768922e1a3198e42e3",
+      "verified_arrays": 87,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15197524476/evidence"
+    },
+    {
+      "index": 25,
+      "generation": 3,
+      "job_id": 139546690781,
+      "artifact_id": 15218506717,
+      "archive_sha256": "sha256:b24f6d6bec7ff2c09806ec158864e707169ba64642b349910da6b5ede2158c19",
+      "execution_sha256": "8d347182a3d94766ff3f3e9e1958dd612201ab8560e7bef94b9103203021d6db",
+      "verified_arrays": 51,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15218506717/evidence"
+    },
+    {
+      "index": 26,
+      "generation": 3,
+      "job_id": 139546691050,
+      "artifact_id": 15223387600,
+      "archive_sha256": "sha256:ca56d0f8fab4adbd280d1496bd80f7afc9a29cf5beb2719a139be809d76aeef4",
+      "execution_sha256": "9c432dcecaa1a79f0005c83a5300b4d074bb0851412fa01c68c502b58fe6b0e0",
+      "verified_arrays": 82,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15223387600/evidence"
+    },
+    {
+      "index": 27,
+      "generation": 3,
+      "job_id": 139546691000,
+      "artifact_id": 15225740437,
+      "archive_sha256": "sha256:2f20fea4dbd86d70d69d84479da3126341ee8940423c19c1768727433f4cdfd5",
+      "execution_sha256": "50edbbf0b95a747724f8505477c179236e9aa6902d3983a08c7c578b961751f1",
+      "verified_arrays": 87,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15225740437/evidence"
+    },
+    {
+      "index": 28,
+      "generation": 3,
+      "job_id": 139546692675,
+      "artifact_id": 15205458240,
+      "archive_sha256": "sha256:80ed0a1a4a51eb87248fa9ae88dd5a999e16e09d3628677219a70d20f652a311",
+      "execution_sha256": "4ef6f8c861f84ded1c272d86342117e25d171a6b5533bdd15401f89e6ebca3ff",
+      "verified_arrays": 89,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15205458240/evidence"
+    },
+    {
+      "index": 29,
+      "generation": 3,
+      "job_id": 139546692911,
+      "artifact_id": 15234506157,
+      "archive_sha256": "sha256:28daef9b46262e17383b5eab088cb75e0d7639fb0d381bf83a5d4a233eb681a9",
+      "execution_sha256": "c204f3a4b681bd6efcaf7b9b56b81eed9868b6dbe9cd7332391de2ca28e042f4",
+      "verified_arrays": 67,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15234506157/evidence"
+    },
+    {
+      "index": 30,
+      "generation": 3,
+      "job_id": 139546693099,
+      "artifact_id": 15238217627,
+      "archive_sha256": "sha256:c60137403a984feafd571f1660a57d123b98bc761e43f64e071a5ca3e1a84112",
+      "execution_sha256": "8ec2ba4cbe5ac34538ebb947e99838957b09e9b6f5ab6ef43124be5803352f67",
+      "verified_arrays": 87,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15238217627/evidence"
+    },
+    {
+      "index": 31,
+      "generation": 3,
+      "job_id": 139546693269,
+      "artifact_id": 15243710207,
+      "archive_sha256": "sha256:1bf3059c90dd37d7bf5964040e2291496691f5abd9bb7d4f935ba3c2b4b1fc8f",
+      "execution_sha256": "99e7c0f24aee91451120e032bfffc582434666bc48df1e65070e2a9638570f79",
+      "verified_arrays": 88,
+      "evidence": "/Users/mhough/Workspace/grn-computation-evidence/rohwer-generation3-complete-collection-20261128T2100/cache/45703326499/attempt-1/artifact-15243710207/evidence"
+    }
+  ],
+  "generation3_collected_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "generation3_pending_indices": [],
+  "full_first_stage_partitions": 32,
+  "full_first_stage_branches": 750,
+  "required_full_case_branches": 11674,
+  "required_cases": 123,
+  "all_retained_original_zip_and_payload_bytes_rechecked": true,
+  "collection_errors": [],
+  "combined_two_stage_audit_not_updated": true,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "numerical_integrations_performed": 0
+}

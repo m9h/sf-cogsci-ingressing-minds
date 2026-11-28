@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-11-28T21:18:31.126082+00:00",
+  "files": [
+    {
+      "index": 22,
+      "job_id": 139546690587,
+      "artifact_id": 15190766866,
+      "bytes": 533663549,
+      "digest": "sha256:759ef2ae3709982cca2b55bf2f383cd276fbb02d7c07938eed99e3ad249cf414",
+      "expanded_bytes": 533603475,
+      "verified": true
+    },
+    {
+      "index": 23,
+      "job_id": 139546690513,
+      "artifact_id": 15191995910,
+      "bytes": 341587437,
+      "digest": "sha256:795203bc0dbe40d20c38f14c1ab3f8ded33b7a96846845aed5e27f804b52f4a0",
+      "expanded_bytes": 341542913,
+      "verified": true
+    },
+    {
+      "index": 24,
+      "job_id": 139546690613,
+      "artifact_id": 15197524476,
+      "bytes": 475780813,
+      "digest": "sha256:a0625d82fca327a2a411cb923ae7a7b417d80d21f54adfd091df94253bb80c7e",
+      "expanded_bytes": 475720369,
+      "verified": true
+    },
+    {
+      "index": 25,
+      "job_id": 139546690781,
+      "artifact_id": 15218506717,
+      "bytes": 310863721,
+      "digest": "sha256:b24f6d6bec7ff2c09806ec158864e707169ba64642b349910da6b5ede2158c19",
+      "expanded_bytes": 310826377,
+      "verified": true
+    },
+    {
+      "index": 26,
+      "job_id": 139546691050,
+      "artifact_id": 15223387600,
+      "bytes": 470900797,
+      "digest": "sha256:ca56d0f8fab4adbd280d1496bd80f7afc9a29cf5beb2719a139be809d76aeef4",
+      "expanded_bytes": 470842219,
+      "verified": true
+    },
+    {
+      "index": 27,
+      "job_id": 139546691000,
+      "artifact_id": 15225740437,
+      "bytes": 640833597,
+      "digest": "sha256:2f20fea4dbd86d70d69d84479da3126341ee8940423c19c1768727433f4cdfd5",
+      "expanded_bytes": 640773137,
+      "verified": true
+    },
+    {
+      "index": 28,
+      "job_id": 139546692675,
+      "artifact_id": 15205458240,
+      "bytes": 447989331,
+      "digest": "sha256:80ed0a1a4a51eb87248fa9ae88dd5a999e16e09d3628677219a70d20f652a311",
+      "expanded_bytes": 447928389,
+      "verified": true
+    },
+    {
+      "index": 29,
+      "job_id": 139546692911,
+      "artifact_id": 15234506157,
+      "bytes": 512295899,
+      "digest": "sha256:28daef9b46262e17383b5eab088cb75e0d7639fb0d381bf83a5d4a233eb681a9",
+      "expanded_bytes": 512249123,
+      "verified": true
+    },
+    {
+      "index": 30,
+      "job_id": 139546693099,
+      "artifact_id": 15238217627,
+      "bytes": 516825331,
+      "digest": "sha256:c60137403a984feafd571f1660a57d123b98bc761e43f64e071a5ca3e1a84112",
+      "expanded_bytes": 516764871,
+      "verified": true
+    },
+    {
+      "index": 31,
+      "job_id": 139546693269,
+      "artifact_id": 15243710207,
+      "bytes": 616442250,
+      "digest": "sha256:1bf3059c90dd37d7bf5964040e2291496691f5abd9bb7d4f935ba3c2b4b1fc8f",
+      "expanded_bytes": 616381420,
+      "verified": true
+    }
+  ],
+  "total_original_bytes": 4867182725,
+  "expanded_bytes": 4866632293,
+  "free_bytes_before_extraction": 12328960000,
+  "minimum_reserved_bytes": 2000000000
+}

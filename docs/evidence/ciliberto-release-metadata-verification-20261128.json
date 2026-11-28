@@ -1,0 +1,354 @@
+{
+  "checked_at": "2026-11-28T21:24:14.151908+00:00",
+  "receipt_audit_sha256": "39e8518c7497bc88ca6ba4c27de9df95c0199ab39a7247f061d4c0dfdfcd2829",
+  "release_api_sha256": {
+    "459348903.json": "57cc1cfebf388f2ccec109d7711ae1b069e6f00bf26a09d5345b712cd2d9d48e",
+    "460337417.json": "a61167929109926dfd8f28da5834ec9054a4382cdb3352b90765b3de918b545d"
+  },
+  "receipts": 42,
+  "manifest_assets": 42,
+  "chunk_assets": 210,
+  "original_archive_bytes": 102617312100,
+  "all_current_asset_sizes_and_server_digests_match": true,
+  "independent_fresh_chunk_bytes_downloaded": false,
+  "scientific_recovery_claimed": false,
+  "verification_errors": [],
+  "selected": [
+    {
+      "index": 1,
+      "original_artifact_id": 14505182432,
+      "release_id": 459348903,
+      "manifest_asset_id": 800486395,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2505472090
+    },
+    {
+      "index": 2,
+      "original_artifact_id": 14552436579,
+      "release_id": 459348903,
+      "manifest_asset_id": 800745699,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2396042895
+    },
+    {
+      "index": 3,
+      "original_artifact_id": 14546346986,
+      "release_id": 459348903,
+      "manifest_asset_id": 801416395,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2443198278
+    },
+    {
+      "index": 4,
+      "original_artifact_id": 14503509650,
+      "release_id": 459348903,
+      "manifest_asset_id": 801572855,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2464426663
+    },
+    {
+      "index": 5,
+      "original_artifact_id": 14497347179,
+      "release_id": 459348903,
+      "manifest_asset_id": 801615924,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2342676112
+    },
+    {
+      "index": 6,
+      "original_artifact_id": 14500065459,
+      "release_id": 459348903,
+      "manifest_asset_id": 802107055,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2380928418
+    },
+    {
+      "index": 7,
+      "original_artifact_id": 14497061398,
+      "release_id": 459348903,
+      "manifest_asset_id": 802237464,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2419094935
+    },
+    {
+      "index": 8,
+      "original_artifact_id": 14561833694,
+      "release_id": 459348903,
+      "manifest_asset_id": 802388293,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2356303339
+    },
+    {
+      "index": 9,
+      "original_artifact_id": 14569470420,
+      "release_id": 459348903,
+      "manifest_asset_id": 802437962,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2438582529
+    },
+    {
+      "index": 10,
+      "original_artifact_id": 14567536978,
+      "release_id": 459348903,
+      "manifest_asset_id": 802550355,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2588439856
+    },
+    {
+      "index": 11,
+      "original_artifact_id": 14571562508,
+      "release_id": 459348903,
+      "manifest_asset_id": 802621387,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2346642123
+    },
+    {
+      "index": 12,
+      "original_artifact_id": 14581096378,
+      "release_id": 459348903,
+      "manifest_asset_id": 802700609,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2422914259
+    },
+    {
+      "index": 13,
+      "original_artifact_id": 14577341645,
+      "release_id": 459348903,
+      "manifest_asset_id": 802730708,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2481835359
+    },
+    {
+      "index": 14,
+      "original_artifact_id": 14587064739,
+      "release_id": 459348903,
+      "manifest_asset_id": 802776621,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2421322486
+    },
+    {
+      "index": 15,
+      "original_artifact_id": 14597965332,
+      "release_id": 459348903,
+      "manifest_asset_id": 802787247,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2468557616
+    },
+    {
+      "index": 16,
+      "original_artifact_id": 14599089647,
+      "release_id": 459348903,
+      "manifest_asset_id": 802974937,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2454734879
+    },
+    {
+      "index": 17,
+      "original_artifact_id": 14598247230,
+      "release_id": 459348903,
+      "manifest_asset_id": 803195932,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2382678536
+    },
+    {
+      "index": 18,
+      "original_artifact_id": 14631537776,
+      "release_id": 459348903,
+      "manifest_asset_id": 803202928,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2533457004
+    },
+    {
+      "index": 19,
+      "original_artifact_id": 14623265958,
+      "release_id": 459348903,
+      "manifest_asset_id": 803320303,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2431647360
+    },
+    {
+      "index": 20,
+      "original_artifact_id": 14619901981,
+      "release_id": 459348903,
+      "manifest_asset_id": 803320616,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2416929520
+    },
+    {
+      "index": 21,
+      "original_artifact_id": 14627747157,
+      "release_id": 459348903,
+      "manifest_asset_id": 803752853,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2546639321
+    },
+    {
+      "index": 22,
+      "original_artifact_id": 14625176047,
+      "release_id": 459348903,
+      "manifest_asset_id": 803809078,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2534416647
+    },
+    {
+      "index": 23,
+      "original_artifact_id": 14629916894,
+      "release_id": 459348903,
+      "manifest_asset_id": 803816971,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2400425888
+    },
+    {
+      "index": 24,
+      "original_artifact_id": 14637271123,
+      "release_id": 459348903,
+      "manifest_asset_id": 803915325,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2373438254
+    },
+    {
+      "index": 25,
+      "original_artifact_id": 14646386470,
+      "release_id": 459348903,
+      "manifest_asset_id": 804180869,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2274849275
+    },
+    {
+      "index": 26,
+      "original_artifact_id": 14646068813,
+      "release_id": 459348903,
+      "manifest_asset_id": 804185167,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2429864337
+    },
+    {
+      "index": 27,
+      "original_artifact_id": 14653878795,
+      "release_id": 459348903,
+      "manifest_asset_id": 804585374,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2505961826
+    },
+    {
+      "index": 28,
+      "original_artifact_id": 14651744881,
+      "release_id": 459348903,
+      "manifest_asset_id": 804596524,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2455234242
+    },
+    {
+      "index": 29,
+      "original_artifact_id": 14660451430,
+      "release_id": 459348903,
+      "manifest_asset_id": 804665732,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2407090647
+    },
+    {
+      "index": 30,
+      "original_artifact_id": 14658660241,
+      "release_id": 459348903,
+      "manifest_asset_id": 804696959,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2508160081
+    },
+    {
+      "index": 31,
+      "original_artifact_id": 14655938850,
+      "release_id": 459348903,
+      "manifest_asset_id": 804722907,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2428602815
+    },
+    {
+      "index": 32,
+      "original_artifact_id": 14661021928,
+      "release_id": 460337417,
+      "manifest_asset_id": 804736013,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2399621238
+    },
+    {
+      "index": 33,
+      "original_artifact_id": 14664128357,
+      "release_id": 460337417,
+      "manifest_asset_id": 805024363,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2458012417
+    },
+    {
+      "index": 34,
+      "original_artifact_id": 14674010906,
+      "release_id": 460337417,
+      "manifest_asset_id": 805088070,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2465552803
+    },
+    {
+      "index": 35,
+      "original_artifact_id": 14684980837,
+      "release_id": 460337417,
+      "manifest_asset_id": 805129064,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2471745095
+    },
+    {
+      "index": 36,
+      "original_artifact_id": 14679293275,
+      "release_id": 460337417,
+      "manifest_asset_id": 805156696,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2388016652
+    },
+    {
+      "index": 37,
+      "original_artifact_id": 14684815953,
+      "release_id": 460337417,
+      "manifest_asset_id": 805161271,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2471163269
+    },
+    {
+      "index": 38,
+      "original_artifact_id": 14683260911,
+      "release_id": 460337417,
+      "manifest_asset_id": 805405623,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2505421492
+    },
+    {
+      "index": 39,
+      "original_artifact_id": 14685598171,
+      "release_id": 460337417,
+      "manifest_asset_id": 805500167,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2492651913
+    },
+    {
+      "index": 40,
+      "original_artifact_id": 14690824848,
+      "release_id": 460337417,
+      "manifest_asset_id": 805571829,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2515501407
+    },
+    {
+      "index": 41,
+      "original_artifact_id": 14692201139,
+      "release_id": 460337417,
+      "manifest_asset_id": 805627279,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2466518690
+    },
+    {
+      "index": 42,
+      "original_artifact_id": 14694458343,
+      "release_id": 460337417,
+      "manifest_asset_id": 805741139,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2422539534
+    }
+  ]
+}
