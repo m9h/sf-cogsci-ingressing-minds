@@ -88,18 +88,19 @@ The [five new Rohwer recovery outputs](evidence/rohwer-recovery-output-audit-202
 contain 218 complete trajectories: 74 preserved from their parents and 144
 additions. The previously missing partition supplies 46 complete trajectories.
 The original 512-partition control selection and 123-case scope are retained.
-The [combined audit across both stages](evidence/rohwer-combined-audit-20261128.json)
-now verifies 8,766 complete trajectories and 2,018 terminal diagnostic outcomes,
-including retained disagreements and integration failures. It has no verification
-errors, but 9,656 required branch outcomes remain incomplete. The full case replay
-has therefore not run, and no case recovery is claimed. The [latest first-stage
+The [updated combined audit across both stages](evidence/rohwer-combined-generation3-audit-20261128.json)
+now verifies 8,937 complete trajectories and 2,063 terminal diagnostic outcomes,
+including retained disagreements and integration failures. It adds 171 trajectories
+and 45 terminal outcomes to the preceding combined snapshot. Every one of the
+5,160 available later-control records is unchanged. There are no verification
+errors, but 9,611 required branch outcomes remain missing or incomplete. The full
+case replay has therefore not run, and no case recovery is claimed. The [latest first-stage
 audit](evidence/rohwer-generation3-complete-output-audit-20261128.json) now checks
 all 32 generation-3 outputs. The last ten add 118 complete trajectories while
-preserving all 2,288 preceding arrays. Its 2,406-trajectory first-stage total is
-reported separately from the older combined snapshot, which predates the newest
-171 first-stage trajectories. The first stage retains 39 mismatches, 75 integration
-failures and 174 unfinished branches. No additional full-case result is inferred
-from these counts.
+preserving all 2,288 preceding arrays. Its 2,406 trajectories and the 6,531
+later-control trajectories are both included in the updated combined total.
+The first stage retains 39 mismatches, 75 integration failures and 174 unfinished
+branches. No full-case result is inferred from these counts.
 
 Evidence preservation is another distinct milestone. [Ciliberto's 42 audited
 transfer receipts](evidence/ciliberto-receipt-audit-20261128.json) bind 102.6 GB of

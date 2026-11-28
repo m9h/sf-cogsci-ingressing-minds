@@ -40,13 +40,17 @@ The latest additions are the [complete François native-capture audit](docs/evid
 and [all five latest Vilar checkpoint outputs](docs/evidence/vilar-terminal-checkpoint-audit-20261128.json),
 including four newly audited attempts that add 2,088 samples.
 The [Rohwer recovery-output audit](docs/evidence/rohwer-recovery-output-audit-20261128.json)
-adds 144 complete trajectories while retaining 74 parent arrays. The [combined
-audit](docs/evidence/rohwer-combined-audit-20261128.json) verifies 8,766 trajectories
-across both stages; the full case replay remains incomplete. The [latest first-stage
+adds 144 complete trajectories while retaining 74 parent arrays. The [updated combined
+audit](docs/evidence/rohwer-combined-generation3-audit-20261128.json) verifies 8,937 trajectories
+and 2,063 terminal diagnostics across both stages. It adds 171 trajectories and
+45 terminal outcomes to the earlier combined snapshot while retaining all 5,160
+available later-control records unchanged. The full case replay remains incomplete.
+The [latest first-stage
 audit](docs/evidence/rohwer-generation3-complete-output-audit-20261128.json) covers
 all 32 generation-3 outputs and 2,406 trajectories. Its last ten outputs add 118
-trajectories while preserving all 2,288 preceding arrays. The combined audit has
-not yet incorporated the newest 171 first-stage trajectories. None adds a whole-model pass. The [validation guide](docs/kinetics-validation.md)
+trajectories while preserving all 2,288 preceding arrays. No case or whole-model
+pass is added: 9,611 required branch outcomes remain missing or incomplete.
+The [validation guide](docs/kinetics-validation.md)
 explains their scientific value and limits. [Ciliberto’s recovered partition 43](docs/evidence/ciliberto-recovered-output43-audit-20261128.json)
 adds 108 verified trajectories and closes its missing-output gap; the full
 74-case replay remains open. [All 42 captured Ciliberto transfer receipts](docs/evidence/ciliberto-receipt-audit-20261128.json)

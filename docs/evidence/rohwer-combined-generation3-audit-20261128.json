@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-11-28T23:25:38.245936+00:00",
+  "source_revision": "988d39156ee4eb758f9a788d8b84c1e235143a39",
+  "model_id": "BIOMD0000000038",
+  "network": 35,
+  "status": "incomplete",
+  "required_branches": 11674,
+  "selected_cases": 123,
+  "scope_sha256": "f160378dcbccabbeaf0c2ab5a823ccc3aa2b5db29a3f7652e84b1a38d50bce99",
+  "branch_index_sha256": "00b759f30026204bfbbf0e55e457b336072f3e119b63cd05498fe3f3b9c3375f",
+  "source_descriptor_sha256": "dbe7ea94e6ef3cd62762af29788f63fc41ac35ea6d2bbecdf6be0785ec344022",
+  "audit_script_sha256": "de4c75fb571217aefdbcb18d534beb0640fa7ce0a681414b0d59391474f322e9",
+  "case_math_sha256": "0de4c611e96a63f08b737d18bbbd12771615910b2f0eb9a129821a71a7b84057",
+  "collector_sha256": {
+    "diagnostics": "65751ee00e66c30f9efed0cc6ee13091b356a2567f4eb3c4cb2383c6cf49c4de",
+    "controls": "a9b0de777196422c56e55ec95a0c57c956ebf520c7f7e587696632875b92d8fe"
+  },
+  "verified_arrays": 8937,
+  "complete_branch_outcomes": 2063,
+  "complete_selected_control_inventory": false,
+  "recovered_selected_cases": 0,
+  "full_model_coverage_claimed": false,
+  "original_passing_cases_included": false,
+  "baseline_passed": null,
+  "cross_run_native_array_agreement_claimed": false,
+  "verification_errors": [],
+  "numerical_integrations_performed": 0,
+  "audit_sha256": "be0e464a1ddcd15ac987488d56d17c63496079a2e815628691b1d5b6f33a2213",
+  "missing_or_incomplete_branches": 9611,
+  "stages": {
+    "diagnostics": {
+      "archive_partitions": 32,
+      "pending_partitions": 0,
+      "terminal_statuses": {
+        "confirmed": 462,
+        "mismatch": 39,
+        "incomplete": 75
+      },
+      "unfinished_statuses": {
+        "not_started": 92,
+        "interrupted": 82
+      },
+      "branch_records": 750,
+      "verified_arrays": 2406,
+      "complete_diagnostics": 576,
+      "comparisons": 3339,
+      "passing_comparisons": 3162
+    },
+    "controls": {
+      "archive_partitions": 240,
+      "pending_partitions": 272,
+      "terminal_statuses": {
+        "confirmed": 1401,
+        "mismatch": 48,
+        "incomplete": 38
+      },
+      "unfinished_statuses": {
+        "not_started": 3430,
+        "interrupted": 242,
+        "no_checkpoint": 1
+      },
+      "branch_records": 5160,
+      "verified_arrays": 6531,
+      "complete_diagnostics": 1487,
+      "comparisons": 9324,
+      "passing_comparisons": 9161
+    }
+  },
+  "full_branch_index_and_every_available_record_hash_verified": true,
+  "unchanged_later_control_records": 5160,
+  "previous_combined_audit_sha256": "f8e5ebf97f20909ea5e302427394ac4462a8b0e3f9a1e2b567e0f901ed189fed",
+  "previous_combined_arrays": 8766,
+  "new_complete_arrays_since_previous_combined_audit": 171,
+  "new_terminal_diagnostics_since_previous_combined_audit": 45,
+  "first_stage_summary_sha256": "d3dd17260adf166dc3640690ec3948f2c895efc2b66305da86543f3e98f23ad1",
+  "all32_generation3_outputs_included": true,
+  "case_replay_performed": false,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}
