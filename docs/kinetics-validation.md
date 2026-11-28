@@ -92,7 +92,11 @@ The [combined audit across both stages](evidence/rohwer-combined-audit-20261128.
 now verifies 8,766 complete trajectories and 2,018 terminal diagnostic outcomes,
 including retained disagreements and integration failures. It has no verification
 errors, but 9,656 required branch outcomes remain incomplete. The full case replay
-has therefore not run, and no case recovery is claimed.
+has therefore not run, and no case recovery is claimed. A [later first-stage
+audit](evidence/rohwer-generation3-four-output-audit-20261128.json) adds 53
+complete trajectories and preserves all 2,235 earlier first-stage arrays. Its
+2,288-trajectory first-stage total is reported separately from the preceding
+combined snapshot; no additional full-case result is inferred from the sum.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited
@@ -123,6 +127,10 @@ selected cases has every required control. GitHub annotations confirm that seven
 continuation jobs expired after waiting 24 hours for a runner. A validation job
 also expired in the queue, preventing another seven tasks from starting. Those
 queue expirations are execution failures, not numerical or biological findings.
+The [Marhl evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-marhl-retained-20261128)
+retains all 273 original ZIPs and parent checkpoints. A [fresh download](evidence/marhl-retained-release-verification-20261128.json)
+verifies all 373 packaged input files and reproduces the complete frozen task,
+branch and case audits, including their incomplete outcomes, without new integrations.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "index": 18,
+      "job_id": 139546690188,
+      "artifact_id": 15170449364,
+      "bytes": 252475329,
+      "digest": "sha256:d1fda2b0182c614bf167d98a7623e50de900f73ed4eb2189e6f085e99c70c752",
+      "expanded_bytes": 252445905,
+      "verified": true
+    },
+    {
+      "index": 19,
+      "job_id": 139546690256,
+      "artifact_id": 15179466006,
+      "bytes": 377397581,
+      "digest": "sha256:f882720bc009d60aff512824dfca13ba2b79d3a323d80abe25c4274b599a038c",
+      "expanded_bytes": 377354973,
+      "verified": true
+    },
+    {
+      "index": 20,
+      "job_id": 139546690335,
+      "artifact_id": 15186456232,
+      "bytes": 337652087,
+      "digest": "sha256:57d14fb28f829d2a730d8e7ed631d178a0285c2ba788c0f3fd77642251d5f83b",
+      "expanded_bytes": 337615871,
+      "verified": true
+    },
+    {
+      "index": 21,
+      "job_id": 139546690473,
+      "artifact_id": 15186524065,
+      "bytes": 281759173,
+      "digest": "sha256:f17c5c404c8b2e4a3c42b0b5743bdbd5be747b48cf0507a0ab70bffbec80d562",
+      "expanded_bytes": 281728607,
+      "verified": true
+    }
+  ],
+  "total_original_bytes": 1249284170,
+  "expanded_bytes": 1249145356,
+  "free_bytes_before_extraction": 14049280000,
+  "marhl_release_and_margin_reserved_bytes": 8000000000
+}

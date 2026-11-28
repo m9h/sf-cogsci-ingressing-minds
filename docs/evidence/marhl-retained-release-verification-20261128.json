@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-11-28T20:56:01.667428+00:00",
+  "release_id": 461844228,
+  "release_tag": "precision-marhl-retained-20261128",
+  "url": "https://github.com/m9h/GRN_ODE/releases/tag/precision-marhl-retained-20261128",
+  "source_revision": "cf4d5edd56a0e7cc6c822da93ab6e9aec380aaed",
+  "fresh_release_assets_verified": [
+    {
+      "name": "marhl-original-archives-00.tar",
+      "release_asset_id": 805929420,
+      "bytes": 1197844480,
+      "sha256": "ea9465a29376fab83ffe02af1ac5f74adcca928f873285c22e67e27ed0ed68a5"
+    },
+    {
+      "name": "marhl-original-archives-01.tar",
+      "release_asset_id": 805929415,
+      "bytes": 812431360,
+      "sha256": "d21a04ace3aa8c6f69874a5a42d1e25ee6865b54f74e852d5d29620c338d528b"
+    },
+    {
+      "name": "marhl-evidence-metadata.tar",
+      "release_asset_id": 805929416,
+      "bytes": 6082560,
+      "sha256": "41595d922b490f249a7c1b8921324cdc668d9248b2e2dcfca807fad85ce27221"
+    },
+    {
+      "name": "REPRODUCE.md",
+      "release_asset_id": 805929419,
+      "bytes": 3474,
+      "sha256": "8c9739ccb048822573933743b22737c84164e0df4d28f2279452caa48387dff9"
+    },
+    {
+      "name": "SHA256SUMS",
+      "release_asset_id": 805929418,
+      "bytes": 367,
+      "sha256": "fcf8cd4005cd4d0df491893ebd46143246ba91e5ceaa8ceea397e4520bc72819"
+    }
+  ],
+  "all_server_and_local_asset_hashes_equal": true,
+  "manifest_sha256": "5bdfe971621f990bcf6c2c8af599fd10d12c65916d98859bbfd37a4a7284759d",
+  "original_archives": 273,
+  "input_manifest_files": 373,
+  "full_scientific_audit_reproduction_pending": false,
+  "numerical_integrations_performed": 0,
+  "full_frozen_scientific_audit_reproduced": true,
+  "all_373_input_manifest_files_verified": true,
+  "full_task_and_branch_collection_deep_equal": true,
+  "all_26_branch_audits_byte_identical": true,
+  "all_twelve_case_audits_deep_equal": true,
+  "normalization_permitted": [
+    "top-level observation timestamps",
+    "absolute task evidence-directory paths",
+    "top-level collection-file hash caused by those changes"
+  ],
+  "fresh_collection_sha256": "1be795f09339f5508f70e2af4259117171f04d783b1fdace45260c857234338d",
+  "fresh_case_audit_sha256": "560cda4d331d893a7651236c2d32ccf5c4605cc43a31ff0a31e126f8beb91106",
+  "original_collection_sha256": "0817c5f52395054283409729c05331b7bc18798e88d79fcee7a1e724c6d08b84",
+  "original_case_audit_sha256": "3fdae5f69374b50fb6dee676576864c46203e3833673915d36cda8cc44ec0adc",
+  "verifier_sha256": "30f3255cd23991260610f1fe28de2d96c2078fe6099a6f59196e37d58ed51e45",
+  "required_tasks": 1520,
+  "required_branches": 380,
+  "required_selected_cases": 12,
+  "complete_arrays": 187,
+  "agreeing_branches": 26,
+  "passing_branch_comparisons": 156,
+  "selected_cases_passed": 0,
+  "complete_selected_array_coverage": false,
+  "selected_case_validation_passed": false,
+  "original_passing_cases_not_rerun": 26,
+  "full_model_coverage_claimed": false,
+  "portable_checkpoint_payloads_and_ancestry_verified": true,
+  "exact_checkpoint_restart_state_restoration_performed": false,
+  "audit_used_clean_pinned_source_and_existing_python_environment": true
+}
