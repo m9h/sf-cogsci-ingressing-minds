@@ -1,0 +1,94 @@
+# What the kinetics project demonstrates
+
+The reading-group question is whether fixed biochemical reaction rules can
+produce responses that depend on earlier stimulation. In an ODE model,
+`dx/dt = f(x, parameters)`, the reaction function and parameters can stay fixed
+while the molecular state `x` changes. An earlier stimulus can therefore change
+the response to a later probe without changing the network's wiring.
+
+That observation alone is not a strong learning claim: ordinary dynamics can
+retain history. The experiments add delayed probes, repeated or paired inputs,
+and matched controls to distinguish specific response effects from ongoing
+drift or accumulated material. Agreement between independent numerical engines
+then checks whether the computed responses survive a change of implementation.
+
+For a first session, use the [executed memory notebook](https://github.com/m9h/GRN_ODE/blob/python-memory-replication/python/examples/memory_lab.ipynb)
+and its [results guide](https://github.com/m9h/GRN_ODE/blob/python-memory-replication/python/RESULTS.md).
+The five introductory models are MAPK signaling models, four from one Markevich
+family; they should not be presented as five independent kinds of biological
+network. The larger catalog broadens the model coverage and provides reference
+cases for the SBML and JAX implementation work.
+
+## What is finished, and why other work continues
+
+All 35 baseline models pass independent numerical comparisons. Single-input
+and repeated-stimulation comparisons each cover 538 cases; paired stimulation
+passes 4,205 of 4,208. These counts measure numerical validation, not the number
+of networks proven to learn. Some below-resolution response labels and three
+paired cases remain unresolved. The more elaborate conditional-breaking audit
+has 27 passing whole-model audits. See the [current results and evidence](../README.md#2-regulatory-network-memory).
+
+The expensive extension enumerates stimulation histories and their controls,
+checks full trajectories, and replays conditional decisions. Some models need
+thousands of integrations. A small subset advances slowly, stops at numerical
+limits, or produces disagreements between solvers. Cloud queues and evidence
+preservation add elapsed time independently of integration time.
+
+A useful teaching example does not depend on completing this exhaustive
+benchmark. The broader all-35 validation goal remains open, with its original
+scope retained. A documented negative result can complete a diagnostic; missing
+controls and unfinished trajectories cannot be counted as validated cases.
+
+## A completed diagnostic: François's mixed feedback loop
+
+The native-output capture for **BIOMD0000000539** examines all forty distinct
+controls behind six unresolved conditional trials, plus the untreated baseline.
+It preserves the original settings and 221,001-sample grid through model time
+2210. [All 41 branches were independently audited](evidence/francois-native-capture-audit-20261128.json).
+
+| Outcome | Branches | Interpretation |
+|---|---:|---|
+| Complete and agreeing | 17 | Both simulators satisfy the frozen comparison criterion |
+| Complete but disagreeing | 8 | Full trajectories exist, but numerical agreement is not established |
+| COPASI integration failure | 16 | The required endpoint is not reached; the output cannot support the full trial |
+
+The capture contains 41 complete RoadRunner trajectories and 25 complete
+COPASI trajectories, plus all 41 raw COPASI outputs and logs. Every failed
+COPASI run records exhaustion of the configured 100,000-step limit. Fourteen
+also report that an attempted time increment is too small to change the
+floating-point clock. Those messages identify numerical limitations at the
+recorded settings; they do not prove mathematical divergence or absence of
+biological memory.
+
+All eight completed mismatches have their largest scaled error in species `A`.
+The maxima range from 3.38 to 8.68 times the allowed error scale. These are
+normalized numerical errors, not percentages or biological effect sizes.
+The six selected conditional trials remain unresolved because required controls
+are incomplete. The original inventory is still 80 passing and 38 failing cases
+out of 118; this targeted capture does not replace the full case inventory.
+
+The [evidence release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-francois-native-capture-20261128)
+contains all 41 unchanged original ZIPs, complete selection metadata, checksums,
+the recorded audit, and an offline reproduction guide. A [fresh download of all 44 release assets](evidence/francois-native-release-verification-20261128.json)
+matches the original bytes and reproduces the complete frozen audit, including
+all six unresolved trial outcomes. A successful workflow means the attempt was
+captured and audited, including failures.
+
+## Progress can be real without completing a case
+
+The latest [Fuss audit](evidence/fuss-continuation-audit-20261128.json) adds 62
+complete trajectories, for 1,666 in total, while preserving every previous
+array. Its 395 complete branches pass all 2,370 comparisons. The full
+1,309-branch, eighteen-case replay still requires additional evidence.
+
+The [Vilar checkpoint audit](evidence/vilar-partition9-checkpoint-audit-20261127.json)
+preserves the earlier samples exactly and adds 516, reaching 14,362 of 30,001
+after another 87 million integration steps. That is verified progress in an
+unfinished integration; it adds no complete trajectory or passing case. Such
+costs explain why an exhaustive numerical benchmark needs its own explicit
+budget and stopping criteria.
+
+These computations make particular dynamical behaviors and numerical limits
+inspectable. They do not establish consciousness, cognition in every biological
+network, or the broader metaphysical interpretation discussed in the ingress
+paper.

@@ -1,0 +1,291 @@
+{
+  "checked_at": "2026-11-28T19:18:05.651365+00:00",
+  "audit_completed_at": "2026-11-28T19:12:31.878718+00:00",
+  "network": 25,
+  "model_id": "BIOMD0000000539",
+  "model_name": "Francois2005 - Mixed Feedback Loop (two-gene network)",
+  "source_revision": "f93c067b30cf4b9820950699cedb668dece9437e",
+  "run_id": 45932929193,
+  "plan_sha256": "5e3eb51414365a40ee550e66cc2f034396589614cb708b1a9227eddd90a6a2c8",
+  "collector_sha256": "f942d4371db28413c4c633e614f376cfffecde907e40578cd0a725bd10688605",
+  "collection_sha256": "1bc006738d49a07cef6365e8cceb95501e395d64794f9c08ea6c1a6e09e6adc2",
+  "required_branches": 41,
+  "required_native_integrations": 82,
+  "complete_native_attempt_coverage": true,
+  "verified_complete_arrays": 66,
+  "complete_roadrunner_arrays": 41,
+  "complete_copasi_arrays": 25,
+  "raw_copasi_outputs": 41,
+  "branch_statuses": {
+    "confirmed": 17,
+    "native_integration_failure": 16,
+    "mismatch": 8
+  },
+  "required_samples_per_array": 221001,
+  "required_stop_time": 2210.0,
+  "step_limit_exhausted_branches": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    12,
+    15,
+    17,
+    20,
+    23,
+    25,
+    27,
+    31,
+    34,
+    35,
+    40
+  ],
+  "configured_copasi_max_steps": 100000,
+  "clock_resolution_warning_branches": [
+    3,
+    4,
+    6,
+    7,
+    12,
+    15,
+    17,
+    20,
+    23,
+    25,
+    27,
+    34,
+    35,
+    40
+  ],
+  "incomplete_output_row_range": [
+    181012,
+    206802
+  ],
+  "incomplete_output_last_time_range": [
+    1810.10782256939,
+    2068.007822435888
+  ],
+  "mismatches": [
+    {
+      "index": 5,
+      "passed": false,
+      "max_scaled_error": 7.048509067434406,
+      "max_absolute_error": 0.05988627657643519,
+      "worst_observable": "A",
+      "worst_time": 1411.50001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 7.048509067434406,
+        "AgB": 0.005915325131412756,
+        "gB": 0.0005518109204063064,
+        "rB": 1.6829263494710816e-05,
+        "B": 0.05187496583524495,
+        "AB": 0.009005358634153096
+      }
+    },
+    {
+      "index": 18,
+      "passed": false,
+      "max_scaled_error": 7.889769633834604,
+      "max_absolute_error": 0.05149741377681494,
+      "worst_observable": "A",
+      "worst_time": 1810.70001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 7.889769633834604,
+        "AgB": 0.010755060448965195,
+        "gB": 0.0004991067504033841,
+        "rB": 2.598131480857149e-05,
+        "B": 0.06376956670622096,
+        "AB": 0.0016160504376149098
+      }
+    },
+    {
+      "index": 28,
+      "passed": false,
+      "max_scaled_error": 7.981557558480693,
+      "max_absolute_error": 0.06747198081575334,
+      "worst_observable": "A",
+      "worst_time": 1411.50001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 7.981557558480693,
+        "AgB": 0.005831868018492352,
+        "gB": 0.0005921033194103668,
+        "rB": 6.761562323294092e-05,
+        "B": 0.05001442142242708,
+        "AB": 0.008682395725355768
+      }
+    },
+    {
+      "index": 29,
+      "passed": false,
+      "max_scaled_error": 3.531442303735733,
+      "max_absolute_error": 0.10104814836813603,
+      "worst_observable": "A",
+      "worst_time": 1810.40001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 3.531442303735733,
+        "AgB": 0.021483290237418427,
+        "gB": 0.0005083470459511228,
+        "rB": 0.00028766386820479193,
+        "B": 0.07112484981970651,
+        "AB": 0.0033205960808181723
+      }
+    },
+    {
+      "index": 33,
+      "passed": false,
+      "max_scaled_error": 8.68229084373994,
+      "max_absolute_error": 0.05929824481427204,
+      "worst_observable": "A",
+      "worst_time": 1810.80001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 8.68229084373994,
+        "AgB": 0.011339212144867118,
+        "gB": 0.0004679681563296753,
+        "rB": 0.0017116557602498902,
+        "B": 0.06747731155390445,
+        "AB": 0.0017321969831110967
+      }
+    },
+    {
+      "index": 37,
+      "passed": false,
+      "max_scaled_error": 3.378802575017817,
+      "max_absolute_error": 0.06989850522950292,
+      "worst_observable": "A",
+      "worst_time": 1810.50001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 3.378802575017817,
+        "AgB": 0.014817395129360032,
+        "gB": 0.0009944427274095361,
+        "rB": 7.514882581861612e-05,
+        "B": 0.0697539537475472,
+        "AB": 0.0022983555595744417
+      }
+    },
+    {
+      "index": 38,
+      "passed": false,
+      "max_scaled_error": 8.392359783220154,
+      "max_absolute_error": 0.0633647823415231,
+      "worst_observable": "A",
+      "worst_time": 1411.50001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 8.392359783220154,
+        "AgB": 0.005555975687647867,
+        "gB": 0.0005941718986522521,
+        "rB": 2.6847786754821945e-05,
+        "B": 0.052222278302120555,
+        "AB": 0.009065646068440316
+      }
+    },
+    {
+      "index": 39,
+      "passed": false,
+      "max_scaled_error": 8.032134265053756,
+      "max_absolute_error": 0.06071106719900854,
+      "worst_observable": "A",
+      "worst_time": 1411.50001,
+      "samples": 221001,
+      "observables": 6,
+      "per_observable_max_scaled_error": {
+        "A": 8.032134265053756,
+        "AgB": 0.00462245246264284,
+        "gB": 0.0006325563654882712,
+        "rB": 2.6847758951910672e-05,
+        "B": 0.05009728660847255,
+        "AB": 0.008696781356481295
+      }
+    }
+  ],
+  "selected_original_path_trials": [
+    {
+      "case": "AB__up--AgB__up",
+      "trial": "third__A__up",
+      "status": "unresolved_native_failure",
+      "incomplete_controls": [
+        "breaker_cue",
+        "history_breaker_cue"
+      ]
+    },
+    {
+      "case": "A__up--AgB__up",
+      "trial": "third__gB__down",
+      "status": "unresolved_native_failure",
+      "incomplete_controls": [
+        "breaker_sham",
+        "breaker_cue",
+        "history_breaker_sham",
+        "history_breaker_cue"
+      ]
+    },
+    {
+      "case": "A__up--AgB__up",
+      "trial": "third__gB__up",
+      "status": "unresolved_native_failure",
+      "incomplete_controls": [
+        "breaker_sham",
+        "breaker_cue",
+        "history_breaker_sham",
+        "history_breaker_cue"
+      ]
+    },
+    {
+      "case": "AgB__up--A__up",
+      "trial": "third__AB__up",
+      "status": "unresolved_native_failure",
+      "incomplete_controls": [
+        "history_breaker_sham",
+        "history_breaker_cue"
+      ]
+    },
+    {
+      "case": "AgB__up--A__up",
+      "trial": "third__rB__up",
+      "status": "unresolved_native_failure",
+      "incomplete_controls": [
+        "history_breaker_sham",
+        "history_breaker_cue"
+      ]
+    },
+    {
+      "case": "rB__up--AgB__up",
+      "trial": "third__A__up",
+      "status": "unresolved_native_failure",
+      "incomplete_controls": [
+        "breaker_cue",
+        "history_breaker_cue"
+      ]
+    }
+  ],
+  "original_cases": 118,
+  "original_passing_cases_unchanged": 80,
+  "original_failed_cases_unchanged": 38,
+  "unresolved_selected_trials": 6,
+  "original_archives": 41,
+  "original_archive_bytes": 913806910,
+  "all_original_archives_and_payloads_rehashed": true,
+  "cloud_and_offline_audits_equal": true,
+  "pending_indices": [],
+  "missing_artifacts": [],
+  "interrupted_outputs": [],
+  "collection_errors": [],
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "numerical_integrations_performed_during_publication": 0,
+  "goal_complete": false
+}

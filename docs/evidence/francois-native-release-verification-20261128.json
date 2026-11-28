@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-11-28T19:21:53.598360+00:00",
+  "release_id": 461797854,
+  "release_url": "https://github.com/m9h/GRN_ODE/releases/tag/kinetics-francois-native-capture-20261128",
+  "source_revision": "f93c067b30cf4b9820950699cedb668dece9437e",
+  "verified_release_assets": 44,
+  "original_zip_archives": 41,
+  "original_zip_bytes": 913806910,
+  "all_fresh_release_bytes_match_originals_and_github": true,
+  "frozen_offline_collector_reproduced_full_audit": true,
+  "ignored_comparison_fields": [
+    "checked_at",
+    "audited_branches[*].original_zip",
+    "audited_branches[*].evidence"
+  ],
+  "complete_native_attempt_coverage": true,
+  "verified_complete_arrays": 66,
+  "original_collection_sha256": "1bc006738d49a07cef6365e8cceb95501e395d64794f9c08ea6c1a6e09e6adc2",
+  "fresh_collection_sha256": "3a23c5efdce34d5c4dc1ebdcaeee0056db1e93bf0ab63e92a575cc8005d92e04",
+  "collector_sha256": "f942d4371db28413c4c633e614f376cfffecde907e40578cd0a725bd10688605",
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "numerical_integrations_performed": 0,
+  "goal_complete": false
+}

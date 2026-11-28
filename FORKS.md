@@ -1,6 +1,6 @@
 # Forks, contributions and reproducible revisions
 
-Kinetics evidence updated **2026-11-26 UTC**; other fork and review snapshots are
+Kinetics evidence updated **2026-11-28 UTC**; other fork and review snapshots are
 retained from **2026-11-09**. Branch links follow ongoing work; revision links
 preserve the code examined. Review status can change after these dates.
 
@@ -29,28 +29,17 @@ evidence history.
 
 ## Current execution
 
-The table combines the latest verified audits through **26 November 2026 UTC**.
-The [status evidence](docs/evidence/biomodels-progress-20261126.json) distinguishes
-completed scientific audits from queued, running and terminal cloud jobs.
-Each cloud observation is dated separately. No local numerical worker was resumed.
+The [current validation table](README.md#2-regulatory-network-memory) is the
+canonical summary of verified results through **28 November 2026 UTC**. Each
+linked cloud observation has its own date; terminal job status is separate from
+scientific validation. This avoids maintaining conflicting copies of the same
+large status table in two files.
 
-| Computation | Current cloud run | Observed state |
-|---|---|---|
-| Tyson initial inventory | [Complete release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-tyson-complete-20261126) · [Fresh audit](docs/evidence/tyson-full-inventory-audit-20261126.json) | All 58 cases audited: 55 pass, three fail, 2,189 branch records, no unresolved conditional decisions. All sixteen original ZIPs published and freshly reproduced. Initial evidence recovery complete; no whole-model numerical pass |
-| François separate Linux inventory | [Published evidence and reproduction guide](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-francois-inventory-20261125) · [Fresh-download verification](docs/evidence/francois-release-verification-20261125.json) | All 118 cases covered; 80 pass, 38 retain failures and six conditional decisions remain unresolved. All sixteen original ZIPs published and the recorded audit reproduced. Full raw trajectory arrays are unavailable |
-| Vilar precision diagnostics | [Complete retained selection](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-retained-20261126) · [Fresh reproduction](docs/evidence/vilar-retained-release-verification-20261126.json) | All 17 partitions retained in scope; 13 complete diagnostics and 39 arrays reproduced. Four agreements include the baseline; nine retain native mismatches. Four checkpoints advanced 510–516 samples with old prefixes unchanged. Their next four-task continuation is queued |
-| Fuss complete case controls | [Full 32-partition evidence](docs/evidence/fuss-continuation-audit-20261126T2200.json) · [Original full continuation bindings](docs/evidence/checkpoint-continuations-20261126.json) | Seven new outputs plus 25 retained outputs: 1,584 complete arrays, all 1,539 earlier arrays unchanged, 45 additions; 375 complete branches pass all 2,250 comparisons. Twenty-five continuation jobs remain pending at the captured observation. Full 1,309-branch and eighteen-case coverage remains required |
-| Ueda complete case controls | [Complete evidence release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-ueda-complete-20261121) | All four failed cases recovered; 323 branches, 1,292 arrays and 1,938 passing comparisons; original ZIPs and offline reproduction guide published |
-| Rohwer breaking diagnostics, network 35 / BioModel 38 | [Generation-3 collection and full retained scope](docs/evidence/rohwer-generation3-audit-20261126.json) | Seventeen new archives audited; fifteen generation-2 outputs retained and their bytes reverified. Full first-stage totals: 2,223 arrays, all 2,027 previous arrays preserved, 196 additions; 528 terminal outcomes contain 426 agreements, 36 mismatches and 66 recorded integration failures. Available comparisons pass 2,919/3,084. Eighty interrupted and 142 unstarted diagnostics remain in the full 750-branch selection |
-| Marhl high-precision diagnostics | [Latest full-selection audit](docs/evidence/marhl-initial-continuation-audit-20261126.json) · [Four-checkpoint continuation](docs/evidence/marhl-initial-four-continuation-20261126.json) · [Queue-expiry recovery](docs/evidence/marhl-queue-recovery-20261126.json) | 180 complete arrays and 23 agreeing branches; 138/138 comparisons pass. Four earlier continuation checkpoints advanced 17,510–32,250 samples with exact prefix preservation. Their next run and 31 replacement tasks for confirmed queue expiry are queued. Completed tasks 34 and 1047 remain retained. All 1,520 tasks remain required |
-| Ciliberto breaking diagnostics, network 28 / BioModel 697 | [Complete diagnostic audit](docs/evidence/ciliberto-first-complete-20261121.json) | All 260 branches and 1,040 arrays audited; 257 branches pass, three retain mismatches; all 24.11 GB of original ZIPs preserved |
-| Ciliberto complete later controls | [Original full run](https://github.com/m9h/GRN_ODE/actions/runs/44412503884) · [Storage inventory and streaming audit](docs/evidence/ciliberto-storage-and-streaming-20261126.json) | Run unfinished; latest scientific audit covers three partitions, 81 branches, 324 arrays. The captured 177 original ZIPs total 434 GB. Bounded-storage transport/audit is implemented; corrected one-archive pilot queued. All 6,859 controls remain required |
-| Rohwer complete later controls | [197-output scientific audit](docs/evidence/rohwer-later-audit-20261126.json) · [Batch 0](https://github.com/m9h/GRN_ODE/actions/runs/44419997278) · [Batch 1](https://github.com/m9h/GRN_ODE/actions/runs/44420020715) | All 18.03 GB of captured archives verified: 5,324 trajectories and 1,216 terminal diagnostics (1,141 agreements, 43 mismatches, 32 integration failures). Available comparisons pass 7,075/7,174. All sixteen previously audited outputs and their branch audits remain unchanged. The full 512-partition selection retains 314 pending jobs and one missing output from its preserved API snapshot; later outputs need a new capture. All 10,924 later-control branches remain required |
-
-The [cloud snapshot](docs/evidence/cloud-execution-status-20261126.json) records
-actual job states and their observation times. The dated records below preserve
-earlier stages of the work; their queued/running states describe those older
-observations. The table above is the current summary.
+The latest additions are the [complete François native-capture audit](docs/evidence/francois-native-capture-audit-20261128.json),
+[1,666 verified Fuss trajectories](docs/evidence/fuss-continuation-audit-20261128.json),
+and [Vilar partition 9's additional 516 samples](docs/evidence/vilar-partition9-checkpoint-audit-20261127.json).
+None adds a whole-model pass. The [validation guide](docs/kinetics-validation.md)
+explains their scientific value and limits. No local numerical worker was resumed.
 
 ## Earlier evidence and execution history
 

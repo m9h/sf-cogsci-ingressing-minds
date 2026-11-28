@@ -1,0 +1,2192 @@
+{
+  "snapshot_label": "2026-11-28T19:05Z",
+  "description": "Saved partial cloud observation; scientific audits are reported separately. No job was dispatched or cancelled by this summary.",
+  "runs": [
+    {
+      "run_id": 45703326499,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45703326499",
+      "source_sha256": "d1c9a77927250f261ffc77ed935c7edd3293305af5417f882a8894b3095a3216",
+      "total_jobs": 33,
+      "observed_jobs": 33,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 1
+        },
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "count": 32
+        }
+      ],
+      "jobs": [
+        {
+          "id": 139518811769,
+          "name": "validation",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-25T22:01:13Z",
+          "completed_at": "2026-11-25T22:14:13Z"
+        },
+        {
+          "id": 139546687606,
+          "name": "rohwer-checkpoint-continuation-5",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-25T22:16:40Z",
+          "completed_at": "2026-11-26T03:41:43Z"
+        },
+        {
+          "id": 139546687617,
+          "name": "rohwer-checkpoint-continuation-4",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-25T23:49:55Z",
+          "completed_at": "2026-11-26T05:16:46Z"
+        },
+        {
+          "id": 139546687649,
+          "name": "rohwer-checkpoint-continuation-2",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T02:00:52Z",
+          "completed_at": "2026-11-26T07:27:10Z"
+        },
+        {
+          "id": 139546687666,
+          "name": "rohwer-checkpoint-continuation-7",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T03:51:31Z",
+          "completed_at": "2026-11-26T05:18:11Z"
+        },
+        {
+          "id": 139546687667,
+          "name": "rohwer-checkpoint-continuation-11",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T12:20:09Z",
+          "completed_at": "2026-11-26T17:07:44Z"
+        },
+        {
+          "id": 139546687680,
+          "name": "rohwer-checkpoint-continuation-9",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T09:01:51Z",
+          "completed_at": "2026-11-26T14:29:04Z"
+        },
+        {
+          "id": 139546687684,
+          "name": "rohwer-checkpoint-continuation-6",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-25T22:21:56Z",
+          "completed_at": "2026-11-26T03:50:21Z"
+        },
+        {
+          "id": 139546687698,
+          "name": "rohwer-checkpoint-continuation-16",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T18:28:04Z",
+          "completed_at": "2026-11-26T23:58:25Z"
+        },
+        {
+          "id": 139546687705,
+          "name": "rohwer-checkpoint-continuation-17",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T20:07:11Z",
+          "completed_at": "2026-11-26T20:16:08Z"
+        },
+        {
+          "id": 139546687708,
+          "name": "rohwer-checkpoint-continuation-10",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T11:49:49Z",
+          "completed_at": "2026-11-26T17:19:21Z"
+        },
+        {
+          "id": 139546687710,
+          "name": "rohwer-checkpoint-continuation-8",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T08:52:28Z",
+          "completed_at": "2026-11-26T14:21:21Z"
+        },
+        {
+          "id": 139546687750,
+          "name": "rohwer-checkpoint-continuation-12",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T13:00:08Z",
+          "completed_at": "2026-11-26T13:06:48Z"
+        },
+        {
+          "id": 139546687751,
+          "name": "rohwer-checkpoint-continuation-14",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T15:57:43Z",
+          "completed_at": "2026-11-26T20:02:10Z"
+        },
+        {
+          "id": 139546687782,
+          "name": "rohwer-checkpoint-continuation-1",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T03:41:44Z",
+          "completed_at": "2026-11-26T09:11:51Z"
+        },
+        {
+          "id": 139546687811,
+          "name": "rohwer-checkpoint-continuation-13",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T13:44:07Z",
+          "completed_at": "2026-11-26T13:50:57Z"
+        },
+        {
+          "id": 139546687823,
+          "name": "rohwer-checkpoint-continuation-0",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T01:35:26Z",
+          "completed_at": "2026-11-26T07:01:47Z"
+        },
+        {
+          "id": 139546687828,
+          "name": "rohwer-checkpoint-continuation-3",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T02:16:25Z",
+          "completed_at": "2026-11-26T07:45:42Z"
+        },
+        {
+          "id": 139546687946,
+          "name": "rohwer-checkpoint-continuation-15",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T17:45:22Z",
+          "completed_at": "2026-11-26T17:53:58Z"
+        },
+        {
+          "id": 139546690188,
+          "name": "rohwer-checkpoint-continuation-18",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T22:32:19Z",
+          "completed_at": "2026-11-27T03:57:19Z"
+        },
+        {
+          "id": 139546690256,
+          "name": "rohwer-checkpoint-continuation-19",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T01:46:58Z",
+          "completed_at": "2026-11-27T07:12:43Z"
+        },
+        {
+          "id": 139546690335,
+          "name": "rohwer-checkpoint-continuation-20",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T04:01:06Z",
+          "completed_at": "2026-11-27T09:27:41Z"
+        },
+        {
+          "id": 139546690473,
+          "name": "rohwer-checkpoint-continuation-21",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T04:16:25Z",
+          "completed_at": "2026-11-27T09:42:33Z"
+        },
+        {
+          "id": 139546690513,
+          "name": "rohwer-checkpoint-continuation-23",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T05:29:22Z",
+          "completed_at": "2026-11-27T10:55:08Z"
+        },
+        {
+          "id": 139546690587,
+          "name": "rohwer-checkpoint-continuation-22",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T05:16:03Z",
+          "completed_at": "2026-11-27T10:43:38Z"
+        },
+        {
+          "id": 139546690613,
+          "name": "rohwer-checkpoint-continuation-24",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T07:16:42Z",
+          "completed_at": "2026-11-27T12:45:07Z"
+        },
+        {
+          "id": 139546690781,
+          "name": "rohwer-checkpoint-continuation-25",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T11:35:31Z",
+          "completed_at": "2026-11-27T17:00:51Z"
+        },
+        {
+          "id": 139546691000,
+          "name": "rohwer-checkpoint-continuation-27",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T13:26:13Z",
+          "completed_at": "2026-11-27T18:54:02Z"
+        },
+        {
+          "id": 139546691050,
+          "name": "rohwer-checkpoint-continuation-26",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T12:46:12Z",
+          "completed_at": "2026-11-27T18:15:39Z"
+        },
+        {
+          "id": 139546692675,
+          "name": "rohwer-checkpoint-continuation-28",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T14:15:40Z",
+          "completed_at": "2026-11-27T14:24:24Z"
+        },
+        {
+          "id": 139546692911,
+          "name": "rohwer-checkpoint-continuation-29",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T16:29:35Z",
+          "completed_at": "2026-11-27T21:56:33Z"
+        },
+        {
+          "id": 139546693099,
+          "name": "rohwer-checkpoint-continuation-30",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T18:23:58Z",
+          "completed_at": "2026-11-27T23:50:32Z"
+        },
+        {
+          "id": 139546693269,
+          "name": "rohwer-checkpoint-continuation-31",
+          "head_sha": "fcf7fd8cf975bc9171370e05789661d9da4d35b4",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T20:33:36Z",
+          "completed_at": "2026-11-28T02:03:42Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45761582215,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45761582215",
+      "source_sha256": "1260f2f77256774400666b3f093c4da09eb7cd390470d3177e727f501a37ba0a",
+      "total_jobs": 31,
+      "observed_jobs": 31,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 1
+        },
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "count": 30
+        }
+      ],
+      "jobs": [
+        {
+          "id": 139712591348,
+          "name": "validation",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-26T06:10:18Z",
+          "completed_at": "2026-11-26T06:12:36Z"
+        },
+        {
+          "id": 139728925640,
+          "name": "scipy-case-partition-12",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T20:02:12Z",
+          "completed_at": "2026-11-27T01:33:21Z"
+        },
+        {
+          "id": 139728925645,
+          "name": "scipy-case-partition-10",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T15:50:05Z",
+          "completed_at": "2026-11-26T21:21:03Z"
+        },
+        {
+          "id": 139728925651,
+          "name": "scipy-case-partition-3",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T10:40:33Z",
+          "completed_at": "2026-11-26T16:11:26Z"
+        },
+        {
+          "id": 139728925657,
+          "name": "scipy-case-partition-4",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T22:36:57Z",
+          "completed_at": "2026-11-27T04:08:22Z"
+        },
+        {
+          "id": 139728925660,
+          "name": "scipy-case-partition-5",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T09:11:53Z",
+          "completed_at": "2026-11-26T14:42:54Z"
+        },
+        {
+          "id": 139728925665,
+          "name": "scipy-case-partition-14",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T14:12:09Z",
+          "completed_at": "2026-11-26T19:42:54Z"
+        },
+        {
+          "id": 139728925668,
+          "name": "scipy-case-partition-0",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T00:40:07Z",
+          "completed_at": "2026-11-27T06:10:53Z"
+        },
+        {
+          "id": 139728925675,
+          "name": "scipy-case-partition-2",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T14:37:29Z",
+          "completed_at": "2026-11-26T20:08:13Z"
+        },
+        {
+          "id": 139728925679,
+          "name": "scipy-case-partition-1",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T16:11:28Z",
+          "completed_at": "2026-11-26T21:42:32Z"
+        },
+        {
+          "id": 139728925683,
+          "name": "scipy-case-partition-19",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T02:31:11Z",
+          "completed_at": "2026-11-27T08:02:24Z"
+        },
+        {
+          "id": 139728925686,
+          "name": "scipy-case-partition-9",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T20:16:09Z",
+          "completed_at": "2026-11-27T01:46:57Z"
+        },
+        {
+          "id": 139728925690,
+          "name": "scipy-case-partition-6",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T20:36:57Z",
+          "completed_at": "2026-11-27T02:07:50Z"
+        },
+        {
+          "id": 139728925693,
+          "name": "scipy-case-partition-18",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T02:20:33Z",
+          "completed_at": "2026-11-27T07:51:45Z"
+        },
+        {
+          "id": 139728925699,
+          "name": "scipy-case-partition-22",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T08:14:25Z",
+          "completed_at": "2026-11-27T13:45:11Z"
+        },
+        {
+          "id": 139728925709,
+          "name": "scipy-case-partition-16",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T21:52:11Z",
+          "completed_at": "2026-11-27T03:23:50Z"
+        },
+        {
+          "id": 139728925710,
+          "name": "scipy-case-partition-23",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T08:36:44Z",
+          "completed_at": "2026-11-27T14:07:32Z"
+        },
+        {
+          "id": 139728925713,
+          "name": "scipy-case-partition-15",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T13:54:55Z",
+          "completed_at": "2026-11-26T19:21:35Z"
+        },
+        {
+          "id": 139728925720,
+          "name": "scipy-case-partition-17",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T22:43:34Z",
+          "completed_at": "2026-11-27T04:14:24Z"
+        },
+        {
+          "id": 139728925724,
+          "name": "scipy-case-partition-25",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T11:14:42Z",
+          "completed_at": "2026-11-27T16:45:45Z"
+        },
+        {
+          "id": 139728925737,
+          "name": "scipy-case-partition-13",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T22:30:00Z",
+          "completed_at": "2026-11-27T04:01:04Z"
+        },
+        {
+          "id": 139728925738,
+          "name": "scipy-case-partition-26",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T12:02:04Z",
+          "completed_at": "2026-11-27T17:32:48Z"
+        },
+        {
+          "id": 139728925754,
+          "name": "scipy-case-partition-7",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-26T23:58:27Z",
+          "completed_at": "2026-11-27T05:29:20Z"
+        },
+        {
+          "id": 139728925778,
+          "name": "scipy-case-partition-24",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T09:18:19Z",
+          "completed_at": "2026-11-27T14:49:07Z"
+        },
+        {
+          "id": 139728925780,
+          "name": "scipy-case-partition-21",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T06:31:03Z",
+          "completed_at": "2026-11-27T12:02:02Z"
+        },
+        {
+          "id": 139728925784,
+          "name": "scipy-case-partition-20",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T05:58:20Z",
+          "completed_at": "2026-11-27T11:29:08Z"
+        },
+        {
+          "id": 139728925872,
+          "name": "scipy-case-partition-27",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T15:34:32Z",
+          "completed_at": "2026-11-27T21:05:35Z"
+        },
+        {
+          "id": 139728927224,
+          "name": "scipy-case-partition-28",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T17:08:44Z",
+          "completed_at": "2026-11-27T22:36:33Z"
+        },
+        {
+          "id": 139728927330,
+          "name": "scipy-case-partition-29",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T17:32:51Z",
+          "completed_at": "2026-11-27T23:04:15Z"
+        },
+        {
+          "id": 139728927363,
+          "name": "scipy-case-partition-31",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T19:47:41Z",
+          "completed_at": "2026-11-28T01:18:39Z"
+        },
+        {
+          "id": 139728927491,
+          "name": "scipy-case-partition-30",
+          "head_sha": "1e09feb192eed1c7be6e59f5771518e49906f026",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T18:54:03Z",
+          "completed_at": "2026-11-28T00:24:49Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45893802753,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45893802753",
+      "source_sha256": "c2d2f42bf9aa9911c13d5c6f0ccc7ecd92bdee76bba68eb2b8d55fc11992e005",
+      "total_jobs": 5,
+      "observed_jobs": 5,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 1
+        },
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "count": 4
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140162635582,
+          "name": "precision-checkpoints",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-26T22:28:36Z",
+          "completed_at": "2026-11-26T22:29:23Z"
+        },
+        {
+          "id": 140199856163,
+          "name": "precision-model-35-partition-11",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T03:06:47Z",
+          "completed_at": "2026-11-27T07:09:04Z"
+        },
+        {
+          "id": 140199856212,
+          "name": "precision-model-35-partition-9",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T01:33:24Z",
+          "completed_at": "2026-11-27T05:35:47Z"
+        },
+        {
+          "id": 140199856242,
+          "name": "precision-model-35-partition-8",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T04:08:25Z",
+          "completed_at": "2026-11-27T08:11:28Z"
+        },
+        {
+          "id": 140199856311,
+          "name": "precision-model-35-partition-16",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T03:34:01Z",
+          "completed_at": "2026-11-27T07:35:34Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45906265133,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45906265133",
+      "source_sha256": "abb4429608e99209b0774e47c132ccf76707b19af8f63c4d59445eb44fa68259",
+      "total_jobs": 2,
+      "observed_jobs": 2,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 2
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140203622721,
+          "name": "validation",
+          "head_sha": "3eb1a191bd9531435cbd949680c1637ab3c9529c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T04:14:26Z",
+          "completed_at": "2026-11-27T04:16:23Z"
+        },
+        {
+          "id": 140308609002,
+          "name": "ciliberto-later-controls-43",
+          "head_sha": "3eb1a191bd9531435cbd949680c1637ab3c9529c",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T11:04:56Z",
+          "completed_at": "2026-11-27T14:21:15Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45907634050,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45907634050",
+      "source_sha256": "8a84c36c2169e269439547661817c5122f15b9dbb4082fc7b5db2d8e8e831f2d",
+      "total_jobs": 2,
+      "observed_jobs": 2,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 1
+        },
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "count": 1
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140208096800,
+          "name": "validation",
+          "head_sha": "9cfc3ea9b9fdb022aa2c5bc9a9a9d04582924d5d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T07:36:22Z",
+          "completed_at": "2026-11-27T07:38:12Z"
+        },
+        {
+          "id": 140374741197,
+          "name": "rohwer-later-controls-batch-0-partition-23",
+          "head_sha": "9cfc3ea9b9fdb022aa2c5bc9a9a9d04582924d5d",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T11:07:16Z",
+          "completed_at": "2026-11-27T16:28:27Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45910304847,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45910304847",
+      "source_sha256": "3413e10162fc9888fb92d73a8c1aa845129ae3e583e9d6a87e2c50a0a5cf9e2a",
+      "total_jobs": 5,
+      "observed_jobs": 5,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 1
+        },
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "count": 4
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140216805034,
+          "name": "validation",
+          "head_sha": "762d8812b516c10e90892a230a0baee3423988b6",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T06:25:17Z",
+          "completed_at": "2026-11-27T06:29:50Z"
+        },
+        {
+          "id": 140350466110,
+          "name": "rohwer-later-continuation-0",
+          "head_sha": "762d8812b516c10e90892a230a0baee3423988b6",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T10:32:16Z",
+          "completed_at": "2026-11-27T15:55:14Z"
+        },
+        {
+          "id": 140350466125,
+          "name": "rohwer-later-continuation-44",
+          "head_sha": "762d8812b516c10e90892a230a0baee3423988b6",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T14:49:09Z",
+          "completed_at": "2026-11-27T20:11:38Z"
+        },
+        {
+          "id": 140350466137,
+          "name": "rohwer-later-continuation-2",
+          "head_sha": "762d8812b516c10e90892a230a0baee3423988b6",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T18:37:49Z",
+          "completed_at": "2026-11-28T00:01:02Z"
+        },
+        {
+          "id": 140350466159,
+          "name": "rohwer-later-continuation-1",
+          "head_sha": "762d8812b516c10e90892a230a0baee3423988b6",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T15:14:35Z",
+          "completed_at": "2026-11-27T20:37:22Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45927750202,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45927750202",
+      "source_sha256": "bf8ab205aa8f23b686fa36c24f2bee09c6d5a680d8368726170374631f47c068",
+      "total_jobs": 197,
+      "observed_jobs": 100,
+      "complete_job_inventory": false,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 42
+        },
+        {
+          "status": "queued",
+          "conclusion": null,
+          "count": 58
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140273002035,
+          "name": "validation",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T08:27:54Z",
+          "completed_at": "2026-11-27T08:35:16Z"
+        },
+        {
+          "id": 140397375957,
+          "name": "preserve-ciliberto-archive-13",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T01:18:55Z",
+          "completed_at": "2026-11-28T01:22:56Z"
+        },
+        {
+          "id": 140397375961,
+          "name": "preserve-ciliberto-archive-2",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T14:07:33Z",
+          "completed_at": "2026-11-27T14:10:12Z"
+        },
+        {
+          "id": 140397375976,
+          "name": "preserve-ciliberto-archive-7",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T22:07:02Z",
+          "completed_at": "2026-11-27T22:10:16Z"
+        },
+        {
+          "id": 140397376012,
+          "name": "preserve-ciliberto-archive-1",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T12:49:21Z",
+          "completed_at": "2026-11-27T12:52:34Z"
+        },
+        {
+          "id": 140397376058,
+          "name": "preserve-ciliberto-archive-10",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T00:09:55Z",
+          "completed_at": "2026-11-28T00:14:03Z"
+        },
+        {
+          "id": 140397376069,
+          "name": "preserve-ciliberto-archive-3",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T17:29:49Z",
+          "completed_at": "2026-11-27T17:32:30Z"
+        },
+        {
+          "id": 140397376073,
+          "name": "preserve-ciliberto-archive-8",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T23:04:17Z",
+          "completed_at": "2026-11-27T23:07:41Z"
+        },
+        {
+          "id": 140397376074,
+          "name": "preserve-ciliberto-archive-11",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T00:39:11Z",
+          "completed_at": "2026-11-28T00:41:47Z"
+        },
+        {
+          "id": 140397376085,
+          "name": "preserve-ciliberto-archive-14",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T01:34:45Z",
+          "completed_at": "2026-11-28T01:40:12Z"
+        },
+        {
+          "id": 140397376096,
+          "name": "preserve-ciliberto-archive-5",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T18:34:22Z",
+          "completed_at": "2026-11-27T18:37:47Z"
+        },
+        {
+          "id": 140397376127,
+          "name": "preserve-ciliberto-archive-9",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T23:25:43Z",
+          "completed_at": "2026-11-27T23:28:19Z"
+        },
+        {
+          "id": 140397376161,
+          "name": "preserve-ciliberto-archive-12",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T01:10:07Z",
+          "completed_at": "2026-11-28T01:12:48Z"
+        },
+        {
+          "id": 140397376257,
+          "name": "preserve-ciliberto-archive-6",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T21:19:59Z",
+          "completed_at": "2026-11-27T21:23:48Z"
+        },
+        {
+          "id": 140397376280,
+          "name": "preserve-ciliberto-archive-4",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T18:15:42Z",
+          "completed_at": "2026-11-27T18:23:46Z"
+        },
+        {
+          "id": 140397378331,
+          "name": "preserve-ciliberto-archive-15",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T01:40:14Z",
+          "completed_at": "2026-11-28T01:44:38Z"
+        },
+        {
+          "id": 140397378404,
+          "name": "preserve-ciliberto-archive-17",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T04:17:19Z",
+          "completed_at": "2026-11-28T04:20:10Z"
+        },
+        {
+          "id": 140397378493,
+          "name": "preserve-ciliberto-archive-16",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T02:54:39Z",
+          "completed_at": "2026-11-28T02:57:46Z"
+        },
+        {
+          "id": 140397378496,
+          "name": "preserve-ciliberto-archive-18",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T04:20:12Z",
+          "completed_at": "2026-11-28T04:22:50Z"
+        },
+        {
+          "id": 140397378508,
+          "name": "preserve-ciliberto-archive-19",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T05:06:20Z",
+          "completed_at": "2026-11-28T05:08:53Z"
+        },
+        {
+          "id": 140397378675,
+          "name": "preserve-ciliberto-archive-23",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T08:20:38Z",
+          "completed_at": "2026-11-28T08:23:11Z"
+        },
+        {
+          "id": 140397378712,
+          "name": "preserve-ciliberto-archive-21",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T07:56:06Z",
+          "completed_at": "2026-11-28T08:00:41Z"
+        },
+        {
+          "id": 140397378720,
+          "name": "preserve-ciliberto-archive-20",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T05:06:27Z",
+          "completed_at": "2026-11-28T05:09:02Z"
+        },
+        {
+          "id": 140397378791,
+          "name": "preserve-ciliberto-archive-22",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T08:17:21Z",
+          "completed_at": "2026-11-28T08:20:32Z"
+        },
+        {
+          "id": 140397379006,
+          "name": "preserve-ciliberto-archive-24",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T08:54:16Z",
+          "completed_at": "2026-11-28T08:57:38Z"
+        },
+        {
+          "id": 140397380569,
+          "name": "preserve-ciliberto-archive-27",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T12:57:29Z",
+          "completed_at": "2026-11-28T13:00:47Z"
+        },
+        {
+          "id": 140397380636,
+          "name": "preserve-ciliberto-archive-29",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:24:50Z",
+          "completed_at": "2026-11-28T13:27:28Z"
+        },
+        {
+          "id": 140397380673,
+          "name": "preserve-ciliberto-archive-25",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T10:33:52Z",
+          "completed_at": "2026-11-28T10:36:31Z"
+        },
+        {
+          "id": 140397380771,
+          "name": "preserve-ciliberto-archive-28",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:01:00Z",
+          "completed_at": "2026-11-28T13:04:24Z"
+        },
+        {
+          "id": 140397380787,
+          "name": "preserve-ciliberto-archive-26",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T10:35:05Z",
+          "completed_at": "2026-11-28T10:38:08Z"
+        },
+        {
+          "id": 140397380804,
+          "name": "preserve-ciliberto-archive-32",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:46:38Z",
+          "completed_at": "2026-11-28T13:51:10Z"
+        },
+        {
+          "id": 140397380808,
+          "name": "preserve-ciliberto-archive-30",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:33:03Z",
+          "completed_at": "2026-11-28T13:37:44Z"
+        },
+        {
+          "id": 140397380832,
+          "name": "preserve-ciliberto-archive-31",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:43:51Z",
+          "completed_at": "2026-11-28T13:46:36Z"
+        },
+        {
+          "id": 140397381157,
+          "name": "preserve-ciliberto-archive-33",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T15:23:53Z",
+          "completed_at": "2026-11-28T15:26:50Z"
+        },
+        {
+          "id": 140397381218,
+          "name": "preserve-ciliberto-archive-34",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T15:42:19Z",
+          "completed_at": "2026-11-28T15:46:43Z"
+        },
+        {
+          "id": 140397382663,
+          "name": "preserve-ciliberto-archive-35",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T15:57:56Z",
+          "completed_at": "2026-11-28T16:00:32Z"
+        },
+        {
+          "id": 140397382739,
+          "name": "preserve-ciliberto-archive-37",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T16:06:26Z",
+          "completed_at": "2026-11-28T16:10:28Z"
+        },
+        {
+          "id": 140397382852,
+          "name": "preserve-ciliberto-archive-38",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T17:31:22Z",
+          "completed_at": "2026-11-28T17:34:29Z"
+        },
+        {
+          "id": 140397383084,
+          "name": "preserve-ciliberto-archive-39",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:03:46Z",
+          "completed_at": "2026-11-28T18:06:26Z"
+        },
+        {
+          "id": 140397383117,
+          "name": "preserve-ciliberto-archive-36",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T16:06:20Z",
+          "completed_at": "2026-11-28T16:08:56Z"
+        },
+        {
+          "id": 140397383230,
+          "name": "preserve-ciliberto-archive-41",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:49:12Z",
+          "completed_at": "2026-11-28T18:51:46Z"
+        },
+        {
+          "id": 140397383282,
+          "name": "preserve-ciliberto-archive-44",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397383301,
+          "name": "preserve-ciliberto-archive-40",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:26:12Z",
+          "completed_at": "2026-11-28T18:30:32Z"
+        },
+        {
+          "id": 140397383345,
+          "name": "preserve-ciliberto-archive-42",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397384041,
+          "name": "preserve-ciliberto-archive-45",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397384650,
+          "name": "preserve-ciliberto-archive-46",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397384657,
+          "name": "preserve-ciliberto-archive-47",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397384973,
+          "name": "preserve-ciliberto-archive-49",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385013,
+          "name": "preserve-ciliberto-archive-48",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385309,
+          "name": "preserve-ciliberto-archive-50",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385392,
+          "name": "preserve-ciliberto-archive-51",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385548,
+          "name": "preserve-ciliberto-archive-52",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385720,
+          "name": "preserve-ciliberto-archive-53",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385770,
+          "name": "preserve-ciliberto-archive-54",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397385999,
+          "name": "preserve-ciliberto-archive-55",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397386703,
+          "name": "preserve-ciliberto-archive-57",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397386728,
+          "name": "preserve-ciliberto-archive-56",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397387173,
+          "name": "preserve-ciliberto-archive-58",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397387539,
+          "name": "preserve-ciliberto-archive-59",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397387850,
+          "name": "preserve-ciliberto-archive-60",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397388012,
+          "name": "preserve-ciliberto-archive-61",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397388016,
+          "name": "preserve-ciliberto-archive-62",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397388034,
+          "name": "preserve-ciliberto-archive-64",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397388041,
+          "name": "preserve-ciliberto-archive-63",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397388386,
+          "name": "preserve-ciliberto-archive-65",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:18Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397388885,
+          "name": "preserve-ciliberto-archive-66",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397389388,
+          "name": "preserve-ciliberto-archive-67",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397389649,
+          "name": "preserve-ciliberto-archive-68",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397389955,
+          "name": "preserve-ciliberto-archive-69",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397389995,
+          "name": "preserve-ciliberto-archive-71",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397390115,
+          "name": "preserve-ciliberto-archive-70",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397390172,
+          "name": "preserve-ciliberto-archive-72",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397390208,
+          "name": "preserve-ciliberto-archive-73",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397390321,
+          "name": "preserve-ciliberto-archive-74",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397390535,
+          "name": "preserve-ciliberto-archive-75",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397391035,
+          "name": "preserve-ciliberto-archive-76",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397391467,
+          "name": "preserve-ciliberto-archive-77",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397391777,
+          "name": "preserve-ciliberto-archive-78",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397391824,
+          "name": "preserve-ciliberto-archive-79",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397391864,
+          "name": "preserve-ciliberto-archive-80",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397392089,
+          "name": "preserve-ciliberto-archive-82",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397392092,
+          "name": "preserve-ciliberto-archive-81",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397392200,
+          "name": "preserve-ciliberto-archive-83",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397392270,
+          "name": "preserve-ciliberto-archive-84",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397392357,
+          "name": "preserve-ciliberto-archive-85",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397392851,
+          "name": "preserve-ciliberto-archive-86",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397393634,
+          "name": "preserve-ciliberto-archive-87",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397393854,
+          "name": "preserve-ciliberto-archive-90",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394062,
+          "name": "preserve-ciliberto-archive-89",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394174,
+          "name": "preserve-ciliberto-archive-93",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394216,
+          "name": "preserve-ciliberto-archive-92",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394263,
+          "name": "preserve-ciliberto-archive-88",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394409,
+          "name": "preserve-ciliberto-archive-91",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394420,
+          "name": "preserve-ciliberto-archive-94",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394631,
+          "name": "preserve-ciliberto-archive-95",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397394679,
+          "name": "preserve-ciliberto-archive-96",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:19Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397395732,
+          "name": "preserve-ciliberto-archive-97",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:20Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397395821,
+          "name": "preserve-ciliberto-archive-98",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:20Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397396153,
+          "name": "preserve-ciliberto-archive-99",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:20Z",
+          "completed_at": null
+        },
+        {
+          "id": 140397396205,
+          "name": "preserve-ciliberto-archive-100",
+          "head_sha": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-11-27T08:35:20Z",
+          "completed_at": null
+        }
+      ]
+    },
+    {
+      "run_id": 45932929193,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45932929193",
+      "source_sha256": "0d07e278351b157169d40838b2d8aaec8860cc796f13cd8a11310c189eb8f40a",
+      "total_jobs": 42,
+      "observed_jobs": 42,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 42
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140289467123,
+          "name": "validation",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T12:16:23Z",
+          "completed_at": "2026-11-27T12:17:03Z"
+        },
+        {
+          "id": 140499935323,
+          "name": "francois-native-branch-1",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T21:26:38Z",
+          "completed_at": "2026-11-27T21:27:49Z"
+        },
+        {
+          "id": 140499935340,
+          "name": "francois-native-branch-2",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T23:53:30Z",
+          "completed_at": "2026-11-27T23:54:03Z"
+        },
+        {
+          "id": 140499935345,
+          "name": "francois-native-branch-3",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T16:04:57Z",
+          "completed_at": "2026-11-27T16:05:35Z"
+        },
+        {
+          "id": 140499935356,
+          "name": "francois-native-branch-0",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T00:09:25Z",
+          "completed_at": "2026-11-28T00:09:53Z"
+        },
+        {
+          "id": 140499935367,
+          "name": "francois-native-branch-5",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T00:38:35Z",
+          "completed_at": "2026-11-28T00:39:10Z"
+        },
+        {
+          "id": 140499935378,
+          "name": "francois-native-branch-9",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T02:53:50Z",
+          "completed_at": "2026-11-28T02:54:24Z"
+        },
+        {
+          "id": 140499935409,
+          "name": "francois-native-branch-10",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T02:57:43Z",
+          "completed_at": "2026-11-28T02:58:22Z"
+        },
+        {
+          "id": 140499935416,
+          "name": "francois-native-branch-4",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T00:24:51Z",
+          "completed_at": "2026-11-28T00:25:27Z"
+        },
+        {
+          "id": 140499935450,
+          "name": "francois-native-branch-6",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T01:23:15Z",
+          "completed_at": "2026-11-28T01:23:47Z"
+        },
+        {
+          "id": 140499935456,
+          "name": "francois-native-branch-7",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T01:23:48Z",
+          "completed_at": "2026-11-28T01:24:27Z"
+        },
+        {
+          "id": 140499935481,
+          "name": "francois-native-branch-8",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T02:43:21Z",
+          "completed_at": "2026-11-28T02:43:49Z"
+        },
+        {
+          "id": 140499935652,
+          "name": "francois-native-branch-12",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T02:59:50Z",
+          "completed_at": "2026-11-28T03:00:38Z"
+        },
+        {
+          "id": 140499935723,
+          "name": "francois-native-branch-13",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T03:33:21Z",
+          "completed_at": "2026-11-28T03:33:59Z"
+        },
+        {
+          "id": 140499935759,
+          "name": "francois-native-branch-11",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T02:57:48Z",
+          "completed_at": "2026-11-28T02:59:48Z"
+        },
+        {
+          "id": 140499937561,
+          "name": "francois-native-branch-14",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T03:34:01Z",
+          "completed_at": "2026-11-28T03:37:30Z"
+        },
+        {
+          "id": 140499937616,
+          "name": "francois-native-branch-16",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T04:36:11Z",
+          "completed_at": "2026-11-28T04:37:00Z"
+        },
+        {
+          "id": 140499937703,
+          "name": "francois-native-branch-15",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T03:45:15Z",
+          "completed_at": "2026-11-28T03:48:57Z"
+        },
+        {
+          "id": 140499937712,
+          "name": "francois-native-branch-17",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T04:48:56Z",
+          "completed_at": "2026-11-28T04:49:34Z"
+        },
+        {
+          "id": 140499937890,
+          "name": "francois-native-branch-18",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T05:23:29Z",
+          "completed_at": "2026-11-28T05:24:05Z"
+        },
+        {
+          "id": 140499937952,
+          "name": "francois-native-branch-19",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T05:24:07Z",
+          "completed_at": "2026-11-28T05:24:54Z"
+        },
+        {
+          "id": 140499937978,
+          "name": "francois-native-branch-20",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T05:46:59Z",
+          "completed_at": "2026-11-28T05:47:40Z"
+        },
+        {
+          "id": 140499938077,
+          "name": "francois-native-branch-21",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T08:37:45Z",
+          "completed_at": "2026-11-28T08:38:24Z"
+        },
+        {
+          "id": 140499938091,
+          "name": "francois-native-branch-22",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T08:41:49Z",
+          "completed_at": "2026-11-28T08:48:37Z"
+        },
+        {
+          "id": 140499938857,
+          "name": "francois-native-branch-23",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T09:13:26Z",
+          "completed_at": "2026-11-28T09:13:59Z"
+        },
+        {
+          "id": 140499939683,
+          "name": "francois-native-branch-24",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T09:28:14Z",
+          "completed_at": "2026-11-28T09:28:53Z"
+        },
+        {
+          "id": 140499939751,
+          "name": "francois-native-branch-25",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T12:45:03Z",
+          "completed_at": "2026-11-28T12:45:46Z"
+        },
+        {
+          "id": 140499940182,
+          "name": "francois-native-branch-26",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:00:55Z",
+          "completed_at": "2026-11-28T13:01:26Z"
+        },
+        {
+          "id": 140499940215,
+          "name": "francois-native-branch-29",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:51:12Z",
+          "completed_at": "2026-11-28T13:52:03Z"
+        },
+        {
+          "id": 140499940223,
+          "name": "francois-native-branch-28",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:37:46Z",
+          "completed_at": "2026-11-28T13:38:21Z"
+        },
+        {
+          "id": 140499940277,
+          "name": "francois-native-branch-30",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T14:09:40Z",
+          "completed_at": "2026-11-28T14:10:17Z"
+        },
+        {
+          "id": 140499940293,
+          "name": "francois-native-branch-27",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T13:27:29Z",
+          "completed_at": "2026-11-28T13:28:06Z"
+        },
+        {
+          "id": 140499940362,
+          "name": "francois-native-branch-31",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T14:50:01Z",
+          "completed_at": "2026-11-28T14:50:47Z"
+        },
+        {
+          "id": 140499940710,
+          "name": "francois-native-branch-32",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T15:46:45Z",
+          "completed_at": "2026-11-28T15:47:20Z"
+        },
+        {
+          "id": 140499941736,
+          "name": "francois-native-branch-35",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T17:27:01Z",
+          "completed_at": "2026-11-28T17:27:35Z"
+        },
+        {
+          "id": 140499941806,
+          "name": "francois-native-branch-34",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T16:10:30Z",
+          "completed_at": "2026-11-28T16:11:11Z"
+        },
+        {
+          "id": 140499941838,
+          "name": "francois-native-branch-33",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T16:00:34Z",
+          "completed_at": "2026-11-28T16:06:18Z"
+        },
+        {
+          "id": 140499942235,
+          "name": "francois-native-branch-37",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:02:47Z",
+          "completed_at": "2026-11-28T18:03:44Z"
+        },
+        {
+          "id": 140499942314,
+          "name": "francois-native-branch-36",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T17:34:31Z",
+          "completed_at": "2026-11-28T17:41:05Z"
+        },
+        {
+          "id": 140499942405,
+          "name": "francois-native-branch-39",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:51:47Z",
+          "completed_at": "2026-11-28T18:52:22Z"
+        },
+        {
+          "id": 140499942418,
+          "name": "francois-native-branch-40",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:57:43Z",
+          "completed_at": "2026-11-28T18:58:14Z"
+        },
+        {
+          "id": 140499942525,
+          "name": "francois-native-branch-38",
+          "head_sha": "f93c067b30cf4b9820950699cedb668dece9437e",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-28T18:43:56Z",
+          "completed_at": "2026-11-28T18:44:33Z"
+        }
+      ]
+    },
+    {
+      "run_id": 45955751567,
+      "url": "https://github.com/m9h/GRN_ODE/actions/runs/45955751567",
+      "source_sha256": "07c12556ed20a076116d21474aed55852bbdf62e7fc942e43d4a22cadacdea3c",
+      "total_jobs": 2,
+      "observed_jobs": 2,
+      "complete_job_inventory": true,
+      "observed_job_statuses": [
+        {
+          "status": "completed",
+          "conclusion": "success",
+          "count": 1
+        },
+        {
+          "status": "completed",
+          "conclusion": "failure",
+          "count": 1
+        }
+      ],
+      "jobs": [
+        {
+          "id": 140361713885,
+          "name": "precision-checkpoints",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-11-27T11:35:43Z",
+          "completed_at": "2026-11-27T11:36:28Z"
+        },
+        {
+          "id": 140481405495,
+          "name": "precision-model-35-partition-9",
+          "head_sha": "09c5285fc1e7ec5a6aa99e19d2608729309e0089",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-11-27T13:41:44Z",
+          "completed_at": "2026-11-27T17:42:48Z"
+        }
+      ]
+    }
+  ]
+}
