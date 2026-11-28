@@ -37,7 +37,8 @@ large status table in two files.
 
 The latest additions are the [complete François native-capture audit](docs/evidence/francois-native-capture-audit-20261128.json),
 [1,666 verified Fuss trajectories](docs/evidence/fuss-continuation-audit-20261128.json),
-and [Vilar partition 9's additional 516 samples](docs/evidence/vilar-partition9-checkpoint-audit-20261127.json).
+and [all five latest Vilar checkpoint outputs](docs/evidence/vilar-terminal-checkpoint-audit-20261128.json),
+including four newly audited attempts that add 2,088 samples.
 None adds a whole-model pass. The [validation guide](docs/kinetics-validation.md)
 explains their scientific value and limits. No local numerical worker was resumed.
 

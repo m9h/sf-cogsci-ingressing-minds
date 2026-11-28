@@ -81,12 +81,27 @@ complete trajectories, for 1,666 in total, while preserving every previous
 array. Its 395 complete branches pass all 2,370 comparisons. The full
 1,309-branch, eighteen-case replay still requires additional evidence.
 
-The [Vilar checkpoint audit](evidence/vilar-partition9-checkpoint-audit-20261127.json)
-preserves the earlier samples exactly and adds 516, reaching 14,362 of 30,001
-after another 87 million integration steps. That is verified progress in an
-unfinished integration; it adds no complete trajectory or passing case. Such
-costs explain why an exhaustive numerical benchmark needs its own explicit
-budget and stopping criteria.
+The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
+checks every output from two terminal continuation runs. Four newly audited
+attempts add 2,088 observations after 352 million solver steps and 16.09 hours
+of recorded integration time. The already audited partition-9 parent remains
+preserved and is not counted again as new progress.
+
+| Partition | Latest saved samples | Required samples |
+|---|---:|---:|
+| 8 | 14,214 | 30,001 |
+| 9 | 14,843 | 30,001 |
+| 11 | 14,327 | 30,001 |
+| 16 | 13,965 | 30,001 |
+
+All prior samples are preserved bit for bit. None of these four integrations
+has completed; none adds a passing case. The thirteen previously completed
+partitions and 39 arrays remain unchanged. The [checkpoint supplement](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-terminal-20261128)
+preserves all five terminal output ZIPs and four direct-parent ZIPs with an
+offline reproduction guide. A [fresh download reproduces the progress and lineage audit](evidence/vilar-terminal-release-verification-20261128.json)
+without new simulations. These measured
+costs explain why exhaustive numerical validation needs an explicit budget and
+stopping criteria.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

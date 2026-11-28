@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-28T19:52:53.270449+00:00",
+  "release_id": 461818237,
+  "release_url": "https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-terminal-20261128",
+  "verified_release_assets": 3,
+  "all_bundle_members_verified": true,
+  "original_output_zips": 5,
+  "original_direct_parent_zips": 4,
+  "fresh_full_progress_and_lineage_audit_reproduced": true,
+  "original_progress_sha256": "9d69ef5b57b7d376e6bc888de0d3ba8972c3f1e4708b137e62d0703c97840d17",
+  "fresh_progress_sha256": "994a5833ba40cd51142a94bc9452f815e2d3741afeaff9c33e07b923da48c829",
+  "bundle_sha256": "2245e668939dc100431ddd15370fdec613ea438a193e770ef26272237ba451cc",
+  "collector_revision": "f189ca3145d4be660af67e9c5451203946008c4c",
+  "full_selected_partitions": 17,
+  "retained_complete_partitions": 13,
+  "retained_complete_arrays": 39,
+  "newly_audited_attempts": 4,
+  "newly_audited_samples": 2088,
+  "newly_audited_integration_steps": 352000000,
+  "newly_audited_integration_seconds": 57930.556425035,
+  "latest_saved_samples": {
+    "8": 14214,
+    "9": 14843,
+    "11": 14327,
+    "16": 13965
+  },
+  "new_complete_arrays": 0,
+  "new_case_passes": 0,
+  "new_model_passes": 0,
+  "integrations_performed": 0,
+  "workflows_dispatched": 0,
+  "goal_complete": false
+}
