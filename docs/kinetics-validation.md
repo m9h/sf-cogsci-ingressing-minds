@@ -116,6 +116,14 @@ without new simulations. These measured
 costs explain why exhaustive numerical validation needs an explicit budget and
 stopping criteria.
 
+The [Marhl audit](evidence/marhl-retained-audit-20261128.json) provides another
+reason for separating elapsed time from scientific progress. It adds seven
+complete trajectories and three agreeing branches, but none of its twelve
+selected cases has every required control. GitHub annotations confirm that seven
+continuation jobs expired after waiting 24 hours for a runner. A validation job
+also expired in the queue, preventing another seven tasks from starting. Those
+queue expirations are execution failures, not numerical or biological findings.
+
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological
 network, or the broader metaphysical interpretation discussed in the ingress

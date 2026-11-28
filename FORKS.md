@@ -45,7 +45,10 @@ audit](docs/evidence/rohwer-combined-audit-20261128.json) verifies 8,766 traject
 across both stages; the full case replay remains incomplete. None adds a whole-model pass. The [validation guide](docs/kinetics-validation.md)
 explains their scientific value and limits. [Ciliberto’s recovered partition 43](docs/evidence/ciliberto-recovered-output43-audit-20261128.json)
 adds 108 verified trajectories and closes its missing-output gap; the full
-74-case replay remains open. No local numerical worker was resumed.
+74-case replay remains open. The [Marhl full-scope audit](docs/evidence/marhl-retained-audit-20261128.json)
+adds seven complete trajectories and three agreeing branches, reaching 187
+trajectories and 26 branches; all twelve selected case checks remain incomplete.
+No local numerical worker was resumed.
 
 ## Earlier evidence and execution history
 
