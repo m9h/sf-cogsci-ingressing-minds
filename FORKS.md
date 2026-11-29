@@ -1,6 +1,6 @@
 # Forks, contributions and reproducible revisions
 
-Kinetics evidence updated **2026-11-28 UTC**; other fork and review snapshots are
+Kinetics evidence updated **2026-11-29 UTC**; other fork and review snapshots are
 retained from **2026-11-09**. Branch links follow ongoing work; revision links
 preserve the code examined. Review status can change after these dates.
 
@@ -30,10 +30,20 @@ evidence history.
 ## Current execution
 
 The [current validation table](README.md#2-regulatory-network-memory) is the
-canonical summary of verified results through **28 November 2026 UTC**. Each
+canonical summary of verified results through **29 November 2026 UTC**. Each
 linked cloud observation has its own date; terminal job status is separate from
 scientific validation. This avoids maintaining conflicting copies of the same
 large status table in two files.
+
+The [latest original-output inventory](docs/evidence/cloud-output-inventory-20261129.json)
+preserves every earlier archive identity and all original job bindings. Ciliberto
+has 255 original archives and no pending original jobs; its missing partition 43
+has a separately audited recovery. Fifty-five newly available original archives
+still need collection and audit. Rohwer has 59 additional original outputs
+available, with 213 original jobs running or queued at the observation.
+[Partition 200's release](docs/evidence/ciliberto-partition200-release-20261129.json)
+now reproduces the locally audited original ZIP checksum from fresh downloads;
+its numerical audit from the release copy is still pending.
 
 The latest additions are the [complete François native-capture audit](docs/evidence/francois-native-capture-audit-20261128.json),
 [1,785 verified Fuss trajectories from all requested outputs](docs/evidence/fuss-terminal-output-audit-20261128.json),

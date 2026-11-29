@@ -1,0 +1,108 @@
+{
+  "checked_at": "2026-11-29T00:55:49.184143+00:00",
+  "partition": 200,
+  "model_id": "BIOMD0000000697",
+  "source_revision": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+  "original_artifact": {
+    "archive_download_url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15167371183/zip",
+    "created_at": "2026-11-27T02:20:28Z",
+    "digest": "sha256:65f9dfe728b927094bfb86d47a7304709c4042e12ce745ac550ef031c14decaa",
+    "expired": false,
+    "expires_at": "2027-02-16T22:32:15Z",
+    "id": 15167371183,
+    "name": "ciliberto-controls-BIOMD0000000697-partition-200-attempt-1",
+    "node_id": "MDg6QXJ0aWZhY3QxNTE2NzM3MTE4Mw==",
+    "size_in_bytes": 2509969406,
+    "updated_at": "2026-11-27T02:20:28Z",
+    "url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15167371183",
+    "workflow_run": {
+      "head_branch": "kinetics-ciliberto-later-controls",
+      "head_repository_id": 1449801111,
+      "head_sha": "05232fa83c4be917455dc2d143a11253cb7773e6",
+      "id": 44412503884,
+      "repository_id": 1449801111
+    }
+  },
+  "release_url": "https://github.com/m9h/GRN_ODE/releases/tag/kinetics-ciliberto-archives-20261126-g06",
+  "receipt": {
+    "archive_bytes": 2509969406,
+    "archive_sha256": "sha256:65f9dfe728b927094bfb86d47a7304709c4042e12ce745ac550ef031c14decaa",
+    "artifact_id": 15167371183,
+    "fresh_download_verified": true,
+    "manifest_asset_id": 806401323,
+    "manifest_bytes": 1823,
+    "manifest_sha256": "5eab884585ce3f84a410899d26f6fa3927b0b02c60b74644d6c86e97371c19a3",
+    "release_id": 460057345,
+    "release_tag": "kinetics-ciliberto-archives-20261126-g06"
+  },
+  "manifest": {
+    "artifact": {
+      "digest": "sha256:65f9dfe728b927094bfb86d47a7304709c4042e12ce745ac550ef031c14decaa",
+      "id": 15167371183,
+      "name": "ciliberto-controls-BIOMD0000000697-partition-200-attempt-1",
+      "size_in_bytes": 2509969406,
+      "workflow_run": {
+        "head_branch": "kinetics-ciliberto-later-controls",
+        "head_repository_id": 1449801111,
+        "head_sha": "05232fa83c4be917455dc2d143a11253cb7773e6",
+        "id": 44412503884,
+        "repository_id": 1449801111
+      }
+    },
+    "chunk_bytes": 524288000,
+    "chunks": [
+      {
+        "asset_id": 806356393,
+        "index": 0,
+        "name": "artifact-15167371183.zip.part-0000",
+        "sha256": "50c4854a9fc3c7d1d3209bf06e33fa0486246a330dba143f0415557ca0b0d54a",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806365818,
+        "index": 1,
+        "name": "artifact-15167371183.zip.part-0001",
+        "sha256": "6902da6a48037bf56b13a961917120b91b139a4892f0537f5d5cd650fdb0bc03",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806375013,
+        "index": 2,
+        "name": "artifact-15167371183.zip.part-0002",
+        "sha256": "885fae92e182a073adea8c241b3fcb049542153fc7f634c8a157b000bc9fe3e2",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806384342,
+        "index": 3,
+        "name": "artifact-15167371183.zip.part-0003",
+        "sha256": "750f4e0d989e4c3896d8059a08b08d78ba9d38c0b323fb0e9afe0195f95a5597",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806393670,
+        "index": 4,
+        "name": "artifact-15167371183.zip.part-0004",
+        "sha256": "c67b26dece77930168268c028d4180f2319ce4db7f49b93d11a0afa6274d0ed4",
+        "size_in_bytes": 412817406
+      }
+    ],
+    "release_id": 460057345,
+    "release_tag": "kinetics-ciliberto-archives-20261126-g06",
+    "repository": "m9h/GRN_ODE",
+    "schema_version": 1
+  },
+  "all_fresh_chunk_downloads_reproduce_original_zip_checksum": true,
+  "original_zip_retained": true,
+  "original_numerical_audit_sha256": "d09bf255c9952fdc2dd8a7858ee204891f4ca28ac5706aafaa15d3ac422d8adc",
+  "original_verified_arrays": 108,
+  "original_agreeing_branches": 27,
+  "original_passing_comparisons": 162,
+  "fresh_release_numerical_audit_pending": true,
+  "full_partitions": 256,
+  "required_full_case_branches": 7334,
+  "required_cases": 74,
+  "numerical_integrations_performed": 0,
+  "new_scientific_case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}
