@@ -1,0 +1,527 @@
+{
+  "checked_at": "2026-11-29T02:22:10.430405+00:00",
+  "run_id": 46212966391,
+  "run_url": "https://github.com/m9h/GRN_ODE/actions/runs/46212966391",
+  "source_revision": "012f6dbb7d0734876bda9e349149bf658c5504b9",
+  "request_sha256": "0370e7d37998559c91136d763d15e2795ef080d62c2956aacd13715f82436331",
+  "dispatch_attempts": 1,
+  "validation_job_id": 141190572268,
+  "linux_validation_gate_passed": true,
+  "validation_steps": [
+    {
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 1,
+      "started_at": "2026-11-29T02:14:30Z",
+      "completed_at": "2026-11-29T02:14:31Z"
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 2,
+      "started_at": "2026-11-29T02:14:31Z",
+      "completed_at": "2026-11-29T02:14:40Z"
+    },
+    {
+      "name": "Run actions/setup-python@v5",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 3,
+      "started_at": "2026-11-29T02:14:40Z",
+      "completed_at": "2026-11-29T02:14:46Z"
+    },
+    {
+      "name": "Run astral-sh/setup-uv@v5",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 4,
+      "started_at": "2026-11-29T02:14:46Z",
+      "completed_at": "2026-11-29T02:14:47Z"
+    },
+    {
+      "name": "Run uv sync --python python --locked --extra test --extra jaxkineticmodel",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 5,
+      "started_at": "2026-11-29T02:14:47Z",
+      "completed_at": "2026-11-29T02:14:51Z"
+    },
+    {
+      "name": "Test unchanged scientific audit and bounded archive transport",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 6,
+      "started_at": "2026-11-29T02:14:51Z",
+      "completed_at": "2026-11-29T02:17:53Z"
+    },
+    {
+      "name": "Verify full producer scope and all pinned archive identities",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 7,
+      "started_at": "2026-11-29T02:17:53Z",
+      "completed_at": "2026-11-29T02:18:16Z"
+    },
+    {
+      "name": "Prepare archive releases and transfer matrix",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 8,
+      "started_at": "2026-11-29T02:18:16Z",
+      "completed_at": "2026-11-29T02:18:18Z"
+    },
+    {
+      "name": "Post Run astral-sh/setup-uv@v5",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 14,
+      "started_at": "2026-11-29T02:18:18Z",
+      "completed_at": "2026-11-29T02:18:20Z"
+    },
+    {
+      "name": "Post Run actions/setup-python@v5",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 15,
+      "started_at": "2026-11-29T02:18:20Z",
+      "completed_at": "2026-11-29T02:18:20Z"
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 16,
+      "started_at": "2026-11-29T02:18:20Z",
+      "completed_at": "2026-11-29T02:18:21Z"
+    },
+    {
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 17,
+      "started_at": "2026-11-29T02:18:21Z",
+      "completed_at": "2026-11-29T02:18:21Z"
+    }
+  ],
+  "all55_transfer_jobs_created": true,
+  "new_transfer_status_counts": {
+    "queued": 55
+  },
+  "accepted_transfer_count": 55,
+  "accepted_transfer_indices": [
+    199,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255
+  ],
+  "previous196_transfer_run": 45927750202,
+  "no_duplicate_previous_requests": true,
+  "all256_original_indices_accounted_for": true,
+  "separate_preserved_original_indices": [
+    0,
+    194,
+    200,
+    201
+  ],
+  "separate_recovered_partition": 43,
+  "original_archive_bytes_to_transfer": 129616111649,
+  "new_numerical_integrations": 0,
+  "scientific_passes_added": 0,
+  "full_scientific_partitions": 256,
+  "required_full_case_branches": 7334,
+  "required_cases": 74,
+  "all_new_transfer_outputs_audited": false,
+  "actual_jobs": [
+    {
+      "index": 203,
+      "job_id": 141197504574,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 204,
+      "job_id": 141197504578,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 199,
+      "job_id": 141197504590,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 206,
+      "job_id": 141197504599,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 205,
+      "job_id": 141197504603,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 202,
+      "job_id": 141197504613,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 209,
+      "job_id": 141197504614,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 207,
+      "job_id": 141197504626,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 208,
+      "job_id": 141197504629,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 211,
+      "job_id": 141197504664,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 214,
+      "job_id": 141197504672,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 213,
+      "job_id": 141197504679,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 212,
+      "job_id": 141197504695,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 210,
+      "job_id": 141197504780,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 216,
+      "job_id": 141197505492,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 217,
+      "job_id": 141197505504,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 215,
+      "job_id": 141197505506,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 218,
+      "job_id": 141197505518,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 219,
+      "job_id": 141197505533,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 220,
+      "job_id": 141197505588,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 222,
+      "job_id": 141197505632,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 221,
+      "job_id": 141197505659,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 223,
+      "job_id": 141197505719,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 224,
+      "job_id": 141197505879,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 225,
+      "job_id": 141197506410,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 226,
+      "job_id": 141197506435,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 227,
+      "job_id": 141197506441,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 228,
+      "job_id": 141197506466,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 229,
+      "job_id": 141197506512,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 230,
+      "job_id": 141197506528,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 231,
+      "job_id": 141197506599,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 232,
+      "job_id": 141197506672,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 233,
+      "job_id": 141197506703,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 234,
+      "job_id": 141197506778,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 235,
+      "job_id": 141197507308,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 237,
+      "job_id": 141197507342,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 236,
+      "job_id": 141197507356,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 238,
+      "job_id": 141197507416,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 239,
+      "job_id": 141197507419,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 240,
+      "job_id": 141197507448,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 241,
+      "job_id": 141197507566,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 242,
+      "job_id": 141197507666,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 243,
+      "job_id": 141197507770,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 244,
+      "job_id": 141197507792,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 245,
+      "job_id": 141197508221,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 246,
+      "job_id": 141197508323,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 247,
+      "job_id": 141197508332,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 248,
+      "job_id": 141197508426,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 249,
+      "job_id": 141197508481,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 250,
+      "job_id": 141197508498,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 252,
+      "job_id": 141197508602,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 251,
+      "job_id": 141197508604,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 253,
+      "job_id": 141197508656,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 254,
+      "job_id": 141197508844,
+      "status": "queued",
+      "conclusion": null
+    },
+    {
+      "index": 255,
+      "job_id": 141197509193,
+      "status": "queued",
+      "conclusion": null
+    }
+  ],
+  "prior_acceptance_proof_sha256": "8f4dcb3b0fdcbd9316dabcdf1707ba8a0db1749b862e7dd1f4707050c66ffb52",
+  "unassigned_before_dispatch_proof_sha256": "76faf9418f964c80bd81d3375bed4e9d9c0819bafdcf2bf2559932a59d952b65",
+  "api_sha256": {
+    "jobs-after-gate-page-3.json": "14b7d2ab882283d2a42e1eb8ce5ada4e8787f51c0416f347675fb3a3d2a11581",
+    "jobs-after-gate-page-2.json": "c9946c5cbd70b37077c71fac56990e944ffa145c70a42d9749f0add8812b65fa",
+    "run-after-gate.json": "ff6fff5bea45f0a859c83bb2a51ba20863b54c5ef6c36d2dde0545de118e61a3",
+    "jobs-after-gate-page-1.json": "c86cd2d24e6a1809d3aefddcd46c774bfff8e49216d6bf2d62a62b1d391fc894"
+  }
+}

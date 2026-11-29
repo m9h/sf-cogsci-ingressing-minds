@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-11-29T02:22:41.578236+00:00",
+  "run_id": 46212966391,
+  "job_id": 141190572268,
+  "source_revision": "012f6dbb7d0734876bda9e349149bf658c5504b9",
+  "test_result": "2026-11-29T02:17:53.0294873Z 181 passed in 180.24s (0:03:00)",
+  "scope_check": {
+    "plan_sha256": "ae28c9121ea125ed312229a71a0b8eae250da099e397505c6ec4569a7f6ab067",
+    "archives": 255,
+    "bytes": 620592776018,
+    "full_scientific_partitions": 256,
+    "full_scientific_branches": 7334,
+    "numerical_integrations_performed": 0
+  },
+  "gate_log_json_sha256": "15bff8342979815d0df5b39330f3fe77a83e0efb2d4c09ecf88bc8c0d97f7647",
+  "new_numerical_integrations": 0,
+  "archive_transfers_scientifically_validated_by_gate": false
+}

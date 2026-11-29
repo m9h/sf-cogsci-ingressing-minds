@@ -111,23 +111,26 @@ still contains unfinished computations. The full 1,309-branch, eighteen-case
 plan requires 5,236 trajectories. Finishing a time-limited cloud job therefore
 does not mean that its assigned scientific computation has finished.
 
-The [five new Rohwer recovery outputs](evidence/rohwer-recovery-output-audit-20261128.json)
-contain 218 complete trajectories: 74 preserved from their parents and 144
-additions. The previously missing partition supplies 46 complete trajectories.
-The original 512-partition control selection and 123-case scope are retained.
-The [updated combined audit across both stages](evidence/rohwer-combined-generation3-audit-20261128.json)
-now verifies 8,937 complete trajectories and 2,063 terminal diagnostic outcomes,
-including retained disagreements and integration failures. It adds 171 trajectories
-and 45 terminal outcomes to the preceding combined snapshot. Every one of the
-5,160 available later-control records is unchanged. There are no verification
-errors, but 9,611 required branch outcomes remain missing or incomplete. The full
-case replay has therefore not run, and no case recovery is claimed. The [latest first-stage
-audit](evidence/rohwer-generation3-complete-output-audit-20261128.json) now checks
-all 32 generation-3 outputs. The last ten add 118 complete trajectories while
-preserving all 2,288 preceding arrays. Its 2,406 trajectories and the 6,531
-later-control trajectories are both included in the updated combined total.
-The first stage retains 39 mismatches, 75 integration failures and 174 unfinished
-branches. No full-case result is inferred from these counts.
+The [updated Rohwer audit across both stages](evidence/rohwer-new59-combined-audit-20261129.json)
+now verifies 10,463 complete trajectories and 2,410 completed diagnostic outcomes.
+[All 59 newly collected original ZIPs](evidence/rohwer-new59-download-verification-20261129.json)
+match their recorded sizes and hashes. They add 1,526 trajectories and 347
+completed outcomes: 327 agreements, eleven mismatches and nine integration
+failures. The failures remain part of the result, rather than being discarded.
+
+[All 239 earlier original ZIPs and payloads were rechecked](evidence/rohwer-new59-incremental-verification-20261129.json).
+Every previously available branch result is unchanged, preserving all 8,937
+previously verified trajectories. The [32 generation-3 first-stage outputs](evidence/rohwer-generation3-complete-output-audit-20261128.json)
+still contribute 2,406 trajectories. Later controls now contribute 8,057
+trajectories and 1,834 completed outcomes: 1,728 agreements, 59 mismatches and
+47 integration failures. The [partition-23 recovery and continuations for
+partitions 0, 1, 2 and 44](evidence/rohwer-recovery-output-audit-20261128.json)
+remain included alongside the new originals.
+
+There are no verification errors, but 9,264 required branch outcomes remain
+missing or incomplete. The full case replay cannot yet run, so no case recovery
+is claimed. All 11,674 required branches, 512 later-control partitions and 123
+selected cases remain in scope.
 
 Evidence preservation is another distinct milestone. Ciliberto now has
 [58 audited transfer receipts covering 141.7 GB](evidence/ciliberto-58-transfer-progress-20261129.json),
@@ -147,6 +150,15 @@ and its [fresh download reproduces the full audit](evidence/ciliberto-partition4
 Together these three release reproductions check 324 trajectories, 81 agreeing
 branches and 486 passing comparisons. These are preserved results, not newly
 computed trajectories or recovered cases. All original ZIPs remain retained.
+
+The remaining [55 archive transfers are now accepted](evidence/ciliberto-55-transfer-gate-20261129.json)
+in a [separate workflow run](https://github.com/m9h/GRN_ODE/actions/runs/46212966391).
+Its [Linux gate passes all 181 tests and verifies the pinned full inventory](evidence/ciliberto-55-transfer-linux-validation-20261129.json).
+All 55 actual transfer jobs were queued at capture, and none duplicates the
+196 previously accepted transfers or the separately preserved outputs. Their
+129.6 GB of source archives contain already computed results. Successful
+transfer is still only preservation evidence; reconstruction, numerical audit
+and the full 74-case replay remain separate requirements.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited

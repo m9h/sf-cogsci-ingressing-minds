@@ -1,0 +1,93 @@
+{
+  "checked_at": "2026-11-29T02:21:57.593709+00:00",
+  "source_revision": "988d39156ee4eb758f9a788d8b84c1e235143a39",
+  "model_id": "BIOMD0000000038",
+  "network": 35,
+  "status": "incomplete",
+  "required_branches": 11674,
+  "selected_cases": 123,
+  "scope_sha256": "f160378dcbccabbeaf0c2ab5a823ccc3aa2b5db29a3f7652e84b1a38d50bce99",
+  "branch_index_sha256": "667724e61dbc3c130b85ba277e8a30ce726751924a43f1aa539ce245ece08dc4",
+  "source_descriptor_sha256": "6043ec9286954db2fd43fd9917f14f8d3d928597b3fd09d1d946c05c00681f77",
+  "audit_script_sha256": "de4c75fb571217aefdbcb18d534beb0640fa7ce0a681414b0d59391474f322e9",
+  "case_math_sha256": "0de4c611e96a63f08b737d18bbbd12771615910b2f0eb9a129821a71a7b84057",
+  "collector_sha256": {
+    "diagnostics": "65751ee00e66c30f9efed0cc6ee13091b356a2567f4eb3c4cb2383c6cf49c4de",
+    "controls": "a9b0de777196422c56e55ec95a0c57c956ebf520c7f7e587696632875b92d8fe"
+  },
+  "verified_arrays": 10463,
+  "complete_branch_outcomes": 2410,
+  "complete_selected_control_inventory": false,
+  "recovered_selected_cases": 0,
+  "full_model_coverage_claimed": false,
+  "original_passing_cases_included": false,
+  "baseline_passed": null,
+  "cross_run_native_array_agreement_claimed": false,
+  "verification_errors": [],
+  "numerical_integrations_performed": 0,
+  "audit_sha256": "726ecb0c38b3b49dc345fd0cd9d26571cfe46339dd009b2218c2dc2d0fdf5e4c",
+  "missing_or_incomplete_branches": 9264,
+  "stages": {
+    "diagnostics": {
+      "archive_partitions": 32,
+      "pending_partitions": 0,
+      "terminal_statuses": {
+        "confirmed": 462,
+        "mismatch": 39,
+        "incomplete": 75
+      },
+      "unfinished_statuses": {
+        "not_started": 92,
+        "interrupted": 82
+      },
+      "branch_records": 750,
+      "verified_arrays": 2406,
+      "complete_diagnostics": 576,
+      "comparisons": 3339,
+      "passing_comparisons": 3162
+    },
+    "controls": {
+      "archive_partitions": 299,
+      "pending_partitions": 213,
+      "terminal_statuses": {
+        "confirmed": 1728,
+        "mismatch": 59,
+        "incomplete": 47
+      },
+      "unfinished_statuses": {
+        "not_started": 4296,
+        "interrupted": 300,
+        "no_checkpoint": 1
+      },
+      "branch_records": 6431,
+      "verified_arrays": 8057,
+      "complete_diagnostics": 1834,
+      "comparisons": 11499,
+      "passing_comparisons": 11297
+    }
+  },
+  "full_branch_index_and_every_available_record_hash_verified": true,
+  "all_previous_branch_results_unchanged": true,
+  "preserved_branch_records": {
+    "controls": 5160,
+    "diagnostics": 750
+  },
+  "previous_combined_audit_sha256": "be0e464a1ddcd15ac987488d56d17c63496079a2e815628691b1d5b6f33a2213",
+  "previous_combined_arrays_preserved": 8937,
+  "new_complete_arrays": 1526,
+  "new_terminal_diagnostics": 347,
+  "new_branch_records": 1271,
+  "new_original_partitions_audited": 59,
+  "all239_previous_original_zips_and_payloads_rehashed": true,
+  "all32_generation3_outputs_included": true,
+  "missing_original_partition23_recovery_retained": true,
+  "later_continuations_retained": [
+    0,
+    1,
+    2,
+    44
+  ],
+  "case_replay_performed": false,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}
