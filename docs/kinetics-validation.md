@@ -190,10 +190,14 @@ archives and numerical kernels remain unchanged.
 Seventeen focused local tests check agreement with the original validator for
 agreeing, disagreeing and interrupted synthetic data, plus source and archive
 identity checks. The complete scope check still includes 7,334 branches and
-74 cases. A [single real-archive pilot is accepted](evidence/ciliberto-cloud-audit-pilot-20261129.json)
-and awaits its Linux validation gate. The remaining 65 available original
-partitions are explicitly retained for later scheduling after the pilot is
-verified. No real pilot result or new scientific pass is claimed at this stage.
+74 cases. The [single real-archive pilot](evidence/ciliberto-cloud-audit-pilot-20261129.json)
+now [passes its Linux gate](evidence/ciliberto-cloud-audit-linux-gate-20261129.json):
+all 198 tests pass, the complete original input scope reproduces, and all 66
+available archive receipts match the frozen numerical sources. The actual
+archive-audit job is queued at that capture. The remaining 65 available original
+partitions are prepared for later scheduling after the pilot output is verified.
+They have not been submitted. No real pilot numerical result or new scientific
+pass is claimed at this stage.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited
@@ -267,6 +271,20 @@ completed case. All 455 earlier archives were rehashed, and the new original ZIP
 is retained alongside them. The local audit validates the portable checkpoint
 data and its lineage; validating exact solver restart state requires the matching
 Linux environment. No new simulation was launched to perform these checks.
+
+The [next five original outputs](evidence/marhl-original5-full-audit-20261129.json)
+complete five trajectories and one additional branch comparison. All 310
+earlier complete trajectories and 34 branch audits remain unchanged. Marhl now
+has 315 complete trajectories and 35 agreeing branches, with all 210 comparisons
+passing. [The five new ZIPs and all 456 prior archives verify](evidence/marhl-original5-download-verification-20261129.json),
+and all 461 original and ancestor archives remain retained.
+
+The unchanged full auditor again evaluates all 1,520 tasks, 380 branches and
+[twelve selected cases](evidence/marhl-original5-case-replay-20261129.json).
+There are 98 checkpoints and 1,107 pending tasks. Every selected case still lacks
+required controls, so this addition recovers no case. The refreshed inventory
+includes every one of the 1,526 original jobs, including their validation jobs;
+runner failures and queued computations remain distinct from numerical results.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

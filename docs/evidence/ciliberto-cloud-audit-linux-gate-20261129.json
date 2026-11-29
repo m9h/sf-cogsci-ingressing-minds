@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-11-29T02:59:36.971497+00:00",
+  "run_id": 46216451372,
+  "source_revision": "9a72069c47a0b3aef5c59aa2caccc89b919d69e2",
+  "validation_job_id": 141201564742,
+  "validation_conclusion": "success",
+  "test_count": 198,
+  "test_seconds": 335.56,
+  "full_input_scope": {
+    "stage_counts": {
+      "published": 215,
+      "diagnostics": 260,
+      "controls": 6859
+    },
+    "selected_cases": 74,
+    "numerical_integrations_performed": 0
+  },
+  "source_and_receipt_scope_check": {
+    "available_archives": 66,
+    "full_partitions": 256,
+    "full_branches": 7334,
+    "required_cases": 74,
+    "numerical_integrations_performed": 0,
+    "frozen_numerical_source_revision": "012f6dbb7d0734876bda9e349149bf658c5504b9",
+    "audit_source_revision": "9a72069c47a0b3aef5c59aa2caccc89b919d69e2",
+    "orchestrator_sha256": "07db114da7cfc8d9f24811493d74a7b09e50206a2c5de637f963841c14631d23",
+    "frozen_module_sha256": {
+      "archive_release_chunks.py": "d5114e3e6192f759c124e2cfb48073044e67e9d4f9d57970655d791ba2d06292",
+      "audit_ciliberto_full_cases.py": "29a34b1c1b59b20dfd2fe29a088980442bff8c27f11ad56c3248b0c8f13646fd",
+      "collect_ciliberto_later_controls.py": "a3bfc7b7aa89e7242729b74e68e30d52640090a36e194cd66fa16e52780248b5",
+      "preserve_ciliberto_archives.py": "33920b95b8fc689c9dc8a31656f0afac706dbc8a8816b8d10ba59e0d762ace08"
+    }
+  },
+  "required_steps_passed": [
+    "Test complete scope, artifact verification and unchanged case scoring",
+    "Reproduce all original inputs and complete 7334-branch scope without integration",
+    "Verify fixed numerical sources and all available archive receipts",
+    "Bind the requested original archive audits"
+  ],
+  "log_file_sha256": "a25d5fcd7b8fa3f3903b940641359543297793f2a2e12afef590233d354a7418",
+  "job_snapshot_sha256": "f7dd6d09bc60bc37279bb7b81e8fb16a61c21c02ee67a0158902566362fa04d4",
+  "actual_archive_audit_job_id": 141206826087,
+  "actual_archive_audit_status_at_capture": "queued",
+  "cloud_numerical_archive_audit_complete": false,
+  "case_recovery_claimed": false,
+  "numerical_integrations_performed": 0
+}
