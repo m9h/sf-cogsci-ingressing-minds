@@ -56,10 +56,28 @@ Their exact lost wall time is unavailable. All 32 partitions still gained
 complete trajectories in their latest execution, so this is slow progress with
 restart overhead, rather than evidence that every partition is stuck.
 
-Future Fuss execution should account for this boundary cost. A longer-lived
-worker using the identical frozen environment is an execution option to assess;
-no replacement solver, relaxed tolerance, shortened protocol or new simulation
-has been introduced by this audit. All 3,451 remaining trajectories remain in scope.
+The [complete request inventory](evidence/fuss-remaining-request-inventory-20261129.json)
+now identifies every one of the 5,236 original trajectory requests. Of the 3,451
+remaining requests, 29 have an interrupted integration and 3,422 have not started:
+
+| Solver request | Unstarted | Interrupted |
+|---|---:|---:|
+| COPASI | 852 | 0 |
+| Refined COPASI | 852 | 0 |
+| Radau | 852 | 13 |
+| Refined Radau | 866 | 16 |
+
+The sequential branch loop leaves 1,704 native requests waiting behind earlier
+Radau requests. A request-level runner could give each unfinished integration
+its own job budget while preserving the equations, inputs, tolerances and all
+1,785 completed arrays. This runner has not been implemented or dispatched;
+individual requests could still exceed a hosted runner's time limit.
+
+The inventory rechecks all 457 existing branch records and binds their array
+hashes to the completed numerical audit. [All 192 original input files across
+the 32 partitions also verify](evidence/fuss-remaining-request-inputs-20261129.json).
+It does not reread the full numerical arrays or claim new trajectories or cases.
+All 1,309 branches, 5,236 requests and eighteen selected cases remain required.
 
 A useful teaching example does not depend on completing this exhaustive
 benchmark. The broader all-35 validation goal remains open, with its original

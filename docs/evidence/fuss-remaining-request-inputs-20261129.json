@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-11-29T03:30:40.916513+00:00",
+  "full_inventory_sha256": "25340b6b62eab0e0f1db074c8e36cb64bcec20002d192f445312fddaba0cf3a9",
+  "source_files_freshly_rehashed": 192,
+  "partitions": 32,
+  "all_original_input_hashes_match": true,
+  "numerical_integrations_performed": 0,
+  "full_array_bytes_reread": false
+}

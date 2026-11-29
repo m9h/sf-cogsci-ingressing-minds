@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-11-29T03:30:23.932590+00:00",
+  "model_id": "BIOMD0000000069",
+  "parent_collection_sha256": "955d191cb8923493731d0fb82b6580f92e9a8c710d9b170c65dfbbdf300af9f7",
+  "source_producer": "1e09feb192eed1c7be6e59f5771518e49906f026",
+  "full_scope": {
+    "partitions": 32,
+    "branches": 1309,
+    "trajectories": 5236,
+    "cases": 18
+  },
+  "task_states": {
+    "completed": 1785,
+    "interrupted": 29,
+    "unstarted": 3422
+  },
+  "states_by_label": {
+    "copasi": {
+      "completed": 457,
+      "unstarted": 852
+    },
+    "copasi_refined": {
+      "completed": 457,
+      "unstarted": 852
+    },
+    "scipy": {
+      "completed": 444,
+      "interrupted": 13,
+      "unstarted": 852
+    },
+    "scipy_refined": {
+      "completed": 427,
+      "unstarted": 866,
+      "interrupted": 16
+    }
+  },
+  "branch_states": {
+    "complete": 427,
+    "partially_complete": 30,
+    "no_complete_array": 852
+  },
+  "original_branch_records_rehashed": 457,
+  "all32_partition_metadata_and_original_input_files_verified": true,
+  "full_array_bytes_reread_this_step": false,
+  "complete_array_hashes_bound_to_existing_numerical_audit": true,
+  "scientific_settings_changed": false,
+  "numerical_integrations_performed": 0,
+  "workflows_dispatched": 0,
+  "new_complete_arrays": 0,
+  "new_case_recoveries": 0,
+  "full_inventory_sha256": "25340b6b62eab0e0f1db074c8e36cb64bcec20002d192f445312fddaba0cf3a9",
+  "unfinished_selection_sha256": "9c5331e2bb2c102fb4fce9f75c2854e900392de08879e69f9c636ac5d97fceaa",
+  "candidate_scheduling_change": "Give each unfinished integration its own job budget; keep original numerical functions and requests unchanged.",
+  "candidate_worker_implemented": false,
+  "individual_completion_time_guaranteed": false,
+  "missing_evidence_or_identity_errors": []
+}
