@@ -133,10 +133,10 @@ is claimed. All 11,674 required branches, 512 later-control partitions and 123
 selected cases remain in scope.
 
 Evidence preservation is another distinct milestone. Ciliberto now has
-[58 audited transfer receipts covering 141.7 GB](evidence/ciliberto-58-transfer-progress-20261129.json),
-including [16 newly checked receipts](evidence/ciliberto-new16-receipt-audit-20261129.json)
-that preserve the earlier 42. [Fresh downloads of all 16 new manifests](evidence/ciliberto-new16-fresh-manifests-20261129.json)
-match the captured bytes, and [release metadata matches their 80 chunks](evidence/ciliberto-new16-release-metadata-20261129.json).
+66 audited transfer receipts covering 161.4 GB. The [eight new receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)
+retain all 58 earlier receipt identities and original ZIP hashes. [Fresh downloads
+of the eight manifests](evidence/ciliberto-new8-fresh-manifests-20261129.json)
+match the retained bytes, and [release metadata matches their 40 chunks](evidence/ciliberto-new8-release-metadata-20261129.json).
 Those checks establish archive identities and recorded transfer provenance.
 Independent reconstruction and numerical audit of the full archive set remain
 pending; these preservation results add no scientific passes. Separately,
@@ -159,6 +159,21 @@ All 55 actual transfer jobs were queued at capture, and none duplicates the
 129.6 GB of source archives contain already computed results. Successful
 transfer is still only preservation evidence; reconstruction, numerical audit
 and the full 74-case replay remain separate requirements.
+
+The [new cloud archive-audit worker](https://github.com/m9h/GRN_ODE/blob/9a72069c47a0b3aef5c59aa2caccc89b919d69e2/python/results/catalog-breaking-ciliberto-release-audit-20261129/README.md)
+addresses the next step. It reconstructs one original ZIP, verifies every payload
+file, and uses the existing numerical partition validator to reload trajectories,
+compare solvers and compute response windows. Its 16 GiB temporary-storage
+budget avoids accumulating the entire 620.6 GB collection locally. The original
+archives and numerical kernels remain unchanged.
+
+Seventeen focused local tests check agreement with the original validator for
+agreeing, disagreeing and interrupted synthetic data, plus source and archive
+identity checks. The complete scope check still includes 7,334 branches and
+74 cases. A [single real-archive pilot is accepted](evidence/ciliberto-cloud-audit-pilot-20261129.json)
+and awaits its Linux validation gate. The remaining 65 available original
+partitions are explicitly retained for later scheduling after the pilot is
+verified. No real pilot result or new scientific pass is claimed at this stage.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited

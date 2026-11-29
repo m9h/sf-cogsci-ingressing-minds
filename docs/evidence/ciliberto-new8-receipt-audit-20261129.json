@@ -1,0 +1,250 @@
+{
+  "checked_at": "2026-11-29T02:28:05.008295+00:00",
+  "binding_sha256": "8edb9f34efe670d2fc987dacb49b62d3ad79e4fae7eb3793a4b44d2334c36be2",
+  "source_revision": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+  "frozen_plan_sha256": "95709d654abdce1fcea4610b9f92746e4de309175663f6ca310aa2f12097a924",
+  "new_captured_receipts_audited": 8,
+  "previous_captured_receipts_audited": 58,
+  "combined_captured_receipts_audited": 66,
+  "requested_transfers": 196,
+  "previous_receipt_audit_sha256": "6d63a8cb763e6281711d250c6cca8907873cb297a4644338572e12c33d471452",
+  "original_archive_bytes": 19716805115,
+  "original_archive_count": 8,
+  "chunks": 40,
+  "courier_fresh_download_verification_reported_and_bound": true,
+  "independent_fresh_release_bytes_verified_this_audit": false,
+  "current_release_asset_metadata_verified": false,
+  "full_scientific_partitions": 256,
+  "required_later_control_branches": 6859,
+  "required_full_case_branches": 7334,
+  "required_cases": 74,
+  "numerical_integrations_performed": 0,
+  "scientific_recovery_claimed": false,
+  "verification_errors": [],
+  "selected": [
+    {
+      "index": 60,
+      "job_id": 140397387850,
+      "receipt_artifact_id": 15289272467,
+      "receipt_archive_sha256": "a583f3856f153b36f6deecc39cc1b4e163a3b40e4da2b785bcd7e1b7c3d430b6",
+      "original_artifact_id": 14715189669,
+      "original_archive_sha256": "sha256:302a5bc1b1631482f74ca5491c3d83eb16f4d996e5821799109daf9c9f598d14",
+      "original_archive_bytes": 2511910154,
+      "receipt": {
+        "archive_bytes": 2511910154,
+        "archive_sha256": "sha256:302a5bc1b1631482f74ca5491c3d83eb16f4d996e5821799109daf9c9f598d14",
+        "artifact_id": 14715189669,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806617254,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "3f6d992bab6f9a40fc1a34c48ae7972fbcafc6e487b865398417d8139001da13",
+        "release_id": 460337417,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g01"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "70341f81e0920d4676ebaab753a9071a7050d3b7b91bb96559d251f509245d47",
+        "preservation-proof.json": "a60e64caa2df4f6499c25c40a483315075054a7b4fcb7e399abf0f8ebb579e6a",
+        "publication/artifact-14715189669.manifest.json": "3f6d992bab6f9a40fc1a34c48ae7972fbcafc6e487b865398417d8139001da13",
+        "publication/manifest.fresh-download.json": "3f6d992bab6f9a40fc1a34c48ae7972fbcafc6e487b865398417d8139001da13",
+        "publication/receipt.json": "309f50e21ceeb28c2c68c0c27a99f8b38691a93d7b060e77fa575c75db55fc7c"
+      }
+    },
+    {
+      "index": 61,
+      "job_id": 140397388012,
+      "receipt_artifact_id": 15289806172,
+      "receipt_archive_sha256": "3e02c01b43d74e013c681638047ec5fa4ba58fbbe2b522bf837f0ef5cf82116e",
+      "original_artifact_id": 14714703697,
+      "original_archive_sha256": "sha256:508c7c0178254906ae9e2896400c62887c65a035a3163bea12a41e86d437e2ca",
+      "original_archive_bytes": 2388286715,
+      "receipt": {
+        "archive_bytes": 2388286715,
+        "archive_sha256": "sha256:508c7c0178254906ae9e2896400c62887c65a035a3163bea12a41e86d437e2ca",
+        "artifact_id": 14714703697,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806628404,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "760a75b34e7618b9b5aa783c7e0e336c80294f562d3863a0de05815a2ac8fdac",
+        "release_id": 460337417,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g01"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "d584e817b0cf87b57e180b68692237ff3e84404b460fecb37678491d12a0d870",
+        "preservation-proof.json": "f42f690445f9c19ec984570d4c20d57c75456b03614bbaa3f23bd30d01eaa95c",
+        "publication/artifact-14714703697.manifest.json": "760a75b34e7618b9b5aa783c7e0e336c80294f562d3863a0de05815a2ac8fdac",
+        "publication/manifest.fresh-download.json": "760a75b34e7618b9b5aa783c7e0e336c80294f562d3863a0de05815a2ac8fdac",
+        "publication/receipt.json": "2cda1168a4f941cb71d7b3dd51366383f0ace591368cbb26fbc349d1c8bd59d9"
+      }
+    },
+    {
+      "index": 62,
+      "job_id": 140397388016,
+      "receipt_artifact_id": 15289324995,
+      "receipt_archive_sha256": "13638ddc6f1a486f5cc4ae228e86b17dc351b16d35271cf27653498934a864f6",
+      "original_artifact_id": 14716337807,
+      "original_archive_sha256": "sha256:1bcd180d0297b4e40b283b1f04402d105fcee1ab463ed88b135a52f399889daa",
+      "original_archive_bytes": 2454878612,
+      "receipt": {
+        "archive_bytes": 2454878612,
+        "archive_sha256": "sha256:1bcd180d0297b4e40b283b1f04402d105fcee1ab463ed88b135a52f399889daa",
+        "artifact_id": 14716337807,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806697743,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "62ef401f86b9fb386d5fb43c93b1b547a2815af3a45f5294fb85c574c65126d6",
+        "release_id": 460337417,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g01"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "0bc3b366483fa67e99616deb414c0481043f406b7cfbb6002dda2da34304afb2",
+        "preservation-proof.json": "abd374f38791a0a876b4c029350adea65d156c91d8605b150c0dba3bbe892016",
+        "publication/artifact-14716337807.manifest.json": "62ef401f86b9fb386d5fb43c93b1b547a2815af3a45f5294fb85c574c65126d6",
+        "publication/manifest.fresh-download.json": "62ef401f86b9fb386d5fb43c93b1b547a2815af3a45f5294fb85c574c65126d6",
+        "publication/receipt.json": "926ac8911a7ffd923222e889cce95ba6fb1666fa57660d08a9b729004f463dd5"
+      }
+    },
+    {
+      "index": 63,
+      "job_id": 140397388041,
+      "receipt_artifact_id": 15290679156,
+      "receipt_archive_sha256": "672737f25f9d9d445dfd6e51e9246749c3df3cd5d0c121589f7566a13629cf45",
+      "original_artifact_id": 14714403989,
+      "original_archive_sha256": "sha256:fea644ff0342132fcad1d6733e3bd8745c4cb1494c89d6e5aa9e64014e7b5937",
+      "original_archive_bytes": 2475254049,
+      "receipt": {
+        "archive_bytes": 2475254049,
+        "archive_sha256": "sha256:fea644ff0342132fcad1d6733e3bd8745c4cb1494c89d6e5aa9e64014e7b5937",
+        "artifact_id": 14714403989,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806745837,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "d0fd772827b8349a87e7313a5e28094c6ddec2c11e6668e6827f5edb2a06b58b",
+        "release_id": 460337417,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g01"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "cb35c84890b18721967a9a14d0192a69a74963adc66460582478dcff3c97e8d0",
+        "preservation-proof.json": "eccafa7a815222a27b8716b3fa62f0023e82b8b48130aac64803cbc8787e7040",
+        "publication/artifact-14714403989.manifest.json": "d0fd772827b8349a87e7313a5e28094c6ddec2c11e6668e6827f5edb2a06b58b",
+        "publication/manifest.fresh-download.json": "d0fd772827b8349a87e7313a5e28094c6ddec2c11e6668e6827f5edb2a06b58b",
+        "publication/receipt.json": "b8bc50d86314b5d891b2dea3c67e3ea72d8cb40e8fa544ee79f7e60e597fd566"
+      }
+    },
+    {
+      "index": 64,
+      "job_id": 140397388034,
+      "receipt_artifact_id": 15290894051,
+      "receipt_archive_sha256": "1454418733d2304740fb66a5b1c6cad93eb07f390f41cec40e382ae129cd662f",
+      "original_artifact_id": 14720696405,
+      "original_archive_sha256": "sha256:264f8da17a8adff17b01a43d4cf9a52b2a7f90b68f7c57d2f866205b9484e036",
+      "original_archive_bytes": 2419925162,
+      "receipt": {
+        "archive_bytes": 2419925162,
+        "archive_sha256": "sha256:264f8da17a8adff17b01a43d4cf9a52b2a7f90b68f7c57d2f866205b9484e036",
+        "artifact_id": 14720696405,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806754270,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "96c3162d9388a2af72195931463584ab14cc5a8cf439f493cbb89e76288fc606",
+        "release_id": 460337436,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g02"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "cdbe759c353a5a4defbf66914f76adb07355e1f5d1a1fb15e820cedfd9a27e36",
+        "preservation-proof.json": "0181e75fa8171aea32e40ab6a33936f25f61b2f72c999646bfefc1899b570111",
+        "publication/artifact-14720696405.manifest.json": "96c3162d9388a2af72195931463584ab14cc5a8cf439f493cbb89e76288fc606",
+        "publication/manifest.fresh-download.json": "96c3162d9388a2af72195931463584ab14cc5a8cf439f493cbb89e76288fc606",
+        "publication/receipt.json": "1db812ada77905ebad65284117ada051fa7742059c602a1b1d2106218f4d86d6"
+      }
+    },
+    {
+      "index": 65,
+      "job_id": 140397388386,
+      "receipt_artifact_id": 15291855196,
+      "receipt_archive_sha256": "6926dcd92867f458bc140640a346d37d24f4a3bcdccf0f92928024c975dd57ca",
+      "original_artifact_id": 14718080351,
+      "original_archive_sha256": "sha256:9f7b0c08ccc7bcbd39e549e364aad121c1c6a2f86af20f2cd0a212f8e32671fe",
+      "original_archive_bytes": 2465966697,
+      "receipt": {
+        "archive_bytes": 2465966697,
+        "archive_sha256": "sha256:9f7b0c08ccc7bcbd39e549e364aad121c1c6a2f86af20f2cd0a212f8e32671fe",
+        "artifact_id": 14718080351,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806759967,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "63243d3ddd76bc1f793eeaa1e0fcfc08119311be6f7f62328f059e95a5273c3b",
+        "release_id": 460337436,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g02"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "f7d6a7390c4897e039bccea310b7dc855831e95efd0e3e5361dcababf357ef96",
+        "preservation-proof.json": "c2974bdddeb984591cbdd97d24bf9fb6475f8b22af4e39bd168cf8e8aed57a34",
+        "publication/artifact-14718080351.manifest.json": "63243d3ddd76bc1f793eeaa1e0fcfc08119311be6f7f62328f059e95a5273c3b",
+        "publication/manifest.fresh-download.json": "63243d3ddd76bc1f793eeaa1e0fcfc08119311be6f7f62328f059e95a5273c3b",
+        "publication/receipt.json": "644847885b79e1c39ab77967032eb871e1480e3c6a5f9cfb163416286e482745"
+      }
+    },
+    {
+      "index": 66,
+      "job_id": 140397388885,
+      "receipt_artifact_id": 15291691995,
+      "receipt_archive_sha256": "3b14eeb6216d1fbae55907edc03a7cd5e7858ad64a152488169e106f88603dcf",
+      "original_artifact_id": 14717053936,
+      "original_archive_sha256": "sha256:dbe01d6c0a091bfcb4b543d07a10c5d5b008f131894fc4a28b30d06f48e17989",
+      "original_archive_bytes": 2454267803,
+      "receipt": {
+        "archive_bytes": 2454267803,
+        "archive_sha256": "sha256:dbe01d6c0a091bfcb4b543d07a10c5d5b008f131894fc4a28b30d06f48e17989",
+        "artifact_id": 14717053936,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806776203,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "ae1e1b609066668b85b36a171dcfb7961ab5e5eb5c82b8af7d3508ead6bfeaec",
+        "release_id": 460337436,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g02"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "f4801ee2c6d330e53e540f78b6b20bb4bb651fef5a0cf7e2f322e3194b57f1d1",
+        "preservation-proof.json": "fe8f837586d505d67781b6caf46fcb0ca6b8eca7af7127a42180a6e4f64eb08e",
+        "publication/artifact-14717053936.manifest.json": "ae1e1b609066668b85b36a171dcfb7961ab5e5eb5c82b8af7d3508ead6bfeaec",
+        "publication/manifest.fresh-download.json": "ae1e1b609066668b85b36a171dcfb7961ab5e5eb5c82b8af7d3508ead6bfeaec",
+        "publication/receipt.json": "2efc7bb04c5d79af773092301187accf5285c59640c97dd781017cc7c1de6d89"
+      }
+    },
+    {
+      "index": 67,
+      "job_id": 140397389388,
+      "receipt_artifact_id": 15291985819,
+      "receipt_archive_sha256": "be1ea5479e7d84998735fc80217150252c729ef978a7fc45dfffc048be062d45",
+      "original_artifact_id": 14720367727,
+      "original_archive_sha256": "sha256:053a74d6a5f5e36c7b1b6543c75adb364af7a13465882327212c0d9ebfe6d9a5",
+      "original_archive_bytes": 2546315923,
+      "receipt": {
+        "archive_bytes": 2546315923,
+        "archive_sha256": "sha256:053a74d6a5f5e36c7b1b6543c75adb364af7a13465882327212c0d9ebfe6d9a5",
+        "artifact_id": 14720367727,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806783918,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "44b8db8c5a4ce19207094d0c40ceb6152fcbf01cc88e0cd473ee974c210cd783",
+        "release_id": 460337436,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g02"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "2ecb121ac062f47c99ba371d5d9e76a0eb7f7a2a2eeb7e2b1079b55b4ef23e18",
+        "preservation-proof.json": "d33b3ce1b49b44ad4cda6fb9cddc528aa31478217dc7b09da73381ba03f00dfc",
+        "publication/artifact-14720367727.manifest.json": "44b8db8c5a4ce19207094d0c40ceb6152fcbf01cc88e0cd473ee974c210cd783",
+        "publication/manifest.fresh-download.json": "44b8db8c5a4ce19207094d0c40ceb6152fcbf01cc88e0cd473ee974c210cd783",
+        "publication/receipt.json": "39b363ac9ad79f5f93a1a9142db1998629060faef1ad17ef20235b00c9469f25"
+      }
+    }
+  ]
+}
