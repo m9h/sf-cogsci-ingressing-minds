@@ -232,6 +232,22 @@ records 1,050 queued, four running, 54 cancelled and four failed original jobs
 without outputs at capture; later continuation evidence takes precedence where
 it exists. These are recorded queue states, not a prediction of completion time.
 
+The [next task-35 continuation](evidence/marhl-task35-checkpoint-audit-20261129.json)
+adds 18,900 samples after 14,420.6 seconds (about four hours) and 8,689,488 new
+right-hand-side evaluations. All 59,500 parent observations remain bit-identical.
+The checkpoint now holds 78,400 of 221,001 samples, reaching model time 784 of
+2,210. This is a resumed high-precision `mpmath` integration; its saved progress
+is retained, but it has not reached the endpoint needed for a response comparison.
+
+The unchanged full auditor rechecks all 1,520 tasks and 380 branches and
+[replays all twelve selected cases](evidence/marhl-task35-case-replay-20261129.json).
+Every earlier complete trajectory and branch result is preserved. Counts remain
+310 complete trajectories, 98 checkpoints and 1,112 pending tasks, with no newly
+completed case. All 455 earlier archives were rehashed, and the new original ZIP
+is retained alongside them. The local audit validates the portable checkpoint
+data and its lineage; validating exact solver restart state requires the matching
+Linux environment. No new simulation was launched to perform these checks.
+
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological
 network, or the broader metaphysical interpretation discussed in the ingress
