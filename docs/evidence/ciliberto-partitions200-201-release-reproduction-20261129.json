@@ -1,0 +1,175 @@
+{
+  "checked_at": "2026-11-29T01:36:45.484835+00:00",
+  "partitions": [
+    200,
+    201
+  ],
+  "verified_arrays": 216,
+  "agreeing_branches": 54,
+  "passing_comparisons": 324,
+  "all_fresh_numerical_results_and_payload_hashes_identical": true,
+  "full_partitions_required": 256,
+  "full_case_branches_required": 7334,
+  "cases_required": 74,
+  "numerical_integrations_performed": 0,
+  "new_case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "selected": [
+    {
+      "partition": 200,
+      "original_audit_sha256": "d09bf255c9952fdc2dd8a7858ee204891f4ca28ac5706aafaa15d3ac422d8adc",
+      "fresh_audit_sha256": "5eddb4a1299cea4ba17a1e9e4c91b45928681265540d587471ed899e8849f2a3",
+      "fresh_audit_summary_sha256": "07c344240058b5aa1c6ce86c79f74ebc783f1fc880d86bd4a04cba30fdd1fd9d",
+      "all_numerical_results_and_payload_hashes_identical": true,
+      "allowed_provenance_fields": [
+        "original_zip",
+        "release_preservation_pending",
+        "archive_preservation"
+      ],
+      "fresh_audit": {
+        "archive_preservation": {
+          "archive_bytes": 2509969406,
+          "archive_sha256": "sha256:65f9dfe728b927094bfb86d47a7304709c4042e12ce745ac550ef031c14decaa",
+          "artifact_id": 15167371183,
+          "expanded_bytes": 2509904924,
+          "fresh_download_verified": true,
+          "index_sha256": "a2405422f0f22841415415741383e0f556a59a4bb41ca8912cd9deb8210cd4c9",
+          "kind": "release_chunks",
+          "manifest_asset_id": 806401323,
+          "manifest_bytes": 1823,
+          "manifest_sha256": "5eab884585ce3f84a410899d26f6fa3927b0b02c60b74644d6c86e97371c19a3",
+          "release_id": 460057345,
+          "release_tag": "kinetics-ciliberto-archives-20261126-g06",
+          "storage_budget_bytes": 17179869184
+        },
+        "case_recovery_claimed": false,
+        "checked_at": "2026-11-29T01:29:54.056496+00:00",
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "full_partitions": 256,
+        "goal_complete": false,
+        "model_id": "BIOMD0000000697",
+        "numerical_integrations_performed": 0,
+        "original_artifact": {
+          "archive_download_url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15167371183/zip",
+          "created_at": "2026-11-27T02:20:28Z",
+          "digest": "sha256:65f9dfe728b927094bfb86d47a7304709c4042e12ce745ac550ef031c14decaa",
+          "expired": false,
+          "expires_at": "2027-02-16T22:32:15Z",
+          "id": 15167371183,
+          "name": "ciliberto-controls-BIOMD0000000697-partition-200-attempt-1",
+          "node_id": "MDg6QXJ0aWZhY3QxNTE2NzM3MTE4Mw==",
+          "size_in_bytes": 2509969406,
+          "updated_at": "2026-11-27T02:20:28Z",
+          "url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15167371183",
+          "workflow_run": {
+            "head_branch": "kinetics-ciliberto-later-controls",
+            "head_repository_id": 1449801111,
+            "head_sha": "05232fa83c4be917455dc2d143a11253cb7773e6",
+            "id": 44412503884,
+            "repository_id": 1449801111
+          }
+        },
+        "original_zip_retained": true,
+        "partial_comparisons": 0,
+        "partition": 200,
+        "partition_audit_sha256": "5eddb4a1299cea4ba17a1e9e4c91b45928681265540d587471ed899e8849f2a3",
+        "passing_partial_comparisons": 0,
+        "passing_terminal_comparisons": 162,
+        "required_cases": 74,
+        "required_full_branches": 7334,
+        "required_stage_branches": 6859,
+        "selected_branches": 27,
+        "source_revision": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+        "source_selection_sha256": "caea6504ee78b9f7bc26ebe2c08d0a4a4b1d1ae10c4ef7cc93b24f53077bdc0c",
+        "temporary_reconstruction_and_extraction_cleaned": true,
+        "terminal_comparisons": 162,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "verified_arrays": 108,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 201,
+      "original_audit_sha256": "d972bd174c756cb15ef254e123994601a1c433f110543eced2516fe475f550e1",
+      "fresh_audit_sha256": "4106099478fad5e5858a009f21ce1111dc4b93f5a054384f2cbcb432586b7025",
+      "fresh_audit_summary_sha256": "3cbfb4b8d3a16f18fc415e0fd94c42f5c76cfab09e0c10b450254c46a5508bcf",
+      "all_numerical_results_and_payload_hashes_identical": true,
+      "allowed_provenance_fields": [
+        "original_zip",
+        "release_preservation_pending",
+        "archive_preservation"
+      ],
+      "fresh_audit": {
+        "archive_preservation": {
+          "archive_bytes": 2407612127,
+          "archive_sha256": "sha256:de329b59094330210b540884b35f646feeea8ba59f13114f0e2c7400a39b6225",
+          "artifact_id": 15167064827,
+          "expanded_bytes": 2407547645,
+          "fresh_download_verified": true,
+          "index_sha256": "dd02408df190ef3ecfbf4caafe109a47cb305ec15754e71539081586c78408bf",
+          "kind": "release_chunks",
+          "manifest_asset_id": 806605214,
+          "manifest_bytes": 1823,
+          "manifest_sha256": "19369bf183c5de617a18a4f54245e0b2a4e8277542215d973ce1d7e154749954",
+          "release_id": 460057345,
+          "release_tag": "kinetics-ciliberto-archives-20261126-g06",
+          "storage_budget_bytes": 17179869184
+        },
+        "case_recovery_claimed": false,
+        "checked_at": "2026-11-29T01:32:38.127588+00:00",
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "full_partitions": 256,
+        "goal_complete": false,
+        "model_id": "BIOMD0000000697",
+        "numerical_integrations_performed": 0,
+        "original_artifact": {
+          "archive_download_url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15167064827/zip",
+          "created_at": "2026-11-27T02:31:05Z",
+          "digest": "sha256:de329b59094330210b540884b35f646feeea8ba59f13114f0e2c7400a39b6225",
+          "expired": false,
+          "expires_at": "2027-02-16T22:32:15Z",
+          "id": 15167064827,
+          "name": "ciliberto-controls-BIOMD0000000697-partition-201-attempt-1",
+          "node_id": "MDg6QXJ0aWZhY3QxNTE2NzA2NDgyNw==",
+          "size_in_bytes": 2407612127,
+          "updated_at": "2026-11-27T02:31:05Z",
+          "url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15167064827",
+          "workflow_run": {
+            "head_branch": "kinetics-ciliberto-later-controls",
+            "head_repository_id": 1449801111,
+            "head_sha": "05232fa83c4be917455dc2d143a11253cb7773e6",
+            "id": 44412503884,
+            "repository_id": 1449801111
+          }
+        },
+        "original_zip_retained": true,
+        "partial_comparisons": 0,
+        "partition": 201,
+        "partition_audit_sha256": "4106099478fad5e5858a009f21ce1111dc4b93f5a054384f2cbcb432586b7025",
+        "passing_partial_comparisons": 0,
+        "passing_terminal_comparisons": 162,
+        "required_cases": 74,
+        "required_full_branches": 7334,
+        "required_stage_branches": 6859,
+        "selected_branches": 27,
+        "source_revision": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+        "source_selection_sha256": "caea6504ee78b9f7bc26ebe2c08d0a4a4b1d1ae10c4ef7cc93b24f53077bdc0c",
+        "temporary_reconstruction_and_extraction_cleaned": true,
+        "terminal_comparisons": 162,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "verified_arrays": 108,
+        "whole_model_pass_claimed": false
+      }
+    }
+  ]
+}

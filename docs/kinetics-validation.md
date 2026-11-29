@@ -34,6 +34,33 @@ thousands of integrations. A small subset advances slowly, stops at numerical
 limits, or produces disagreements between solvers. Cloud queues and evidence
 preservation add elapsed time independently of integration time.
 
+The [Fuss execution-cost audit](evidence/fuss-execution-cost-audit-20261129.json)
+quantifies one bottleneck. Its 1,785 completed trajectories have these recorded
+integration times:
+
+| Solver request | Completed trajectories | Median time | Longest time |
+|---|---:|---:|---:|
+| COPASI | 457 | 6.8 seconds | 3.8 minutes |
+| Refined COPASI | 457 | 5.9 seconds | 4.5 minutes |
+| Radau | 444 | 40.2 minutes | 3.6 hours |
+| Refined Radau | 427 | 68.3 minutes | 5.4 hours |
+
+These are timings for different completed subsets and tolerances, not a
+controlled speed benchmark. Completed Radau integrations alone account for
+972.6 accumulated hours across jobs; that is integration time, not elapsed
+calendar time. The workflow caps a job at six hours and its integration command
+at five and a half hours. It reuses complete saved trajectories, but an unfinished
+integration restarts from the beginning. The retained records contain 160 previous
+incomplete attempts with over 7.3 billion recorded right-hand-side evaluations.
+Their exact lost wall time is unavailable. All 32 partitions still gained
+complete trajectories in their latest execution, so this is slow progress with
+restart overhead, rather than evidence that every partition is stuck.
+
+Future Fuss execution should account for this boundary cost. A longer-lived
+worker using the identical frozen environment is an execution option to assess;
+no replacement solver, relaxed tolerance, shortened protocol or new simulation
+has been introduced by this audit. All 3,451 remaining trajectories remain in scope.
+
 A useful teaching example does not depend on completing this exhaustive
 benchmark. The broader all-35 validation goal remains open, with its original
 scope retained. A documented negative result can complete a diagnostic; missing
@@ -113,7 +140,13 @@ pending; these preservation results add no scientific passes. Separately,
 partitions [200](evidence/ciliberto-partition200-release-20261129.json) and
 [201](evidence/ciliberto-partition201-release-20261129.json) have release copies
 whose freshly downloaded chunks reproduce their original ZIP checksums.
-The fresh numerical reproduction of those two releases remains pending.
+Their [fresh numerical audits](evidence/ciliberto-partitions200-201-release-reproduction-20261129.json)
+now reproduce every earlier numerical result and payload hash. Recovered
+[partition 43 also has a permanent release copy](evidence/ciliberto-partition43-release-20261129.json),
+and its [fresh download reproduces the full audit](evidence/ciliberto-partition43-release-reproduction-20261129.json).
+Together these three release reproductions check 324 trajectories, 81 agreeing
+branches and 486 passing comparisons. These are preserved results, not newly
+computed trajectories or recovered cases. All original ZIPs remain retained.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited
@@ -137,15 +170,22 @@ without new simulations. These measured
 costs explain why exhaustive numerical validation needs an explicit budget and
 stopping criteria.
 
-The [latest incremental Marhl audit](evidence/marhl-incremental-output-audit-20261129.json)
-adds two complete trajectories and one agreeing branch from twelve new outputs.
-All 187 earlier complete trajectories and every saved observation prefix are
-preserved byte for byte. The available evidence now contains 189 complete
-trajectories and 27 agreeing branches across 162 passing comparisons. The full
-twelve-case audit still needs updating; this incremental result does not claim
-a recovered case or a passing model.
+The [latest full Marhl audit](evidence/marhl-original170-full-audit-20261129.json)
+includes 170 newly collected original outputs found by refreshing all six
+original batches. They add 121 complete trajectories and 49 checkpoints while
+preserving all 189 previously verified trajectories and all 27 earlier branch
+audits. The available evidence now contains 310 complete trajectories and 34
+agreeing branches across 204 passing comparisons. The
+[full twelve-case replay](evidence/marhl-original170-case-replay-20261129.json)
+includes every one of the 1,520 task records and 380 branch records. All twelve
+cases still lack required controls; none is recovered. The task inventory
+contains 310 completed trajectories, 98 checkpoints and 1,112 pending outputs.
+There are no verification errors or new contradictions with the retained
+historical response windows. The preceding [twelve-output audit](evidence/marhl-full-output-audit-20261129.json)
+and its [full case replay](evidence/marhl-full-case-replay-20261129.json) remain
+preserved as earlier snapshots.
 
-The refreshed capture also explains several execution gaps. Three more jobs
+The continuation capture also explains several execution gaps. Three more jobs
 expired after waiting 24 hours for a runner, bringing the bound continuation
 queue expirations to ten. Another job lost communication with its runner and
 left no output. Fifteen bound outputs remain unavailable at that capture,
@@ -156,8 +196,14 @@ numerical or biological findings.
 The earlier [Marhl evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-marhl-retained-20261128)
 retains 273 original ZIPs and parent checkpoints. Its [fresh download audit](evidence/marhl-retained-release-verification-20261128.json)
 reproduces the frozen task, branch and case results from that snapshot.
-The twelve new original ZIPs are retained separately, with [verified sizes and hashes](evidence/marhl-twelve-downloads-20261129.json).
-All 285 archives and the full 1,520-task, 380-branch, twelve-case selection remain required.
+The [twelve continuation ZIPs](evidence/marhl-twelve-downloads-20261129.json)
+and [170 newly collected original ZIPs](evidence/marhl-170-original-downloads-20261129.json)
+are retained separately with verified sizes and hashes. All 455 original and
+ancestor archives are retained, and the full 1,520-task, 380-branch, twelve-case
+selection remains unchanged. The [refreshed original-job inventory](evidence/marhl-original-output-inventory-20261129.json)
+records 1,050 queued, four running, 54 cancelled and four failed original jobs
+without outputs at capture; later continuation evidence takes precedence where
+it exists. These are recorded queue states, not a prediction of completion time.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

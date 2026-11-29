@@ -1,0 +1,111 @@
+{
+  "checked_at": "2026-11-29T01:29:05.727310+00:00",
+  "partition": 43,
+  "model_id": "BIOMD0000000697",
+  "publication_source_revision": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+  "numerical_auditor_revision": "3eb1a191bd9531435cbd949680c1637ab3c9529c",
+  "original_artifact": {
+    "id": 15204762935,
+    "node_id": "MDg6QXJ0aWZhY3QxNTIwNDc2MjkzNQ==",
+    "name": "ciliberto-controls-BIOMD0000000697-partition-43-attempt-1",
+    "size_in_bytes": 2451266803,
+    "url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15204762935",
+    "archive_download_url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/15204762935/zip",
+    "expired": false,
+    "digest": "sha256:e394c3223ea0f771ffefbfaf45189db9bdb35bf03529ac57067db2af94829ad0",
+    "created_at": "2026-11-27T14:21:12Z",
+    "updated_at": "2026-11-27T14:21:12Z",
+    "expires_at": "2027-02-24T22:40:21Z",
+    "workflow_run": {
+      "id": 45906265133,
+      "repository_id": 1449801111,
+      "head_repository_id": 1449801111,
+      "head_branch": "kinetics-ciliberto-missing-output-recovery",
+      "head_sha": "3eb1a191bd9531435cbd949680c1637ab3c9529c"
+    }
+  },
+  "receipt": {
+    "archive_bytes": 2451266803,
+    "archive_sha256": "sha256:e394c3223ea0f771ffefbfaf45189db9bdb35bf03529ac57067db2af94829ad0",
+    "artifact_id": 15204762935,
+    "fresh_download_verified": true,
+    "manifest_asset_id": 806644911,
+    "manifest_bytes": 1831,
+    "manifest_sha256": "3ebe055daac9aea1008d76b790c9356507f927145b4e50d974f8a3eae89dc50a",
+    "release_id": 460337417,
+    "release_tag": "kinetics-ciliberto-archives-20261126-g01"
+  },
+  "manifest": {
+    "artifact": {
+      "digest": "sha256:e394c3223ea0f771ffefbfaf45189db9bdb35bf03529ac57067db2af94829ad0",
+      "id": 15204762935,
+      "name": "ciliberto-controls-BIOMD0000000697-partition-43-attempt-1",
+      "size_in_bytes": 2451266803,
+      "workflow_run": {
+        "head_branch": "kinetics-ciliberto-missing-output-recovery",
+        "head_repository_id": 1449801111,
+        "head_sha": "3eb1a191bd9531435cbd949680c1637ab3c9529c",
+        "id": 45906265133,
+        "repository_id": 1449801111
+      }
+    },
+    "chunk_bytes": 524288000,
+    "chunks": [
+      {
+        "asset_id": 806605463,
+        "index": 0,
+        "name": "artifact-15204762935.zip.part-0000",
+        "sha256": "7adb8f26eccd0d03be9e0d35922f0a6a995e98c250f1b8c853bc642b886147b3",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806612962,
+        "index": 1,
+        "name": "artifact-15204762935.zip.part-0001",
+        "sha256": "9db344fc2d0730db6dde2f16cf0b146556f6ba5dc7b2e3173b16e3173db95553",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806622163,
+        "index": 2,
+        "name": "artifact-15204762935.zip.part-0002",
+        "sha256": "1c4f10ff3072b7e2f39fa4eb53682e57afbd82fe0ca9dff2fa27ed789b9211cb",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806631130,
+        "index": 3,
+        "name": "artifact-15204762935.zip.part-0003",
+        "sha256": "d6b6bbc46649dd749930372398bbf0886b6c9fa02ba135d40c521c77efc7c680",
+        "size_in_bytes": 524288000
+      },
+      {
+        "asset_id": 806639128,
+        "index": 4,
+        "name": "artifact-15204762935.zip.part-0004",
+        "sha256": "8a15eeaf34015c7a8385992666e28db128a8ddbdb4dbc46b6af3209a958e2f8d",
+        "size_in_bytes": 354114803
+      }
+    ],
+    "release_id": 460337417,
+    "release_tag": "kinetics-ciliberto-archives-20261126-g01",
+    "repository": "m9h/GRN_ODE",
+    "schema_version": 1
+  },
+  "release_url": "https://github.com/m9h/GRN_ODE/releases/tag/kinetics-ciliberto-archives-20261126-g01",
+  "all_fresh_chunk_downloads_reproduce_original_zip_checksum": true,
+  "original_zip_retained": true,
+  "original_missing_job_id": 135288259512,
+  "recovery_run_id": 45906265133,
+  "original_numerical_audit_sha256": "13b472523672cc4a2ae071efd9bfb6a88125ea56726860b3a48d291ddd116eb2",
+  "original_verified_arrays": 108,
+  "original_agreeing_branches": 27,
+  "original_passing_comparisons": 162,
+  "fresh_release_numerical_audit_pending": true,
+  "full_partitions": 256,
+  "required_full_case_branches": 7334,
+  "required_cases": 74,
+  "numerical_integrations_performed": 0,
+  "new_scientific_case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}
