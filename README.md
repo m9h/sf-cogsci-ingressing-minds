@@ -123,8 +123,11 @@ identifies 29 interrupted integrations and 3,422 unstarted requests among the
 3,451 remaining trajectories. It preserves all 1,785 completed-array identities;
 [all original partition input files verify](docs/evidence/fuss-remaining-request-inputs-20261129.json).
 The serial branch schedule leaves 1,704 native requests waiting behind earlier
-Radau requests. A runner that gives each unfinished request its own budget is
-an identified scheduling improvement; it is not yet implemented or dispatched.
+Radau requests. The [new request runner](https://github.com/m9h/GRN_ODE/blob/7a912bf44864fc133ae528585d067a8ce1547dfd/python/results/catalog-breaking-fuss-request-scheduling-20261129/README.md)
+gives each Radau request a separate job and groups native requests in batches
+of at most 32. Its [153-test local gate passes](docs/evidence/fuss-request-runner-progress-20261129.json).
+Artifact collection and complete-case assembly are still required; no new
+Fuss computation has been submitted.
 
 Marhl's [subsequent task-35 continuation audit](docs/evidence/marhl-task35-checkpoint-audit-20261129.json)
 adds 18,900 checkpoint samples, preserving all 59,500 earlier observations bit
@@ -139,7 +142,9 @@ The [published implementation](https://github.com/m9h/GRN_ODE/blob/33c3c1d068e36
 passes 113 distinct focused local tests and preserves all 315 completed
 trajectories and 35 branch reports in a fresh compatibility audit. Its
 [single accepted workflow](https://github.com/m9h/GRN_ODE/actions/runs/46219982679)
-awaits the Linux validation gate before computation. Submission adds no
+has passed its [347-test Linux gate](docs/evidence/marhl-failed-preparation-linux-gate-20261129.json).
+All five actual recovery jobs are bound into the full selection, with the other
+1,515 task rows unchanged and all 461 existing archives retained. This adds no
 trajectory or case recovery; the full 1,520-task scope is unchanged.
 
 Rohwer's [next five original outputs](docs/evidence/rohwer-next5-incremental-audit-20261129.json)

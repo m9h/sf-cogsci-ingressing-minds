@@ -68,10 +68,17 @@ remaining requests, 29 have an interrupted integration and 3,422 have not starte
 | Refined Radau | 866 | 16 |
 
 The sequential branch loop leaves 1,704 native requests waiting behind earlier
-Radau requests. A request-level runner could give each unfinished integration
-its own job budget while preserving the equations, inputs, tolerances and all
-1,785 completed arrays. This runner has not been implemented or dispatched;
-individual requests could still exceed a hosted runner's time limit.
+Radau requests. The [implemented request runner](https://github.com/m9h/GRN_ODE/blob/7a912bf44864fc133ae528585d067a8ce1547dfd/python/results/catalog-breaking-fuss-request-scheduling-20261129/README.md)
+gives each of the 1,747 unfinished Radau requests a separate job and groups the
+1,704 native requests into 54 jobs of at most 32 requests. The original equations,
+inputs, tolerances and all 1,785 completed-array identities are preserved.
+Its [153-test local gate](evidence/fuss-request-runner-progress-20261129.json)
+checks request equivalence with the original branch runner, complete scheduling
+coverage, cloud-job admission, failure capture and atomic metadata replacement.
+All 52 bound source and input files verify against the published commit.
+Artifact collection and complete-case assembly remain unfinished, its Linux
+gate has not run, and no production batch has been dispatched. Individual
+requests could still exceed a hosted runner's time limit.
 
 The inventory rechecks all 457 existing branch records and binds their array
 hashes to the completed numerical audit. [All 192 original input files across
@@ -328,9 +335,14 @@ All 1,520 task judgments are preserved, all 35 completed branch reports are
 byte-identical, and all twelve case results are unchanged. All 37 bound source
 and input files verify against the published commit. The
 [accepted workflow](https://github.com/m9h/GRN_ODE/actions/runs/46219982679)
-was submitted once and is waiting for its Linux validation gate. Its five
-numerical jobs can start only after that gate passes. This readiness result
-adds no complete trajectory, recovered case or whole-model pass.
+was submitted once and has now passed its
+[347-test Linux gate](evidence/marhl-failed-preparation-linux-gate-20261129.json)
+in 233.59 seconds. The gate also reproduces the complete original scope and
+checks both recovery inventories. All five actual job IDs are now bound into
+the full selection, preserving the other 1,515 rows, every earlier recovery and
+checkpoint ancestry, and all 461 existing archives. This advances the recovery
+orchestration without adding a complete trajectory, recovered case or
+whole-model pass.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

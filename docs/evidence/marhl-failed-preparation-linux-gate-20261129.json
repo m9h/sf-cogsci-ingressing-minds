@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-11-29T03:42:31.527461+00:00",
+  "source_revision": "33c3c1d068e36b57b7d9070ebc5957b1faa7baac",
+  "run_id": 46219982679,
+  "run_attempt": 1,
+  "validation_job_id": 141212283265,
+  "matching_linux_gate_passed": true,
+  "tests_passed": 347,
+  "test_seconds": 233.59,
+  "required_tasks": 1520,
+  "required_branches": 380,
+  "required_cases": 12,
+  "updated_task_count": 5,
+  "unchanged_task_rows": 1515,
+  "retained_original_archives": 461,
+  "all_existing_recovery_and_checkpoint_ancestry_preserved": true,
+  "new_complete_arrays": 0,
+  "new_case_recoveries": 0,
+  "previous_complete_array_count": 315,
+  "previous_complete_branch_count": 35,
+  "new_numerical_audit_performed": false,
+  "selection_sha256": "ce68b5e26fdec5436133be8b28de812018ad4ab40ea866ca67b83d1b4ba0c23f",
+  "parent_selection_sha256": "2b136c4b5b55a5c6e3762ed3135dd7ec266dff8a2cf4a73e17f952c5195491f4",
+  "gate_log_sha256": "007f5a646969396219f09f5dca0d23ae5ec51bc3166a4da980e85138e56b35af",
+  "run_sha256": "bc989d849fc0e0bb992d114c022b089cc7d827cd319098d00014ffced7d9fe25",
+  "jobs_sha256": "073a33c3c4545117ab85b5ddce9c193581665bbbdede1f01f24a10fbbaf75e03",
+  "source_proof_sha256": "4f796e783eaa5dd9d64b7c88583d6edfbb2c5ed3c9bf3124bfb93e4b3c6d3fac",
+  "recovery_jobs": [
+    {
+      "index": 82,
+      "job_id": 141216426168,
+      "status_at_capture": "queued",
+      "original_job_id": 135867883183
+    },
+    {
+      "index": 83,
+      "job_id": 141216426194,
+      "status_at_capture": "queued",
+      "original_job_id": 135867883140
+    },
+    {
+      "index": 84,
+      "job_id": 141216426154,
+      "status_at_capture": "queued",
+      "original_job_id": 135867883265
+    },
+    {
+      "index": 87,
+      "job_id": 141216426167,
+      "status_at_capture": "queued",
+      "original_job_id": 135867885094
+    },
+    {
+      "index": 815,
+      "job_id": 141216426204,
+      "status_at_capture": "queued",
+      "original_job_id": 136355820314
+    }
+  ],
+  "verification_errors": []
+}

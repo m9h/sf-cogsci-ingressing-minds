@@ -1,0 +1,41 @@
+{
+  "source_revision": "7a912bf44864fc133ae528585d067a8ce1547dfd",
+  "source_url": "https://github.com/m9h/GRN_ODE/blob/7a912bf44864fc133ae528585d067a8ce1547dfd/python/results/catalog-breaking-fuss-request-scheduling-20261129/README.md",
+  "original_producer": "1e09feb192eed1c7be6e59f5771518e49906f026",
+  "full_scope": {
+    "partitions": 32,
+    "branches": 1309,
+    "trajectories": 5236,
+    "cases": 18
+  },
+  "preserved_arrays": 1785,
+  "unfinished_requests": 3451,
+  "native_requests": 1704,
+  "native_jobs": 54,
+  "radau_requests_and_jobs": 1747,
+  "total_jobs": 1801,
+  "pilot_job_indices": [
+    0,
+    54
+  ],
+  "local_tests": {
+    "tests": 153,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "junit_sha256": "5bbf8601db4ad2d173e2e5749257ffa5633fd17ab78cc45e82fafa3e8af53a82",
+  "verified_source_files": 52,
+  "source_proof_sha256": "6e128d82aa728ca992fbdd81f321f918848fee274a5865b539d448ba66d5586b",
+  "binding_sha256": "17411ed01a592629d5293ffb1c1b79439c6f6fd77c7965aa224fa35a37348c10",
+  "scientific_source_files_changed": false,
+  "source_and_runtime_admission_implemented": true,
+  "atomic_metadata_capture_implemented": true,
+  "per_request_array_verifier_implemented": true,
+  "artifact_collection_implemented": false,
+  "complete_case_assembly_implemented": false,
+  "linux_gate_passed": false,
+  "workflow_dispatched": false,
+  "production_integrations_performed": 0,
+  "new_case_recoveries": 0
+}
