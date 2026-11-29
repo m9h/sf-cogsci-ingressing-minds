@@ -286,6 +286,25 @@ required controls, so this addition recovers no case. The refreshed inventory
 includes every one of the 1,526 original jobs, including their validation jobs;
 runner failures and queued computations remain distinct from numerical results.
 
+Five of those original jobs failed during GitHub metadata lookup before the
+numerical worker started and left no output. Their task indices are 82, 83, 84,
+87 and 815. The [targeted recovery](evidence/marhl-failed-preparation-recovery-20261129.json)
+retains the original logs and complete parent inventories, rechecks absence of
+an artifact before starting, and keeps every other task in the full selection.
+The underlying HTTP cause was not captured by the original wrapper and remains
+unknown. Bounded metadata retries and explicit preparation-failure diagnostics
+improve orchestration without changing the scientific computation.
+
+The [published recovery and reproduction guide](https://github.com/m9h/GRN_ODE/blob/33c3c1d068e36b57b7d9070ebc5957b1faa7baac/python/results/catalog-breaking-marhl-failed-output-20261129/README.md)
+documents 113 distinct focused local tests and a fresh compatibility replay.
+All 1,520 task judgments are preserved, all 35 completed branch reports are
+byte-identical, and all twelve case results are unchanged. All 37 bound source
+and input files verify against the published commit. The
+[accepted workflow](https://github.com/m9h/GRN_ODE/actions/runs/46219982679)
+was submitted once and is waiting for its Linux validation gate. Its five
+numerical jobs can start only after that gate passes. This readiness result
+adds no complete trajectory, recovered case or whole-model pass.
+
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological
 network, or the broader metaphysical interpretation discussed in the ingress

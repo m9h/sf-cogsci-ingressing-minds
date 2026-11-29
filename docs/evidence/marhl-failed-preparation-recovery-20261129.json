@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-11-29T03:22:12Z",
+  "source_revision": "33c3c1d068e36b57b7d9070ebc5957b1faa7baac",
+  "source_url": "https://github.com/m9h/GRN_ODE/blob/33c3c1d068e36b57b7d9070ebc5957b1faa7baac/python/results/catalog-breaking-marhl-failed-output-20261129/README.md",
+  "original_producer": "a3778b8cbb8bfdc16a9ddd4bbe84dd213fdf1022",
+  "recovery_task_indices": [
+    82,
+    83,
+    84,
+    87,
+    815
+  ],
+  "failure_stage": "Original GitHub job-metadata query before output creation and numerical integration",
+  "underlying_http_cause_known": false,
+  "full_scope": {
+    "tasks": 1520,
+    "branches": 380,
+    "cases": 12
+  },
+  "local_validation": {
+    "distinct_tests_passed": 113,
+    "workflow_checks_repeated": 2,
+    "numerical_integrations_performed": 0
+  },
+  "compatibility": {
+    "complete_arrays_reaudited": 315,
+    "completed_branch_reports_byte_identical": 35,
+    "all_task_judgments_preserved": true,
+    "all_12_case_results_unchanged": true,
+    "numerical_scoring_sources_unchanged": true
+  },
+  "source_verification": {
+    "files": 37,
+    "proof_sha256": "4f796e783eaa5dd9d64b7c88583d6edfbb2c5ed3c9bf3124bfb93e4b3c6d3fac"
+  },
+  "workflow": {
+    "run_id": 46219982679,
+    "url": "https://github.com/m9h/GRN_ODE/actions/runs/46219982679",
+    "attempt": 1,
+    "source_revision": "33c3c1d068e36b57b7d9070ebc5957b1faa7baac",
+    "status": "queued",
+    "conclusion": null,
+    "validation_job_id": 141212283265,
+    "validation_status": "queued",
+    "matching_linux_gate_passed": false,
+    "post_attempts": 1,
+    "actual_recovery_matrix_bound": false,
+    "do_not_redispatch": true
+  },
+  "new_complete_arrays": 0,
+  "new_case_recoveries": 0,
+  "whole_model_passes": 27,
+  "local_numerical_workers_restarted": false
+}

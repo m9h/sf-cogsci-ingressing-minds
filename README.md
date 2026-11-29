@@ -125,6 +125,15 @@ for bit. The four-hour attempt reaches model time 784 of 2,210, with 78,400 of
 leaves their results unchanged: 310 complete trajectories, 34 agreeing branches,
 and no newly recovered case. All 456 original and ancestor archives are retained.
 
+A separate [five-task Marhl recovery](docs/evidence/marhl-failed-preparation-recovery-20261129.json)
+addresses original jobs that failed during metadata lookup before simulation.
+The [published implementation](https://github.com/m9h/GRN_ODE/blob/33c3c1d068e36b57b7d9070ebc5957b1faa7baac/python/results/catalog-breaking-marhl-failed-output-20261129/README.md)
+passes 113 distinct focused local tests and preserves all 315 completed
+trajectories and 35 branch reports in a fresh compatibility audit. Its
+[single accepted workflow](https://github.com/m9h/GRN_ODE/actions/runs/46219982679)
+awaits the Linux validation gate before computation. Submission adds no
+trajectory or case recovery; the full 1,520-task scope is unchanged.
+
 Rohwer's [next five original outputs](docs/evidence/rohwer-next5-incremental-audit-20261129.json)
 add 100 independently validated trajectories and 22 agreeing diagnostics across
 132 passing comparisons. [Their original ZIPs verify](docs/evidence/rohwer-next5-download-verification-20261129.json),
