@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-11-29T03:25:52.496683+00:00",
+  "binding_sha256": "88a196a448a63eb48b9d44508ca52cebbe1b787293bebb0d2ec7be91be8c95dc",
+  "source_revision": "ef123e2bac9c0a92d542af50d5de33822fb53b2d",
+  "frozen_plan_sha256": "95709d654abdce1fcea4610b9f92746e4de309175663f6ca310aa2f12097a924",
+  "new_captured_receipts_audited": 2,
+  "previous_captured_receipts_audited": 66,
+  "combined_captured_receipts_audited": 68,
+  "requested_transfers": 196,
+  "previous_receipt_audit_sha256": "3b7cdd12a83a3e52ba173a4672518475875807873e0f6090635016d6b36423a2",
+  "original_archive_bytes": 4917629551,
+  "original_archive_count": 2,
+  "chunks": 10,
+  "courier_fresh_download_verification_reported_and_bound": true,
+  "independent_fresh_release_bytes_verified_this_audit": false,
+  "current_release_asset_metadata_verified": false,
+  "full_scientific_partitions": 256,
+  "required_later_control_branches": 6859,
+  "required_full_case_branches": 7334,
+  "required_cases": 74,
+  "numerical_integrations_performed": 0,
+  "scientific_recovery_claimed": false,
+  "verification_errors": [],
+  "selected": [
+    {
+      "index": 68,
+      "job_id": 140397389649,
+      "receipt_artifact_id": 15291939546,
+      "receipt_archive_sha256": "231aa7e454473fb1aa65ccea3248da226b3f702bdedac6666523c5c7f4b57de5",
+      "original_artifact_id": 14721611316,
+      "original_archive_sha256": "sha256:71b7260323bb646ab0ad1ca654099a13537aa796e5b1550d6bf73c043752f090",
+      "original_archive_bytes": 2430919841,
+      "receipt": {
+        "archive_bytes": 2430919841,
+        "archive_sha256": "sha256:71b7260323bb646ab0ad1ca654099a13537aa796e5b1550d6bf73c043752f090",
+        "artifact_id": 14721611316,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806846177,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "1973cff70937266505c357f8e2caea0b1c425ea33908cede467290d85d532f89",
+        "release_id": 460337436,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g02"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "b3f4c064c95152b2d497340ab41503c6c316d424ffa71eadfc587d6a03892a80",
+        "preservation-proof.json": "b4563f12c81d95d95998b01109facd39c745243fe575dfccd577f7593788b068",
+        "publication/artifact-14721611316.manifest.json": "1973cff70937266505c357f8e2caea0b1c425ea33908cede467290d85d532f89",
+        "publication/manifest.fresh-download.json": "1973cff70937266505c357f8e2caea0b1c425ea33908cede467290d85d532f89",
+        "publication/receipt.json": "397a6f159e142355a76529de7b580f695af3eb2fcd6e82b722a54a6eef8dab05"
+      }
+    },
+    {
+      "index": 69,
+      "job_id": 140397389955,
+      "receipt_artifact_id": 15292088598,
+      "receipt_archive_sha256": "beb62ad8c702ff5052442d8546db6b900245f773aae713fe1a42b679925fb8f8",
+      "original_artifact_id": 14721882771,
+      "original_archive_sha256": "sha256:56d06877a176226bd1015342b6299f1004aabfbc6cd2fe24548edd5ca485befb",
+      "original_archive_bytes": 2486709710,
+      "receipt": {
+        "archive_bytes": 2486709710,
+        "archive_sha256": "sha256:56d06877a176226bd1015342b6299f1004aabfbc6cd2fe24548edd5ca485befb",
+        "artifact_id": 14721882771,
+        "fresh_download_verified": true,
+        "manifest_asset_id": 806847229,
+        "manifest_bytes": 1822,
+        "manifest_sha256": "9b424a8a916f600bb0c3418f2cd985faccd662dbc5e009eb3fd8a6649fa0ec14",
+        "release_id": 460337436,
+        "release_tag": "kinetics-ciliberto-archives-20261126-g02"
+      },
+      "chunk_count": 5,
+      "payload_sha256": {
+        "original-artifact-api.json": "435d8252c4d83a5f4bc6d1589a725c1b7bb28c8bdd56344ea5eb202557018635",
+        "preservation-proof.json": "71a51537af568fa2117dd8850ebcc6315a089fbf0b13ca8021cc625d900e3c56",
+        "publication/artifact-14721882771.manifest.json": "9b424a8a916f600bb0c3418f2cd985faccd662dbc5e009eb3fd8a6649fa0ec14",
+        "publication/manifest.fresh-download.json": "9b424a8a916f600bb0c3418f2cd985faccd662dbc5e009eb3fd8a6649fa0ec14",
+        "publication/receipt.json": "b1b6418a0d78a1cec42bd876e967dd4e2cc03b761de1452cad101b4baf668289"
+      }
+    }
+  ]
+}

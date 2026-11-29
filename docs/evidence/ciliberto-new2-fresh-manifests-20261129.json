@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-11-29T03:26:29.612533+00:00",
+  "receipt_audit_sha256": "933ac69268cb2750b901136e0f4d0134290cfb562af6b5675fcedb5862db1962",
+  "release_metadata_verification_sha256": "635661d1a81e36c4debb3efcc35cb34f0ded233a63d98d9605cacd118a5ef603",
+  "download_plan_sha256": "33c9709b6b834063e72f2664e79f0d092da709cd9dd9b15016124732cb3986dd",
+  "fresh_manifest_count": 2,
+  "fresh_manifest_bytes": 3644,
+  "all_fresh_bytes_match_original_receipt_manifests": true,
+  "prior_proof_verification_sha256": "1b9df9ddb8b882e021b99e1132c1d7dafb6da63cde88095870b6b4826e437023",
+  "prior_fresh_manifest_proof_sha256": "422299b64e8d4dd9bf5473bb32de680b18f592e80bee902f5f0d44d8fd95e47a",
+  "combined_receipts_audited": 68,
+  "combined_original_archive_bytes": 166332568472,
+  "prior_manifests_not_redownloaded": true,
+  "fresh_chunk_bytes_independently_downloaded_by_this_check": false,
+  "full_required_scientific_partitions": 256,
+  "required_branches": 7334,
+  "required_cases": 74,
+  "numerical_integrations_performed": 0,
+  "scientific_recovery_claimed": false,
+  "verification_errors": [],
+  "selected": [
+    {
+      "index": 68,
+      "artifact_id": 14721611316,
+      "asset_id": 806846177,
+      "bytes": 1822,
+      "sha256": "1973cff70937266505c357f8e2caea0b1c425ea33908cede467290d85d532f89"
+    },
+    {
+      "index": 69,
+      "artifact_id": 14721882771,
+      "asset_id": 806847229,
+      "bytes": 1822,
+      "sha256": "9b424a8a916f600bb0c3418f2cd985faccd662dbc5e009eb3fd8a6649fa0ec14"
+    }
+  ]
+}

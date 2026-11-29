@@ -153,11 +153,20 @@ recovery and continuations for partitions 0, 1, 2 and 44 remain included through
 the preceding full audit.
 
 Evidence preservation is another distinct milestone. Ciliberto now has
-66 audited transfer receipts covering 161.4 GB. The [eight new receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)
+68 audited transfer receipts covering 166.3 GB. The [earlier eight receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)
 retain all 58 earlier receipt identities and original ZIP hashes. [Fresh downloads
 of the eight manifests](evidence/ciliberto-new8-fresh-manifests-20261129.json)
 match the retained bytes, and [release metadata matches their 40 chunks](evidence/ciliberto-new8-release-metadata-20261129.json).
 Those checks establish archive identities and recorded transfer provenance.
+The [next two receipts](evidence/ciliberto-new2-receipt-audit-20261129.json), for
+partitions 68 and 69, add 4.92 GB of preserved original archives. Every earlier
+receipt ZIP hash and all 66 earlier identities were rechecked. The
+[two freshly downloaded manifests](evidence/ciliberto-new2-fresh-manifests-20261129.json)
+match the retained copies; [current metadata for all ten chunks](evidence/ciliberto-new2-release-metadata-20261129.json)
+matches their recorded sizes and digests. This check did not download those
+chunk bytes or rerun their numerical audits. The already accepted numerical
+audit pilot remains tied to its original 66-receipt inventory; these additional
+receipts remain available for a subsequent audit batch.
 Independent reconstruction and numerical audit of the full archive set remain
 pending; these preservation results add no scientific passes. Separately,
 partitions [200](evidence/ciliberto-partition200-release-20261129.json) and

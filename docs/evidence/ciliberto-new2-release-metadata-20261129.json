@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-29T03:26:06.905467+00:00",
+  "receipt_audit_sha256": "933ac69268cb2750b901136e0f4d0134290cfb562af6b5675fcedb5862db1962",
+  "release_api_sha256": {
+    "release-460337436-page-1.json": "96139dfd6fd2a2bae8a8ffa474870247f458192764a8cc1c14d14fe4f471a258"
+  },
+  "receipts": 2,
+  "manifest_assets": 2,
+  "chunk_assets": 10,
+  "original_archive_bytes": 4917629551,
+  "all_current_asset_sizes_and_server_digests_match": true,
+  "independent_fresh_chunk_bytes_downloaded": false,
+  "scientific_recovery_claimed": false,
+  "verification_errors": [],
+  "selected": [
+    {
+      "index": 68,
+      "original_artifact_id": 14721611316,
+      "manifest_asset_id": 806846177,
+      "release_id": 460337436,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2430919841
+    },
+    {
+      "index": 69,
+      "original_artifact_id": 14721882771,
+      "manifest_asset_id": 806847229,
+      "release_id": 460337436,
+      "verified_chunk_assets": 5,
+      "original_archive_bytes": 2486709710
+    }
+  ]
+}
