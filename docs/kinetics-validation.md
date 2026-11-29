@@ -137,17 +137,27 @@ without new simulations. These measured
 costs explain why exhaustive numerical validation needs an explicit budget and
 stopping criteria.
 
-The [Marhl audit](evidence/marhl-retained-audit-20261128.json) provides another
-reason for separating elapsed time from scientific progress. It adds seven
-complete trajectories and three agreeing branches, but none of its twelve
-selected cases has every required control. GitHub annotations confirm that seven
-continuation jobs expired after waiting 24 hours for a runner. A validation job
-also expired in the queue, preventing another seven tasks from starting. Those
-queue expirations are execution failures, not numerical or biological findings.
-The [Marhl evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-marhl-retained-20261128)
-retains all 273 original ZIPs and parent checkpoints. A [fresh download](evidence/marhl-retained-release-verification-20261128.json)
-verifies all 373 packaged input files and reproduces the complete frozen task,
-branch and case audits, including their incomplete outcomes, without new integrations.
+The [latest incremental Marhl audit](evidence/marhl-incremental-output-audit-20261129.json)
+adds two complete trajectories and one agreeing branch from twelve new outputs.
+All 187 earlier complete trajectories and every saved observation prefix are
+preserved byte for byte. The available evidence now contains 189 complete
+trajectories and 27 agreeing branches across 162 passing comparisons. The full
+twelve-case audit still needs updating; this incremental result does not claim
+a recovered case or a passing model.
+
+The refreshed capture also explains several execution gaps. Three more jobs
+expired after waiting 24 hours for a runner, bringing the bound continuation
+queue expirations to ten. Another job lost communication with its runner and
+left no output. Fifteen bound outputs remain unavailable at that capture,
+including two running and two queued jobs. Seven additional tasks were never
+created because their validation gate expired. These execution gaps are not
+numerical or biological findings.
+
+The earlier [Marhl evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-marhl-retained-20261128)
+retains 273 original ZIPs and parent checkpoints. Its [fresh download audit](evidence/marhl-retained-release-verification-20261128.json)
+reproduces the frozen task, branch and case results from that snapshot.
+The twelve new original ZIPs are retained separately, with [verified sizes and hashes](evidence/marhl-twelve-downloads-20261129.json).
+All 285 archives and the full 1,520-task, 380-branch, twelve-case selection remain required.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

@@ -1,0 +1,404 @@
+{
+  "checked_at": "2026-11-29T01:18:15.876017+00:00",
+  "model_id": "BIOMD0000000039",
+  "collector_revision": "cf4d5edd56a0e7cc6c822da93ab6e9aec380aaed",
+  "parent_collection_sha256": "0817c5f52395054283409729c05331b7bc18798e88d79fcee7a1e724c6d08b84",
+  "selection_sha256": "a9bba16741233a1f14afb043839ef85f821bad544f2b1d46dc86241c1a027060",
+  "required_tasks": 1520,
+  "required_branches": 380,
+  "required_cases": 12,
+  "new_outputs_audited": 12,
+  "new_original_archive_bytes": 45536622,
+  "previous_original_archives_rehashed": 273,
+  "previous_complete_arrays_preserved_byte_identical": 187,
+  "new_complete_arrays": 2,
+  "available_complete_arrays": 189,
+  "previous_complete_branch_audits_unchanged": 26,
+  "new_complete_branches": 1,
+  "new_output_status_counts": {
+    "checkpointed": 10,
+    "completed": 2
+  },
+  "new_samples": 367736,
+  "all_available_parent_sample_prefixes_bitwise_preserved": true,
+  "full_case_audit_pending": true,
+  "scientific_case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "numerical_integrations_performed": 0,
+  "different_integrator_family_claimed": false,
+  "exact_checkpoint_restart_state_validation_requires_matching_linux": true,
+  "verification_errors": [],
+  "new_output_audit_sha256": "e08da9f46cf3c4bb896def2503efdb37e9eb20e86d87fb2746cda51d60b48189",
+  "download_verification_sha256": "6d14decb6971db25a92ec878336044656cf4af36212f29a89943d71c7770ac80",
+  "previous_summary_sha256": "b17509a68f0a068f0a3faa5807542ee7aa115d9c0b1f0d9fc31613f2eae08eb8",
+  "available_agreeing_branches": 27,
+  "available_passing_comparisons": 162,
+  "original_model_cases": 38,
+  "original_passing_cases_not_rerun": 26,
+  "full_case_replay_not_performed": true,
+  "all_original_archives_retained_including_ancestry": 285,
+  "new_complete_branch_results": [
+    {
+      "branch_id": "a62273de9006a2471943760a00ed559e66a1e0965bce4ee35209731186b8253b",
+      "status": "agreement",
+      "sha256": "f1beb7a94c30ab8e06727aa27d67cc87e3cb91c05657ddacaf50844650034562",
+      "comparisons": 6,
+      "passing_comparisons": 6
+    }
+  ],
+  "pending_requested_outputs": [
+    {
+      "index": 7,
+      "run_id": 45901798759,
+      "job_id": 140756881783,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 15,
+      "run_id": 45901798759,
+      "job_id": 140756882079,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 19,
+      "run_id": 45901798759,
+      "job_id": 140756881919,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 35,
+      "run_id": 45901798759,
+      "job_id": 140756881708,
+      "status": "in_progress",
+      "conclusion": null,
+      "available_parent_retained": true
+    },
+    {
+      "index": 262,
+      "run_id": 45699963490,
+      "job_id": 140164642088,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 263,
+      "run_id": 45699963490,
+      "job_id": 140164642211,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 267,
+      "run_id": 45699963490,
+      "job_id": 140164642027,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 270,
+      "run_id": 45699963490,
+      "job_id": 140164642085,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 271,
+      "run_id": 45699963490,
+      "job_id": 140164642129,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 275,
+      "run_id": 45699963490,
+      "job_id": 140164642102,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 278,
+      "run_id": 45699963490,
+      "job_id": 140164642084,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "available_parent_retained": true
+    },
+    {
+      "index": 298,
+      "run_id": 45699963490,
+      "job_id": 140164642137,
+      "status": "in_progress",
+      "conclusion": null,
+      "available_parent_retained": true
+    },
+    {
+      "index": 299,
+      "run_id": 45699963490,
+      "job_id": 140164642212,
+      "status": "queued",
+      "conclusion": null,
+      "available_parent_retained": true
+    },
+    {
+      "index": 518,
+      "run_id": 45901319362,
+      "job_id": 140747513802,
+      "status": "completed",
+      "conclusion": "failure",
+      "available_parent_retained": true
+    },
+    {
+      "index": 547,
+      "run_id": 45901319362,
+      "job_id": 140747513878,
+      "status": "queued",
+      "conclusion": null,
+      "available_parent_retained": true
+    }
+  ],
+  "pending_output_status_counts": {
+    "cancelled": 10,
+    "in_progress": 2,
+    "queued": 2,
+    "failure": 1
+  },
+  "cancelled_gate_unbound_task_indices": [
+    1282,
+    1283,
+    1286,
+    1287,
+    1291,
+    1310,
+    1311
+  ],
+  "new_execution_annotations": [
+    {
+      "job_id": 140747513802,
+      "message": "The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.",
+      "annotation_sha256": "c81cbf5fc5a9f90b1f0abbd752a3256aec4a3474865763a9c2186f0b8cde0387"
+    },
+    {
+      "job_id": 140756881783,
+      "message": "The job has exceeded the maximum execution time while awaiting a runner for 24h0m0s",
+      "annotation_sha256": "ab5d5a5a9a95c92fc3201e41eebce9fd8ab3637d4bce6a79c2a06b6b1c7b38df"
+    },
+    {
+      "job_id": 140756881919,
+      "message": "The job has exceeded the maximum execution time while awaiting a runner for 24h0m0s",
+      "annotation_sha256": "ab5d5a5a9a95c92fc3201e41eebce9fd8ab3637d4bce6a79c2a06b6b1c7b38df"
+    },
+    {
+      "job_id": 140756882079,
+      "message": "The job has exceeded the maximum execution time while awaiting a runner for 24h0m0s",
+      "annotation_sha256": "ab5d5a5a9a95c92fc3201e41eebce9fd8ab3637d4bce6a79c2a06b6b1c7b38df"
+    }
+  ],
+  "new_output_progress": [
+    {
+      "index": 519,
+      "run_id": 45901319362,
+      "job_id": 140747513783,
+      "artifact_id": 15279849744,
+      "archive_bytes": 1009656,
+      "archive_sha256": "sha256:65fec9dc516c330fd92fd09a8339280f3c8bc1d43cc87581f8efba1ec4aed679",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "4f060554dd245ad6237ed2b7c8b508128b6c03336dc960aec55153abfa2b4210",
+      "request_label": "mpmath192",
+      "parent_samples": 33470,
+      "saved_samples": 56300,
+      "new_samples": 22830,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 539,
+      "run_id": 45901319362,
+      "job_id": 140747513784,
+      "artifact_id": 15281185477,
+      "archive_bytes": 4867493,
+      "archive_sha256": "sha256:c188f81e709be14805802363c1eb5da4ad0d1d61c0e6799dd3dfc4295b767418",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "53c0f6c8cb775b1b2fc2424508833322113728f4c910c61c8f84dc3f5c040ee4",
+      "request_label": "mpmath192",
+      "parent_samples": 144810,
+      "saved_samples": 177637,
+      "new_samples": 32827,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 775,
+      "run_id": 45901326344,
+      "job_id": 140754230806,
+      "artifact_id": 15284047529,
+      "archive_bytes": 5688269,
+      "archive_sha256": "sha256:8487d9ef4d85242f7000807fc39e6a895a4dd6d31cc83b49b3e505bc259b76da",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "7addbf3fefd9e18078fffaf53c8223aba5ca051fc0cbc77f7ed32d0ebaada0b3",
+      "request_label": "mpmath192",
+      "parent_samples": 138729,
+      "saved_samples": 183530,
+      "new_samples": 44801,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 790,
+      "run_id": 45901326344,
+      "job_id": 140754230725,
+      "artifact_id": 15283984979,
+      "archive_bytes": 1589538,
+      "archive_sha256": "sha256:262dd5a3dd99b0966b0c7cabd8f4a5f7ca786ac7eb19638c2f3f9cc3e62870e3",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "7d0acc0a96570cf716b7a2892f970161a65a6b5575bd67ed125124d600fd0618",
+      "request_label": "mpmath128",
+      "parent_samples": 68460,
+      "saved_samples": 104870,
+      "new_samples": 36410,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 791,
+      "run_id": 45901326344,
+      "job_id": 140754230751,
+      "artifact_id": 15283586260,
+      "archive_bytes": 1010804,
+      "archive_sha256": "sha256:1192c4f64d17a7346f1de41cd77b6845ad46f9ef3a2da10d4972026801820817",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "7d0acc0a96570cf716b7a2892f970161a65a6b5575bd67ed125124d600fd0618",
+      "request_label": "mpmath192",
+      "parent_samples": 33560,
+      "saved_samples": 56500,
+      "new_samples": 22940,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1026,
+      "run_id": 45901332600,
+      "job_id": 140755254838,
+      "artifact_id": 15280389337,
+      "archive_bytes": 10845015,
+      "archive_sha256": "sha256:15e1d14fd35ea91536aa8adc8dff0c69860b53f57163bba333e1839840b08ce3",
+      "status": "completed",
+      "complete_array_verified": true,
+      "branch_id": "a60a89dfbdb10a6b5f8ec1010b7d1b6860dcc5667a6e8a7b34bc592a61c8a808",
+      "request_label": "mpmath128",
+      "parent_samples": 213766,
+      "saved_samples": 221001,
+      "new_samples": 7235,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1027,
+      "run_id": 45901332600,
+      "job_id": 140755255092,
+      "artifact_id": 15289655506,
+      "archive_bytes": 4867489,
+      "archive_sha256": "sha256:8bb21e336385fcfb5d067b0e1c5787be60a2aa4f4e7c93ffed6aca53ddd35d19",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "a60a89dfbdb10a6b5f8ec1010b7d1b6860dcc5667a6e8a7b34bc592a61c8a808",
+      "request_label": "mpmath192",
+      "parent_samples": 144840,
+      "saved_samples": 175852,
+      "new_samples": 31012,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1031,
+      "run_id": 45901332600,
+      "job_id": 140755254817,
+      "artifact_id": 15283979300,
+      "archive_bytes": 10544725,
+      "archive_sha256": "sha256:9b3553df2654b529dd5e2c65fd4cf7eb5221743b7f370b3fb3f434122a291340",
+      "status": "completed",
+      "complete_array_verified": true,
+      "branch_id": "a62273de9006a2471943760a00ed559e66a1e0965bce4ee35209731186b8253b",
+      "request_label": "mpmath192",
+      "parent_samples": 177836,
+      "saved_samples": 221001,
+      "new_samples": 43165,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1034,
+      "run_id": 45901332600,
+      "job_id": 140755254830,
+      "artifact_id": 15285235332,
+      "archive_bytes": 1546781,
+      "archive_sha256": "sha256:6427fee8914ba76f6ebcd6022e84bddda3e6ea0ecf6e7f4edd2653975be73919",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "a711b1a7d3acc3a452b3ef52d09c66a820cbe420f0d4b44f7db8f23146204881",
+      "request_label": "mpmath128",
+      "parent_samples": 59000,
+      "saved_samples": 100415,
+      "new_samples": 41415,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1035,
+      "run_id": 45901332600,
+      "job_id": 140755254869,
+      "artifact_id": 15286271347,
+      "archive_bytes": 1010780,
+      "archive_sha256": "sha256:0cdda24d8fe9e7cf7595f733da7f213e7cd33784858e07a085f8befd2167c3e0",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "a711b1a7d3acc3a452b3ef52d09c66a820cbe420f0d4b44f7db8f23146204881",
+      "request_label": "mpmath192",
+      "parent_samples": 33480,
+      "saved_samples": 56300,
+      "new_samples": 22820,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1050,
+      "run_id": 45901332600,
+      "job_id": 140755254809,
+      "artifact_id": 15288554987,
+      "archive_bytes": 1546263,
+      "archive_sha256": "sha256:de3ea8c6f0091bf367be2999b4ca5ac97396501fa44001c81ca91b49a4c2915e",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "a80bd0778f439a0607984d30e4bec36efb2e6e14c436dd79668f9bec20f49ed8",
+      "request_label": "mpmath128",
+      "parent_samples": 59300,
+      "saved_samples": 100911,
+      "new_samples": 41611,
+      "original_prefix_bitwise_equal": true
+    },
+    {
+      "index": 1051,
+      "run_id": 45901332600,
+      "job_id": 140755254800,
+      "artifact_id": 15284671416,
+      "archive_bytes": 1009809,
+      "archive_sha256": "sha256:e8312a3db7c2916a57ce44fa6c209a799f77d37496a45725da2c13add53c5932",
+      "status": "checkpointed",
+      "complete_array_verified": false,
+      "branch_id": "a80bd0778f439a0607984d30e4bec36efb2e6e14c436dd79668f9bec20f49ed8",
+      "request_label": "mpmath192",
+      "parent_samples": 33530,
+      "saved_samples": 54200,
+      "new_samples": 20670,
+      "original_prefix_bitwise_equal": true
+    }
+  ],
+  "input_preparation_script_sha256": "92c0f8baf56c3c62c3ae48f61c267f257298b88f6805a3cda55134b1d851f5cc",
+  "new_output_auditor_script_sha256": "fce23585dc651f573ff4bab4714e742133d1cdc46ed0b67e57d69b1be1a8f82b"
+}

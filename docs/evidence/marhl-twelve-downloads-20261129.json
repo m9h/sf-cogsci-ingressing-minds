@@ -1,0 +1,132 @@
+{
+  "checked_at": "2026-11-29T01:15:39.406119+00:00",
+  "download_plan_sha256": "ea8a5fed8ae25a56095ddc25ebae1b075cfaf68a4a846bc6fb97832a00b2059f",
+  "archives_verified": 12,
+  "archive_bytes": 45536622,
+  "uncompressed_bytes": 45529530,
+  "free_bytes": 17571840000,
+  "reserve_after_new_payload_extraction_exceeds_16GiB": true,
+  "selected": [
+    {
+      "index": 519,
+      "run_id": 45901319362,
+      "job_id": 140747513783,
+      "artifact_id": 15279849744,
+      "bytes": 1009656,
+      "digest": "sha256:65fec9dc516c330fd92fd09a8339280f3c8bc1d43cc87581f8efba1ec4aed679",
+      "name": "marhl-precision-task-519-attempt-1",
+      "uncompressed_bytes": 1009088
+    },
+    {
+      "index": 539,
+      "run_id": 45901319362,
+      "job_id": 140747513784,
+      "artifact_id": 15281185477,
+      "bytes": 4867493,
+      "digest": "sha256:c188f81e709be14805802363c1eb5da4ad0d1d61c0e6799dd3dfc4295b767418",
+      "name": "marhl-precision-task-539-attempt-1",
+      "uncompressed_bytes": 4866925
+    },
+    {
+      "index": 775,
+      "run_id": 45901326344,
+      "job_id": 140754230806,
+      "artifact_id": 15284047529,
+      "bytes": 5688269,
+      "digest": "sha256:8487d9ef4d85242f7000807fc39e6a895a4dd6d31cc83b49b3e505bc259b76da",
+      "name": "marhl-precision-task-775-attempt-1",
+      "uncompressed_bytes": 5687701
+    },
+    {
+      "index": 790,
+      "run_id": 45901326344,
+      "job_id": 140754230725,
+      "artifact_id": 15283984979,
+      "bytes": 1589538,
+      "digest": "sha256:262dd5a3dd99b0966b0c7cabd8f4a5f7ca786ac7eb19638c2f3f9cc3e62870e3",
+      "name": "marhl-precision-task-790-attempt-1",
+      "uncompressed_bytes": 1588970
+    },
+    {
+      "index": 791,
+      "run_id": 45901326344,
+      "job_id": 140754230751,
+      "artifact_id": 15283586260,
+      "bytes": 1010804,
+      "digest": "sha256:1192c4f64d17a7346f1de41cd77b6845ad46f9ef3a2da10d4972026801820817",
+      "name": "marhl-precision-task-791-attempt-1",
+      "uncompressed_bytes": 1010236
+    },
+    {
+      "index": 1026,
+      "run_id": 45901332600,
+      "job_id": 140755254838,
+      "artifact_id": 15280389337,
+      "bytes": 10845015,
+      "digest": "sha256:15e1d14fd35ea91536aa8adc8dff0c69860b53f57163bba333e1839840b08ce3",
+      "name": "marhl-precision-task-1026-attempt-1",
+      "uncompressed_bytes": 10844309
+    },
+    {
+      "index": 1027,
+      "run_id": 45901332600,
+      "job_id": 140755255092,
+      "artifact_id": 15289655506,
+      "bytes": 4867489,
+      "digest": "sha256:8bb21e336385fcfb5d067b0e1c5787be60a2aa4f4e7c93ffed6aca53ddd35d19",
+      "name": "marhl-precision-task-1027-attempt-1",
+      "uncompressed_bytes": 4866921
+    },
+    {
+      "index": 1031,
+      "run_id": 45901332600,
+      "job_id": 140755254817,
+      "artifact_id": 15283979300,
+      "bytes": 10544725,
+      "digest": "sha256:9b3553df2654b529dd5e2c65fd4cf7eb5221743b7f370b3fb3f434122a291340",
+      "name": "marhl-precision-task-1031-attempt-1",
+      "uncompressed_bytes": 10544019
+    },
+    {
+      "index": 1034,
+      "run_id": 45901332600,
+      "job_id": 140755254830,
+      "artifact_id": 15285235332,
+      "bytes": 1546781,
+      "digest": "sha256:6427fee8914ba76f6ebcd6022e84bddda3e6ea0ecf6e7f4edd2653975be73919",
+      "name": "marhl-precision-task-1034-attempt-1",
+      "uncompressed_bytes": 1546213
+    },
+    {
+      "index": 1035,
+      "run_id": 45901332600,
+      "job_id": 140755254869,
+      "artifact_id": 15286271347,
+      "bytes": 1010780,
+      "digest": "sha256:0cdda24d8fe9e7cf7595f733da7f213e7cd33784858e07a085f8befd2167c3e0",
+      "name": "marhl-precision-task-1035-attempt-1",
+      "uncompressed_bytes": 1010212
+    },
+    {
+      "index": 1050,
+      "run_id": 45901332600,
+      "job_id": 140755254809,
+      "artifact_id": 15288554987,
+      "bytes": 1546263,
+      "digest": "sha256:de3ea8c6f0091bf367be2999b4ca5ac97396501fa44001c81ca91b49a4c2915e",
+      "name": "marhl-precision-task-1050-attempt-1",
+      "uncompressed_bytes": 1545695
+    },
+    {
+      "index": 1051,
+      "run_id": 45901332600,
+      "job_id": 140755254800,
+      "artifact_id": 15284671416,
+      "bytes": 1009809,
+      "digest": "sha256:e8312a3db7c2916a57ce44fa6c209a799f77d37496a45725da2c13add53c5932",
+      "name": "marhl-precision-task-1051-attempt-1",
+      "uncompressed_bytes": 1009241
+    }
+  ],
+  "verification_errors": []
+}
