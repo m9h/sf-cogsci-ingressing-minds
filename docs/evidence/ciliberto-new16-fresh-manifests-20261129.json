@@ -1,0 +1,138 @@
+{
+  "checked_at": "2026-11-29T01:10:07.864643+00:00",
+  "receipt_audit_sha256": "6d63a8cb763e6281711d250c6cca8907873cb297a4644338572e12c33d471452",
+  "release_metadata_verification_sha256": "b419bc75b439b5de68a53f48db9c5aba3fec5514434abed5583c340db5cd20e3",
+  "download_plan_sha256": "0f94f38886bf6ef00cf208581a65a12bb1429de80e8a31fdde7b6338ec63c57c",
+  "fresh_manifest_count": 16,
+  "fresh_manifest_bytes": 29152,
+  "all_fresh_bytes_match_original_receipt_manifests": true,
+  "prior_proofs": {
+    "receipt-audit.json": "39e8518c7497bc88ca6ba4c27de9df95c0199ab39a7247f061d4c0dfdfcd2829",
+    "release-metadata-verification.json": "93203d2aee2fcbcce45001854608b3bb4ee67f5f533b4c7d7cefcf1a36293d2d",
+    "fresh-manifest-verification.json": "1dfa57396f3c508fc0a81b74cf27b88cb1e6a50c15ae379aef36d81236cc4746"
+  },
+  "prior_manifests_not_redownloaded": true,
+  "combined_receipts_audited": 58,
+  "combined_original_archive_bytes": 141698133806,
+  "full_required_scientific_partitions": 256,
+  "required_branches": 7334,
+  "required_cases": 74,
+  "fresh_chunk_bytes_independently_downloaded_by_this_check": false,
+  "numerical_integrations_performed": 0,
+  "scientific_recovery_claimed": false,
+  "verification_errors": [],
+  "selected": [
+    {
+      "index": 44,
+      "artifact_id": 14694269536,
+      "asset_id": 805936639,
+      "bytes": 1822,
+      "sha256": "8c2ed913cafe61b791e2a491810fd1385716d6dbb039015dc954e37389d8479d"
+    },
+    {
+      "index": 45,
+      "artifact_id": 14698267972,
+      "asset_id": 805974981,
+      "bytes": 1822,
+      "sha256": "053a5ce9c92aced53350bb8b3211bea9a0e7feed16ae076e5427e8ccfa9b3fb3"
+    },
+    {
+      "index": 46,
+      "artifact_id": 14698864728,
+      "asset_id": 805990055,
+      "bytes": 1822,
+      "sha256": "a8040f3cbab4ef41319ceffab1b5379079eb9902c9aacc4396226162c1e0bdd8"
+    },
+    {
+      "index": 47,
+      "artifact_id": 14698273716,
+      "asset_id": 806219033,
+      "bytes": 1822,
+      "sha256": "114c575ac2c44ecd217f7554f2d62792583fa404d2416e412a675ff3152311c2"
+    },
+    {
+      "index": 48,
+      "artifact_id": 14700206462,
+      "asset_id": 806264774,
+      "bytes": 1822,
+      "sha256": "1dad2536f3b7e4e849ee6fb043cc307aec9c213fe104c32ddc7d69541cd2092d"
+    },
+    {
+      "index": 49,
+      "artifact_id": 14704898145,
+      "asset_id": 806274865,
+      "bytes": 1822,
+      "sha256": "6e9e716a1cee5a60977313b4b04dfe44ab92ffd4ef63bb0c8f2fb15fd755788f"
+    },
+    {
+      "index": 50,
+      "artifact_id": 14704770595,
+      "asset_id": 806282698,
+      "bytes": 1822,
+      "sha256": "134b207d8136fc71a25db7e7453809e89d67d2296d6783b84a655d510b55ad90"
+    },
+    {
+      "index": 51,
+      "artifact_id": 14705574140,
+      "asset_id": 806290622,
+      "bytes": 1822,
+      "sha256": "30597bd882e9c91770de154f0b5a3d5c849c159cc44f59b27876270c7444f98e"
+    },
+    {
+      "index": 52,
+      "artifact_id": 14706940986,
+      "asset_id": 806312586,
+      "bytes": 1822,
+      "sha256": "6a80e8e1df47bd67cbb7b09acd61a664d4a8c844a7c23735db787eceb8f2ddcf"
+    },
+    {
+      "index": 53,
+      "artifact_id": 14710587931,
+      "asset_id": 806357737,
+      "bytes": 1822,
+      "sha256": "96b56b9040318632a52d7d7759bcceafffaba4aefb1fe4759032e847ae87f7ee"
+    },
+    {
+      "index": 54,
+      "artifact_id": 14709265696,
+      "asset_id": 806381306,
+      "bytes": 1822,
+      "sha256": "3a79bcd39059db0ed01c145e0a8562a81eff34177e5416d755e257e009ea0663"
+    },
+    {
+      "index": 55,
+      "artifact_id": 14710614962,
+      "asset_id": 806385689,
+      "bytes": 1822,
+      "sha256": "b660249ffc0e43bac5da5c169b900217fbd862683a08e6a0a4bed5473e8d15da"
+    },
+    {
+      "index": 56,
+      "artifact_id": 14707091823,
+      "asset_id": 806388380,
+      "bytes": 1822,
+      "sha256": "b502930f15c3fec1a32e50d4ba3a60308d9850fcd8944c66c1358691b047f8e0"
+    },
+    {
+      "index": 57,
+      "artifact_id": 14711104453,
+      "asset_id": 806462506,
+      "bytes": 1822,
+      "sha256": "b20bd41b135fa5e882485dd4c39c20fa9c5aa4a8bd3f86b66e7daf6aece52f6d"
+    },
+    {
+      "index": 58,
+      "artifact_id": 14708888853,
+      "asset_id": 806485367,
+      "bytes": 1822,
+      "sha256": "ea2d22eea3977de84b5e5640fbda63319076b4ecb9eea045de8623de93a2204d"
+    },
+    {
+      "index": 59,
+      "artifact_id": 14713039108,
+      "asset_id": 806494366,
+      "bytes": 1822,
+      "sha256": "ea2852f6486cc7828c0719454f83f3f3dd7fddb7e357aa96e7d24e4f9f1c5995"
+    }
+  ]
+}

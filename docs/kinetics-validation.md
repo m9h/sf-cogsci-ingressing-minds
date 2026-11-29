@@ -102,13 +102,18 @@ later-control trajectories are both included in the updated combined total.
 The first stage retains 39 mismatches, 75 integration failures and 174 unfinished
 branches. No full-case result is inferred from these counts.
 
-Evidence preservation is another distinct milestone. [Ciliberto's 42 audited
-transfer receipts](evidence/ciliberto-receipt-audit-20261128.json) bind 102.6 GB of
-original ZIPs to their releases. [Fresh manifest downloads](evidence/ciliberto-fresh-manifest-verification-20261128.json)
-match the captured bytes, and current server metadata matches all 210 chunk
-sizes and checksums. Those checks establish the archive identities and the
-recorded transfer provenance. Independent reconstruction and numerical audit of
-the full archives are still required before adding scientific results.
+Evidence preservation is another distinct milestone. Ciliberto now has
+[58 audited transfer receipts covering 141.7 GB](evidence/ciliberto-58-transfer-progress-20261129.json),
+including [16 newly checked receipts](evidence/ciliberto-new16-receipt-audit-20261129.json)
+that preserve the earlier 42. [Fresh downloads of all 16 new manifests](evidence/ciliberto-new16-fresh-manifests-20261129.json)
+match the captured bytes, and [release metadata matches their 80 chunks](evidence/ciliberto-new16-release-metadata-20261129.json).
+Those checks establish archive identities and recorded transfer provenance.
+Independent reconstruction and numerical audit of the full archive set remain
+pending; these preservation results add no scientific passes. Separately,
+partitions [200](evidence/ciliberto-partition200-release-20261129.json) and
+[201](evidence/ciliberto-partition201-release-20261129.json) have release copies
+whose freshly downloaded chunks reproduce their original ZIP checksums.
+The fresh numerical reproduction of those two releases remains pending.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited
