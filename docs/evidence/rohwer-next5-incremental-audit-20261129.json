@@ -1,0 +1,96 @@
+{
+  "checked_at": "2026-11-29T02:50:55.214688+00:00",
+  "model_id": "BIOMD0000000038",
+  "source_revision": "988d39156ee4eb758f9a788d8b84c1e235143a39",
+  "required_partitions": 512,
+  "required_stage_branches": 10924,
+  "required_full_branches": 11674,
+  "required_selected_cases": 123,
+  "full_combined_numeric_audit_rerun": false,
+  "full_case_replay_performed": false,
+  "coverage_method": "Pinned previous full audit plus nonoverlapping newly audited original control partitions; previous original ZIPs and payloads reverified",
+  "parent_full_audit_sha256": "726ecb0c38b3b49dc345fd0cd9d26571cfe46339dd009b2218c2dc2d0fdf5e4c",
+  "parent_branch_index_sha256": "667724e61dbc3c130b85ba277e8a30ce726751924a43f1aa539ce245ece08dc4",
+  "parent_original_collection_sha256": "d12222e9f5022401cd317cf1e62ac9f22d8662e61a30f65fb6409b1c7c1a30f0",
+  "new_original_collection_sha256": "6fe4a32e2b246b48df14733426bba5d8622dd1ddb771fead400b5d95f4407307",
+  "coverage_index_sha256": "180d0457a2bb5d5508e055914d94589a53323cd976aae6bc0d2749210bca5152",
+  "download_verification_sha256": "005057e035d0d3ec121064c48a368929ebd3e13af037e89ce3786cf4cb350bb9",
+  "incremental_verification_sha256": "6e154199d8b3edc065e21ac8793c69985e61c26b8c5d22ceaea24b471dc83884",
+  "new_original_partitions": [
+    403,
+    404,
+    405,
+    406,
+    407
+  ],
+  "new_original_archive_bytes": 319504891,
+  "all298_previous_original_ZIPs_and_payloads_reverified": true,
+  "all_previous_original_collection_outcomes_unchanged": true,
+  "previous_original_collection_arrays": 7913,
+  "original_collection_arrays": 8013,
+  "available_original_partitions": 303,
+  "pending_original_partitions": 208,
+  "original_missing_output_partition23_recovery_retained_in_parent_full_audit": true,
+  "all32_generation3_diagnostic_outputs_retained_in_parent_full_audit": true,
+  "continuations0_1_2_44_retained_in_parent_full_audit": true,
+  "new_branches_with_records": 105,
+  "new_complete_arrays": 100,
+  "new_terminal_diagnostics": 22,
+  "new_terminal_status_counts": {
+    "confirmed": 22
+  },
+  "new_unfinished_status_counts": {
+    "interrupted": 5,
+    "not_started": 78
+  },
+  "new_terminal_comparisons": 132,
+  "new_passing_terminal_comparisons": 132,
+  "new_partial_comparisons": 9,
+  "new_passing_partial_comparisons": 9,
+  "previous_full_audit_arrays": 10463,
+  "combined_coverage_arrays": 10563,
+  "previous_full_audit_terminal_diagnostics": 2410,
+  "combined_coverage_terminal_diagnostics": 2432,
+  "combined_coverage_missing_or_incomplete_branches": 9242,
+  "case_recoveries_claimed": 0,
+  "whole_model_pass_claimed": false,
+  "numerical_integrations_performed": 0,
+  "verification_errors": [],
+  "new_partitions": [
+    {
+      "index": 403,
+      "artifact_id": 15289880569,
+      "archive_sha256": "sha256:83a6a03a0a7f6e2ec858e7570400fe37605630eb52753ced27f25f5b88b1cc8f",
+      "verified_arrays": 23,
+      "terminal_diagnostics": 5
+    },
+    {
+      "index": 404,
+      "artifact_id": 15289888342,
+      "archive_sha256": "sha256:a38f144d06964db5cfbf7a8a78e83b8bbc0173594b0db103c9d17725b1691ac8",
+      "verified_arrays": 30,
+      "terminal_diagnostics": 7
+    },
+    {
+      "index": 405,
+      "artifact_id": 15291400547,
+      "archive_sha256": "sha256:1cc8f9c7dcaf1da5acb27f9a0d112d8b5dd6d118fcb68c5d3d34f1192e865f72",
+      "verified_arrays": 19,
+      "terminal_diagnostics": 4
+    },
+    {
+      "index": 406,
+      "artifact_id": 15291820830,
+      "archive_sha256": "sha256:d10da802a2f835fcf624483fae07b9e20fbabd4f90554fbce4eb4a49e4fd3335",
+      "verified_arrays": 10,
+      "terminal_diagnostics": 2
+    },
+    {
+      "index": 407,
+      "artifact_id": 15292286410,
+      "archive_sha256": "sha256:4a196f74d59ed5f2e20a1fbe3cbbeaa8d905fe44cff287b326f03a1cb84f0dc4",
+      "verified_arrays": 18,
+      "terminal_diagnostics": 4
+    }
+  ]
+}

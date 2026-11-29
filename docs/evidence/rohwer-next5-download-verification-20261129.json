@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-11-29T02:49:27.820849+00:00",
+  "plan_sha256": "d70fd50f082a173cac951c227d4ed0675d9dd312904214de94b670a9c48cf543",
+  "all_new_original_archives_verified": true,
+  "new_original_archives": 5,
+  "archive_bytes": 319504891,
+  "expanded_bytes": 319443555,
+  "free_before_extraction_bytes": 11018240000,
+  "reserve_bytes": 7516192768,
+  "verification_errors": [],
+  "full_partitions": 512,
+  "required_stage_branches": 10924,
+  "required_full_branches": 11674,
+  "required_cases": 123,
+  "archives": [
+    {
+      "index": 403,
+      "batch_index": 1,
+      "artifact_id": 15289880569,
+      "sha256": "sha256:83a6a03a0a7f6e2ec858e7570400fe37605630eb52753ced27f25f5b88b1cc8f",
+      "bytes": 52292558,
+      "job_id": 135273491257,
+      "run_id": 44420020715,
+      "verified_sha256": "83a6a03a0a7f6e2ec858e7570400fe37605630eb52753ced27f25f5b88b1cc8f",
+      "expanded_bytes": 52278642
+    },
+    {
+      "index": 404,
+      "batch_index": 1,
+      "artifact_id": 15289888342,
+      "sha256": "sha256:a38f144d06964db5cfbf7a8a78e83b8bbc0173594b0db103c9d17725b1691ac8",
+      "bytes": 101482525,
+      "job_id": 135273491701,
+      "run_id": 44420020715,
+      "verified_sha256": "a38f144d06964db5cfbf7a8a78e83b8bbc0173594b0db103c9d17725b1691ac8",
+      "expanded_bytes": 101464223
+    },
+    {
+      "index": 405,
+      "batch_index": 1,
+      "artifact_id": 15291400547,
+      "sha256": "sha256:1cc8f9c7dcaf1da5acb27f9a0d112d8b5dd6d118fcb68c5d3d34f1192e865f72",
+      "bytes": 104799933,
+      "job_id": 135273491720,
+      "run_id": 44420020715,
+      "verified_sha256": "1cc8f9c7dcaf1da5acb27f9a0d112d8b5dd6d118fcb68c5d3d34f1192e865f72",
+      "expanded_bytes": 104788395
+    },
+    {
+      "index": 406,
+      "batch_index": 1,
+      "artifact_id": 15291820830,
+      "sha256": "sha256:d10da802a2f835fcf624483fae07b9e20fbabd4f90554fbce4eb4a49e4fd3335",
+      "bytes": 34433622,
+      "job_id": 135273491782,
+      "run_id": 44420020715,
+      "verified_sha256": "d10da802a2f835fcf624483fae07b9e20fbabd4f90554fbce4eb4a49e4fd3335",
+      "expanded_bytes": 34427210
+    },
+    {
+      "index": 407,
+      "batch_index": 1,
+      "artifact_id": 15292286410,
+      "sha256": "sha256:4a196f74d59ed5f2e20a1fbe3cbbeaa8d905fe44cff287b326f03a1cb84f0dc4",
+      "bytes": 26496253,
+      "job_id": 135273491888,
+      "run_id": 44420020715,
+      "verified_sha256": "4a196f74d59ed5f2e20a1fbe3cbbeaa8d905fe44cff287b326f03a1cb84f0dc4",
+      "expanded_bytes": 26485085
+    }
+  ]
+}

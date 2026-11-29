@@ -127,10 +127,30 @@ trajectories and 1,834 completed outcomes: 1,728 agreements, 59 mismatches and
 partitions 0, 1, 2 and 44](evidence/rohwer-recovery-output-audit-20261128.json)
 remain included alongside the new originals.
 
-There are no verification errors, but 9,264 required branch outcomes remain
-missing or incomplete. The full case replay cannot yet run, so no case recovery
+That full audit has no verification errors, but 9,264 required branch outcomes
+are missing or incomplete. The full case replay cannot yet run, so no case recovery
 is claimed. All 11,674 required branches, 512 later-control partitions and 123
 selected cases remain in scope.
+
+The [next five original outputs](evidence/rohwer-next5-incremental-audit-20261129.json)
+add 100 complete trajectories and 22 agreeing diagnostic outcomes, with all
+132 terminal comparisons passing. [Their 319.5 MB of original ZIPs match the
+recorded sizes and hashes](evidence/rohwer-next5-download-verification-20261129.json).
+[Rechecking all 298 earlier original ZIPs and payloads](evidence/rohwer-next5-prior-evidence-verification-20261129.json)
+preserves their 7,913 trajectories and every recorded outcome. The new partitions
+also contain five interrupted branches and 78 unstarted branches; those remain
+explicitly incomplete.
+
+The new records do not overlap any previously collected branch in the full
+audit. Adding them gives cumulative coverage of 10,563 trajectories and 2,432
+completed diagnostic outcomes, with 9,242 missing or incomplete branches. This
+is an incremental coverage calculation referencing the preceding full audit,
+not a fresh execution of the combined numerical auditor or the case replay.
+The original selection still requires all 512 partitions and 123 cases, and
+208 original jobs were pending at this capture. No case recovery is claimed.
+The 32 completed first-stage diagnostic outputs, the separate partition-23
+recovery and continuations for partitions 0, 1, 2 and 44 remain included through
+the preceding full audit.
 
 Evidence preservation is another distinct milestone. Ciliberto now has
 66 audited transfer receipts covering 161.4 GB. The [eight new receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)

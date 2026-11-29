@@ -125,6 +125,15 @@ for bit. The four-hour attempt reaches model time 784 of 2,210, with 78,400 of
 leaves their results unchanged: 310 complete trajectories, 34 agreeing branches,
 and no newly recovered case. All 456 original and ancestor archives are retained.
 
+Rohwer's [next five original outputs](docs/evidence/rohwer-next5-incremental-audit-20261129.json)
+add 100 independently validated trajectories and 22 agreeing diagnostics across
+132 passing comparisons. [Their original ZIPs verify](docs/evidence/rohwer-next5-download-verification-20261129.json),
+and [all 298 earlier original archives and payloads were rechecked](docs/evidence/rohwer-next5-prior-evidence-verification-20261129.json).
+Combining this nonoverlapping addition with the preceding full audit gives
+10,563 trajectories and 2,432 completed diagnostic outcomes, with 9,242 branch
+outcomes still missing or incomplete. The combined numerical audit and case
+replay were not rerun for this addition; no case recovery is claimed.
+
 Our active goal extends the kinetics and memory computations to all **35
 BioModels** in the source study, with independent validation. Baseline kinetics
 now pass independent comparisons for all 35: RoadRunner versus COPASI for 34,
