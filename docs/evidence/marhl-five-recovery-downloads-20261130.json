@@ -1,0 +1,30 @@
+{
+  "verified_original_zips": [
+    {
+      "id": 15302133773,
+      "bytes": 765827,
+      "sha256": "21cca71feab3362cb538de6e75d66d520ef005d646bb01af8576003177881826"
+    },
+    {
+      "id": 15302132763,
+      "bytes": 4670731,
+      "sha256": "16420525b56f33c06b78e606f536b8fedf6c57e77c9e6057cbd99b1833f9d374"
+    },
+    {
+      "id": 15301317067,
+      "bytes": 5048534,
+      "sha256": "34e8d45d45652f08a96c19adebe0add56b5236cddc158c8403a326fb8bbbec22"
+    },
+    {
+      "id": 15299526430,
+      "bytes": 11882434,
+      "sha256": "0fb01a81aae5aaa6463a052602bd716d36344a23385beacbdbbb6af4b91fe2dc"
+    },
+    {
+      "id": 15294669394,
+      "bytes": 5911501,
+      "sha256": "3c730594815b88b910bdfc9328b54ad6941f98c3a30c214ddd89a2e641d05c14"
+    }
+  ],
+  "total_bytes": 28279027
+}

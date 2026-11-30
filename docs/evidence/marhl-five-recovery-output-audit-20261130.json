@@ -1,0 +1,123 @@
+{
+  "checked_at": "2026-11-30T02:57:26.902806+00:00",
+  "run_id": 46219982679,
+  "collection_source_revision": "33c3c1d068e36b57b7d9070ebc5957b1faa7baac",
+  "original_producer_revision": "a3778b8cbb8bfdc16a9ddd4bbe84dd213fdf1022",
+  "full_scope": {
+    "tasks": 1520,
+    "branches": 380,
+    "selected_cases": 12
+  },
+  "complete_arrays": 317,
+  "new_complete_arrays": 2,
+  "complete_branches": 35,
+  "new_complete_branches": 0,
+  "task_status_counts": {
+    "completed": 317,
+    "checkpointed": 101,
+    "pending": 1102
+  },
+  "selected_cases_passed": 0,
+  "all_previous315_complete_array_identities_preserved": true,
+  "verification_errors": [],
+  "refreshed_run_ids": [
+    46219982679
+  ],
+  "other_run_snapshots_refreshed": false,
+  "new_recovery_results": [
+    {
+      "index": 82,
+      "job_id": 141216426168,
+      "job_conclusion": "failure",
+      "status": "checkpointed",
+      "artifact_id": 15301317067,
+      "archive_sha256": "sha256:34e8d45d45652f08a96c19adebe0add56b5236cddc158c8403a326fb8bbbec22",
+      "archive_bytes": 5048534,
+      "complete_array_verified": false,
+      "checkpoint": {
+        "sha256": "885fbf6a5f99b6dd7103bbf960d70c9cfc767e828f3c3035317bc06e61323737",
+        "saved_samples": 171883,
+        "completed": false,
+        "portable_payload_verified": true,
+        "exact_restart_state_validated": false
+      }
+    },
+    {
+      "index": 83,
+      "job_id": 141216426194,
+      "job_conclusion": "failure",
+      "status": "checkpointed",
+      "artifact_id": 15302132763,
+      "archive_sha256": "sha256:16420525b56f33c06b78e606f536b8fedf6c57e77c9e6057cbd99b1833f9d374",
+      "archive_bytes": 4670731,
+      "complete_array_verified": false,
+      "checkpoint": {
+        "sha256": "f92bdbdeaeff362d377c633a08db0209577041afeb214bd7c72f3ac22327b1be",
+        "saved_samples": 138630,
+        "completed": false,
+        "portable_payload_verified": true,
+        "exact_restart_state_validated": false
+      }
+    },
+    {
+      "index": 84,
+      "job_id": 141216426154,
+      "job_conclusion": "success",
+      "status": "completed",
+      "artifact_id": 15294669394,
+      "archive_sha256": "sha256:3c730594815b88b910bdfc9328b54ad6941f98c3a30c214ddd89a2e641d05c14",
+      "archive_bytes": 5911501,
+      "complete_array_verified": true,
+      "checkpoint": {
+        "sha256": "40dd489a4c964eefe03066bd2d899f463c129833043dee9ed68652ac2c4eadf7",
+        "saved_samples": 221001,
+        "completed": true,
+        "portable_payload_verified": true,
+        "exact_restart_state_validated": false
+      }
+    },
+    {
+      "index": 87,
+      "job_id": 141216426167,
+      "job_conclusion": "failure",
+      "status": "checkpointed",
+      "artifact_id": 15302133773,
+      "archive_sha256": "sha256:21cca71feab3362cb538de6e75d66d520ef005d646bb01af8576003177881826",
+      "archive_bytes": 765827,
+      "complete_array_verified": false,
+      "checkpoint": {
+        "sha256": "6c194dd695b935adf743d99bbff1e2ae5026188e3adcbc195672446e30156916",
+        "saved_samples": 33440,
+        "completed": false,
+        "portable_payload_verified": true,
+        "exact_restart_state_validated": false
+      }
+    },
+    {
+      "index": 815,
+      "job_id": 141216426204,
+      "job_conclusion": "success",
+      "status": "completed",
+      "artifact_id": 15299526430,
+      "archive_sha256": "sha256:0fb01a81aae5aaa6463a052602bd716d36344a23385beacbdbbb6af4b91fe2dc",
+      "archive_bytes": 11882434,
+      "complete_array_verified": true,
+      "checkpoint": {
+        "sha256": "cd9e96a2f020cf61ba98ff630aaab3b5f036cf194088b3205dfce1bafacd74b9",
+        "saved_samples": 221001,
+        "completed": true,
+        "portable_payload_verified": true,
+        "exact_restart_state_validated": false
+      }
+    }
+  ],
+  "retained_original_archives": 466,
+  "numerical_integrations_performed": 0,
+  "full_model_coverage_claimed": false,
+  "proof_sha256": {
+    "selection.json": "ce68b5e26fdec5436133be8b28de812018ad4ab40ea866ca67b83d1b4ba0c23f",
+    "download-verification.json": "6d4a4b38ebca9c2376fbce734ec6a1a79074278a49d32f5ba8a87da8d305f6d5",
+    "full-case-audit/collection/collection.json": "ef57d810dcd0ca2e83c7448284a1f0b205d030d1709caaf45b7bfa96bf4ea2bd",
+    "full-case-audit/audit.json": "0e6f866fd52ddb9f3c1e69f34186f757372c5cb85594740a3f7c9baa2ac62194"
+  }
+}

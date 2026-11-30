@@ -68,17 +68,21 @@ remaining requests, 29 have an interrupted integration and 3,422 have not starte
 | Refined Radau | 866 | 16 |
 
 The sequential branch loop leaves 1,704 native requests waiting behind earlier
-Radau requests. The [implemented request runner](https://github.com/m9h/GRN_ODE/blob/7a912bf44864fc133ae528585d067a8ce1547dfd/python/results/catalog-breaking-fuss-request-scheduling-20261129/README.md)
+Radau requests. The [implemented request runner and collector](https://github.com/m9h/GRN_ODE/blob/57cf4c983fb60d46cda18d4e3d2c9b2a49304e64/python/results/catalog-breaking-fuss-request-scheduling-20261129/README.md)
 gives each of the 1,747 unfinished Radau requests a separate job and groups the
 1,704 native requests into 54 jobs of at most 32 requests. The original equations,
 inputs, tolerances and all 1,785 completed-array identities are preserved.
-Its [153-test local gate](evidence/fuss-request-runner-progress-20261129.json)
-checks request equivalence with the original branch runner, complete scheduling
-coverage, cloud-job admission, failure capture and atomic metadata replacement.
-All 52 bound source and input files verify against the published commit.
-Artifact collection and complete-case assembly remain unfinished, its Linux
-gate has not run, and no production batch has been dispatched. Individual
-requests could still exceed a hosted runner's time limit.
+Its [215-test local gate](evidence/fuss-request-collector-readiness-20261130.json)
+checks request equivalence, complete scheduling coverage, artifact admission,
+failure capture and assembly of old and new arrays. The unchanged branch auditor
+reproduces agreement, disagreement and solver-failure outcomes on synthetic
+fixtures. All 53 bound source and input files verify against the published commit.
+The collector preserves the original ZIPs, excludes interrupted requests from
+completed coverage, and requires the full request union before running the
+unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
+mandatory matching Linux gate; no real pilot output is verified yet. The remaining
+1,799 scheduled jobs have not been submitted. Individual requests could still
+exceed a hosted runner's time limit.
 
 The inventory rechecks all 457 existing branch records and binds their array
 hashes to the completed numerical audit. [All 192 original input files across
@@ -227,11 +231,16 @@ identity checks. The complete scope check still includes 7,334 branches and
 74 cases. The [single real-archive pilot](evidence/ciliberto-cloud-audit-pilot-20261129.json)
 now [passes its Linux gate](evidence/ciliberto-cloud-audit-linux-gate-20261129.json):
 all 198 tests pass, the complete original input scope reproduces, and all 66
-available archive receipts match the frozen numerical sources. The actual
-archive-audit job is queued at that capture. The remaining 65 available original
-partitions are prepared for later scheduling after the pilot output is verified.
-They have not been submitted. No real pilot numerical result or new scientific
-pass is claimed at this stage.
+available archive receipts match the frozen numerical sources. The
+[completed pilot output now verifies](evidence/ciliberto-release-audit-pilot-result-20261130.json):
+108 trajectories cover all 27 selected branches, and all 162 comparisons pass.
+The remote worker freshly reconstructed the preserved archive and performed the
+full numerical audit. The local verification binds its output to the exact
+source, inputs, archive and branch inventory; it does not claim a second local
+numerical replay. The [next 65 original-partition audits are accepted once](evidence/ciliberto-release-audit-next65-20261130.json)
+at the same frozen source. They perform no integration, and their output checks
+remain pending. Neither this pilot nor its passing branches complete a selected
+case or the full 74-case replay.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited
@@ -340,9 +349,17 @@ was submitted once and has now passed its
 in 233.59 seconds. The gate also reproduces the complete original scope and
 checks both recovery inventories. All five actual job IDs are now bound into
 the full selection, preserving the other 1,515 rows, every earlier recovery and
-checkpoint ancestry, and all 461 existing archives. This advances the recovery
-orchestration without adding a complete trajectory, recovered case or
-whole-model pass.
+checkpoint ancestry, and all 461 existing archives. That gate established
+readiness. The [five completed recovery jobs now have verified outputs](evidence/marhl-five-recovery-output-audit-20261130.json):
+tasks 84 and 815 complete their trajectories, while tasks 82, 83 and 87 retain
+checkpoints with 171,883, 138,630 and 33,440 saved observations respectively.
+The three interrupted computations are not numerical failures or complete
+trajectories. A full replay of the selected inventory now verifies 317 complete
+arrays and the same 35 agreeing branches, preserving every earlier complete
+array identity. All twelve selected cases remain incomplete. The
+[five new original ZIPs verify](evidence/marhl-five-recovery-downloads-20261130.json),
+and 466 original and ancestor archives are retained. This update refreshes only
+the five-task recovery run; snapshots for other pending runs remain historical.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

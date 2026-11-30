@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-11-30T02:51:50.352462+00:00",
+  "run_id": 46216451372,
+  "source_revision": "9a72069c47a0b3aef5c59aa2caccc89b919d69e2",
+  "validation_job_id": 141201564742,
+  "audit_job_id": 141206826087,
+  "output_artifact_id": 15295101925,
+  "output_archive_bytes": 1444319,
+  "output_archive_sha256": "sha256:a13d5541dcb395b00f99585aac5086af69b3a320dd046180bc9187026e441dc7",
+  "original_partition": 1,
+  "original_artifact": {
+    "archive_download_url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/14505182432/zip",
+    "created_at": "2026-11-19T06:35:58Z",
+    "digest": "sha256:d7a8ee540844fb61d2e630ece675dbea4c89b298063681d8f02284a6380ddd3b",
+    "expired": false,
+    "expires_at": "2027-02-16T22:32:15Z",
+    "id": 14505182432,
+    "name": "ciliberto-controls-BIOMD0000000697-partition-1-attempt-1",
+    "node_id": "MDg6QXJ0aWZhY3QxNDUwNTE4MjQzMg==",
+    "size_in_bytes": 2505472090,
+    "updated_at": "2026-11-19T06:35:58Z",
+    "url": "https://api.github.com/repos/m9h/GRN_ODE/actions/artifacts/14505182432",
+    "workflow_run": {
+      "head_branch": "kinetics-ciliberto-later-controls",
+      "head_repository_id": 1449801111,
+      "head_sha": "05232fa83c4be917455dc2d143a11253cb7773e6",
+      "id": 44412503884,
+      "repository_id": 1449801111
+    }
+  },
+  "matching_linux_gate_passed": true,
+  "cloud_numerical_archive_audit_completed": true,
+  "complete_output_provenance_verified": true,
+  "full_scope_verified": true,
+  "local_second_numerical_array_audit_performed": false,
+  "numerical_integrations_performed": 0,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "payload_sha256": {
+    "audit-summary.json": "30a1c048f8ae2554f323beb62f0a85f66553cbb0121df6442403827802681031",
+    "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+    "partition-audit.json": "d93e2f7fb1a364d48eb52eb46b0626cdf7fc81f704c9a20d1ff773ddaefa455f",
+    "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+    "source-proof.json": "bbc62998440141e2c2c21eb99014b2b6aa3c45bd97b4fcc9801367e36f149add"
+  },
+  "verifier_sha256": "bced7f13ab7b7f346ea4d616a8063caae0264e3003da6f154e1ab8e1cf751627",
+  "verified_numerical_summary": {
+    "model_id": "BIOMD0000000697",
+    "full_partitions": 256,
+    "required_stage_branches": 6859,
+    "required_full_branches": 7334,
+    "required_cases": 74,
+    "selected_branches": 27,
+    "verified_arrays": 108,
+    "terminal_diagnostics": 27,
+    "terminal_status_counts": {
+      "confirmed": 27
+    },
+    "unfinished_status_counts": {},
+    "terminal_comparisons": 162,
+    "passing_terminal_comparisons": 162,
+    "partial_comparisons": 0,
+    "passing_partial_comparisons": 0,
+    "complete_selected_diagnostics": true,
+    "fresh_release_download_audited": true,
+    "temporary_cache_cleaned": true,
+    "numerical_integrations_performed": 0,
+    "case_recovery_claimed": false,
+    "whole_model_pass_claimed": false
+  }
+}
