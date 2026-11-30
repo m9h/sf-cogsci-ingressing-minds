@@ -162,8 +162,9 @@ and checked the full numerical arrays; the local result verifier checks the
 reported audit's source, inputs, hashes and complete branch inventory. This is
 not a second local numerical replay or a new case recovery. The
 [next 65 original-partition audits are accepted once](docs/evidence/ciliberto-release-audit-next65-20261130.json)
-and perform no new integration. All 256 partitions and the full 74-case replay
-remain required.
+and perform no new integration. Their [matching Linux gate passes all 198 tests](docs/evidence/ciliberto-release-audit-65-linux-gate-20261130.json),
+reproduces the full scope and binds all 65 actual jobs; all were queued at capture.
+All 256 partitions and the full 74-case replay remain required.
 
 Rohwer's [next five original outputs](docs/evidence/rohwer-next5-incremental-audit-20261129.json)
 add 100 independently validated trajectories and 22 agreeing diagnostics across

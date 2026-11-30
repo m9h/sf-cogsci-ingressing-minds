@@ -238,9 +238,11 @@ The remote worker freshly reconstructed the preserved archive and performed the
 full numerical audit. The local verification binds its output to the exact
 source, inputs, archive and branch inventory; it does not claim a second local
 numerical replay. The [next 65 original-partition audits are accepted once](evidence/ciliberto-release-audit-next65-20261130.json)
-at the same frozen source. They perform no integration, and their output checks
-remain pending. Neither this pilot nor its passing branches complete a selected
-case or the full 74-case replay.
+at the same frozen source. Their [matching Linux gate passes 198 tests](evidence/ciliberto-release-audit-65-linux-gate-20261130.json)
+and reproduces the full scope. All 65 actual job IDs are bound, and all jobs were
+queued at capture. They perform no integration, and their output checks remain
+pending. Neither this pilot nor its passing branches complete a selected case
+or the full 74-case replay.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited
