@@ -1,0 +1,30 @@
+{
+  "run_id": 46346661494,
+  "source_revision": "33c3c1d068e36b57b7d9070ebc5957b1faa7baac",
+  "parent_run_id": 46219982679,
+  "validation_job_id": 141610412311,
+  "linux_tests_passed": 347,
+  "test_seconds": 337.31,
+  "task_indices": [
+    82,
+    83,
+    87
+  ],
+  "actual_jobs": {
+    "82": 141613958015,
+    "83": 141613958016,
+    "87": 141613958057
+  },
+  "other_selection_rows_preserved": 1517,
+  "checkpoint_parent_rows_preserved": true,
+  "selection_sha256": "ebd62998c039474af0d740556a745ff27b487654c48e9e9409057e86ac3888c9",
+  "gate_log_sha256": "20762504c426b3e728084889919be15da8b51d79bd74f6f7dc6e1f49350457f8",
+  "full_scope": {
+    "tasks": 1520,
+    "branches": 380,
+    "selected_cases": 12
+  },
+  "new_outputs_audited": 0,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}

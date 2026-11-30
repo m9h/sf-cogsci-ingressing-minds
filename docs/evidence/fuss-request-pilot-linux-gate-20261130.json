@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-11-30T03:21:25.750427+00:00",
+  "run_id": 46343854645,
+  "source_revision": "57cf4c983fb60d46cda18d4e3d2c9b2a49304e64",
+  "validation_job_id": 141601486243,
+  "linux_tests_passed": 215,
+  "test_seconds": 15.61,
+  "exact_original_runtime_verified": true,
+  "full_scope": {
+    "partitions": 32,
+    "branches": 1309,
+    "trajectories": 5236,
+    "cases": 18
+  },
+  "pilot_job_indices": [
+    0,
+    54
+  ],
+  "actual_jobs": {
+    "0": 141609629368,
+    "54": 141609629124
+  },
+  "bound_selection_sha256": "8589606603727d1590cf9bd624f9959cd3299feeae2f395a4569c9f008c4ff50",
+  "gate_log_sha256": "a8d9e7bf4e65331533ca5eb4453e1cba81a37344a38e422b8fea8453a6d42488",
+  "source_files_verified": 53,
+  "compute_outputs_verified": 0,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false
+}

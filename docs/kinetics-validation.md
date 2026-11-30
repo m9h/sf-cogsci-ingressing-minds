@@ -1,5 +1,8 @@
 # What the kinetics project demonstrates
 
+For the finished plots, per-model tables and current cloud outputs, start with
+[Where are the computational outputs?](outputs.md).
+
 The reading-group question is whether fixed biochemical reaction rules can
 produce responses that depend on earlier stimulation. In an ODE model,
 `dx/dt = f(x, parameters)`, the reaction function and parameters can stay fixed
@@ -80,7 +83,9 @@ fixtures. All 53 bound source and input files verify against the published commi
 The collector preserves the original ZIPs, excludes interrupted requests from
 completed coverage, and requires the full request union before running the
 unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
-mandatory matching Linux gate; no real pilot output is verified yet. The remaining
+matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux-gate-20261130.json).
+Both pilot jobs have finished successfully, but their actual outputs are not yet
+collected and verified. The remaining
 1,799 scheduled jobs have not been submitted. Individual requests could still
 exceed a hosted runner's time limit.
 
@@ -182,7 +187,17 @@ recovery and continuations for partitions 0, 1, 2 and 44 remain included through
 the preceding full audit.
 
 Evidence preservation is another distinct milestone. Ciliberto now has
-68 audited transfer receipts covering 166.3 GB. The [earlier eight receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)
+[200 audited transfer receipts covering 485.6 GB](evidence/ciliberto-200-receipt-audit-20261130.json).
+The latest capture adds 132 receipts while retaining all 68 earlier identities.
+[Fresh downloads reproduce all 132 new manifests](evidence/ciliberto-132-fresh-manifests-20261130.json),
+and [release metadata verifies their 660 chunks](evidence/ciliberto-132-release-metadata-20261130.json).
+That check does not freshly download the chunk bytes or validate trajectories.
+The [expanded configuration](evidence/ciliberto-expanded-audit-source-20261130.json)
+passes 22 focused tests and [preserves the full scientific scope](evidence/ciliberto-expanded-audit-scope-20261130.json).
+Its 134 additional archive audits are not yet submitted; all 66 earlier accepted
+audit identities remain unchanged.
+
+The preceding 68-receipt capture covered 166.3 GB. The [earlier eight receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)
 retain all 58 earlier receipt identities and original ZIP hashes. [Fresh downloads
 of the eight manifests](evidence/ciliberto-new8-fresh-manifests-20261129.json)
 match the retained bytes, and [release metadata matches their 40 chunks](evidence/ciliberto-new8-release-metadata-20261129.json).
@@ -240,8 +255,10 @@ source, inputs, archive and branch inventory; it does not claim a second local
 numerical replay. The [next 65 original-partition audits are accepted once](evidence/ciliberto-release-audit-next65-20261130.json)
 at the same frozen source. Their [matching Linux gate passes 198 tests](evidence/ciliberto-release-audit-65-linux-gate-20261130.json)
 and reproduces the full scope. All 65 actual job IDs are bound, and all jobs were
-queued at capture. They perform no integration, and their output checks remain
-pending. Neither this pilot nor its passing branches complete a selected case
+queued at that capture. [The first two collected outputs now verify](evidence/ciliberto-next65-first2-results-20261130.json):
+216 trajectories cover 54 agreeing branches, with 324 passing comparisons.
+The other 63 output checks remain pending. These jobs perform no integration.
+Neither this pilot nor its passing branches complete a selected case
 or the full 74-case replay.
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
@@ -362,6 +379,12 @@ array identity. All twelve selected cases remain incomplete. The
 [five new original ZIPs verify](evidence/marhl-five-recovery-downloads-20261130.json),
 and 466 original and ancestor archives are retained. This update refreshes only
 the five-task recovery run; snapshots for other pending runs remain historical.
+
+The [three checkpoint continuations are now accepted and bound](evidence/marhl-three-checkpoint-continuation-20261130.json)
+to the exact parent tasks 82, 83 and 87. Their matching Linux gate passes 347
+tests, reproduces the full 1,520-task scope and preserves the other 1,517
+selection rows. All three cloud jobs are running at the latest capture; no
+continuation output is yet audited. Completed tasks 84 and 815 are not repeated.
 
 These computations make particular dynamical behaviors and numerical limits
 inspectable. They do not establish consciousness, cognition in every biological

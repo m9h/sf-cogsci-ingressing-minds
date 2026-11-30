@@ -1,0 +1,16 @@
+{
+  "frozen_numerical_source_revision": "012f6dbb7d0734876bda9e349149bf658c5504b9",
+  "audit_source_revision": "5bb3238975c6c64c0d8e756c4f1dfb2b57d8a749",
+  "orchestrator_sha256": "bc558aa37c14c5934bfd4f32359334f632eef571e0d1a01ec4effbbb7a95dd39",
+  "frozen_module_sha256": {
+    "archive_release_chunks.py": "d5114e3e6192f759c124e2cfb48073044e67e9d4f9d57970655d791ba2d06292",
+    "audit_ciliberto_full_cases.py": "29a34b1c1b59b20dfd2fe29a088980442bff8c27f11ad56c3248b0c8f13646fd",
+    "collect_ciliberto_later_controls.py": "a3bfc7b7aa89e7242729b74e68e30d52640090a36e194cd66fa16e52780248b5",
+    "preserve_ciliberto_archives.py": "33920b95b8fc689c9dc8a31656f0afac706dbc8a8816b8d10ba59e0d762ace08"
+  },
+  "local_tests_passed": 22,
+  "local_test_seconds": 8.357,
+  "junit_sha256": "ec4b0ff3d4f93e76c68c6374ee548d9e6821b582aafe1994af32d6ecbe40d4c5",
+  "full_scope_verification_sha256": "f44fde8e8cb83008fa005a49f66ac74d2e9361fd0ade5e0fdf9c8848d02cdb0a",
+  "numerical_integrations_performed": 0
+}
