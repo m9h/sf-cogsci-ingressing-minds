@@ -138,9 +138,15 @@ We keep them separate because their requested endpoints differ.
 
 We [submitted partition 362](https://github.com/m9h/GRN_ODE/actions/runs/48952353894)
 after verifying its 27 saved trajectories. That partition needs 57 further
-solver runs. Partition 129 finished its original job after the first
-continuation plan was frozen. Its saved archive still needs to be added to
-a verified continuation plan. Each case also has other missing histories.
+solver runs. The [updated inventory](https://github.com/m9h/GRN_ODE/tree/15615d568702e2ef34a4fa05c63e0fd1ca5d5bda/python/results/catalog-breaking-rohwer-terminal-parents-20261212)
+now covers all 279 original jobs that were pending at the first review.
+Two finished all their histories and 277 have work left, including partition 129.
+
+We [verified the 30 saved trajectories](evidence/rohwer-shared-sham-20261212.json)
+in partition 129 and [submitted its continuation](https://github.com/m9h/GRN_ODE/actions/runs/48953130812).
+The shared sham comes first among the 58 remaining solver requests.
+Both submissions await verified results. Even if both controls pass,
+each case still needs other histories.
 
 The [evidence directory](evidence/) contains the published machine-readable
 records. The [validation guide](kinetics-validation.md) explains the outstanding

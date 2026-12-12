@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-12T08:36:39.544439+00:00",
+  "model_id": "BIOMD0000000038",
+  "original_archive_capture": "2026-12-12T07:52:14.034303+00:00",
+  "original_partitions": 512,
+  "formerly_pending": 279,
+  "newly_complete": [
+    121,
+    420
+  ],
+  "original_partitions_with_work": 508,
+  "original_partitions_complete": [
+    5,
+    121,
+    420
+  ],
+  "missing_original_output": [
+    23
+  ],
+  "original_trajectories_only": 13753,
+  "original_terminal_diagnostics": 3137,
+  "parent_restore": {
+    "index": 129,
+    "parent_artifact_id": 15245261794,
+    "parent_archive_sha256": "sha256:32b984dbfa40f3ba12188959ef10dc288b2d651b260110253c1e04b45857e6db",
+    "parent_verified_arrays": 30,
+    "terminal_status_counts": {
+      "confirmed": 7
+    },
+    "check": "offline restore only",
+    "binding": "068d5d494d3396ca35ce081c4ad67c867615f1b8fad7fa7ae64e01b361b9bd9c",
+    "first": "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95",
+    "histories": 22,
+    "remaining_requests": 58,
+    "integrations": 0
+  },
+  "source_revision": "15615d568702e2ef34a4fa05c63e0fd1ca5d5bda",
+  "local_tests": 334,
+  "request": {
+    "ref": "kinetics-rohwer-terminal-parents",
+    "inputs": {
+      "operation": "compute",
+      "partition_indices": "[129]"
+    }
+  },
+  "run_id": 48953130812,
+  "status_at_submission": "queued",
+  "new_results_included": false
+}
