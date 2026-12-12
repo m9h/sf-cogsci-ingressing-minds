@@ -74,10 +74,10 @@ still need computation.
 
 | Model | Verified results | Remaining work |
 |---|---|---|
-| Ciliberto | [98 of 256 archive reports](evidence/ciliberto-98-union-20261212.json) cover 10,584 trajectories. All 15,876 comparisons across those 2,646 branches pass. | 107 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [51 further checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
-| Marhl | [Nine recovery outputs](evidence/marhl-pilot-nine-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 851 of 1,520. All 360 comparisons across 60 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. All 12 cases still lack controls. |
+| Ciliberto | [103 of 256 archive reports](evidence/ciliberto-103-union-20261212.json) cover 11,124 trajectories. All 16,686 comparisons across those 2,781 branches pass. | 106 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [47 of the final 51 checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
+| Marhl | [Twelve recovery outputs](evidence/marhl-first-twelve-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 854 of 1,520. All 360 comparisons across 60 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. [Two more cases](#why-a-complete-trajectory-can-leave-a-case-open) have new recovery requests. All 12 cases still lack controls. |
 | Rohwer | [All 208 additional archives](evidence/rohwer-original208-audit-20261212.json) add 5,740 trajectories. That gives 16,303 trajectories and 3,746 diagnostic outcomes overall. | 7,928 branches still lack a final outcome. The [solver comparison](kinetics-validation.md#where-the-rohwer-solvers-disagree) explains the remaining mismatches in this batch. |
-| Fuss | [31 jobs](evidence/fuss-followup31-20261212.json) add 992 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 2,810 of 5,236. | The 31 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
+| Fuss | [34 jobs](evidence/fuss-followup34-20261212.json) add 1,088 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 2,906 of 5,236. [445 histories have cross-solver comparisons](kinetics-validation.md#what-the-fuss-comparisons-establish). | The 34 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
 
 These counts include only results verified at each linked snapshot. They
 exclude queued jobs and outputs that arrived later. The [first three runs](evidence/three-batches-20261212.json)
@@ -90,8 +90,21 @@ One Marhl case requires 36 experimental histories, each evaluated four ways.
 Of those 144 trajectories, 111 were complete when the recovery began. Five
 were already in the first batch. We selected exactly the other 28 from the
 [missing outputs](evidence/marhl-terminal-recovery-20261212.json). The case
-still needs the comparisons, controls and final scoring. An additional 315
-missing outputs outside these batches still need scheduling.
+still needs the comparisons, controls and final scoring. At the last check, 115 of the 144 were complete.
+
+The [next two cases](evidence/marhl-three-cases-20261212.json) each have
+one interrupted high-precision run. The remaining work breaks down as follows.
+
+| Case | Complete out of 144 | Previously submitted and pending | New requests | Checkpoint to resume |
+|---|---:|---:|---:|---|
+| CaM down, CaPr down | 113 | 13 | 17 | [214,719 of 221,001 samples](https://github.com/m9h/GRN_ODE/actions/runs/48951343762) |
+| CaER down, CaM down | 96 | 4 | 43 | [218,009 of 221,001 samples](https://github.com/m9h/GRN_ODE/actions/runs/48951357369) |
+
+The [60 new requests](https://github.com/m9h/GRN_ODE/actions/runs/48951372444)
+exclude previously submitted work. Both saved checkpoints still need to pass
+the Linux restart checks. None of these submissions contributes to the 854
+verified outputs above. Across all twelve cases, 255 missing outputs remain
+unscheduled, in addition to the backlog of interrupted runs.
 
 ### What the Ciliberto checks establish
 
@@ -101,9 +114,10 @@ and [metadata for 255 chunks](evidence/ciliberto-51-release-metadata-20261212.js
 The [archive worker](https://github.com/m9h/GRN_ODE/tree/4e5ebcb2362f969f1006144e102adaee483a1f87/python/results/catalog-breaking-ciliberto-release-audit-20261129)
 downloads the actual chunks, reconstructs each archive and checks the arrays
 in the cloud. To reconcile the results we checked the reports against each
-original branch list and excluded duplicate partitions. The 98 reports
+original branch list and excluded duplicate partitions. The 103 reports
 comprise the pilot, [65 original reports](evidence/ciliberto-complete65-audit-20261212.json),
-[27 subsequent reports](evidence/ciliberto-expanded27-20261212.json), separately
+[28 subsequent reports](evidence/ciliberto-expanded28-20261212.json),
+[the first four from the final batch](evidence/ciliberto-final4-20261212.json), separately
 preserved partitions 0, 194, 200 and 201, and recovered partition 43. This
 reconciliation used the saved numerical audits without repeating integrations.
 

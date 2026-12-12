@@ -1,0 +1,113 @@
+{
+  "acceptance": {
+    "atol": 1e-07,
+    "rtol": 2e-05
+  },
+  "additional_arrays": 1121,
+  "available_arrays_per_branch": {
+    "0": 292,
+    "2": 572,
+    "3": 18,
+    "4": 427
+  },
+  "binding_sha256": "17411ed01a592629d5293ffb1c1b79439c6f6fd77c7965aa224fa35a37348c10",
+  "branch_status": {
+    "full_agreement": 427,
+    "no_pair": 292,
+    "partial_agreement": 590
+  },
+  "collection_sha256": "b892e6c828d9d2cb63be7053600f3db001bcffa53245d4ba81566cdd9a67fc03",
+  "comparison_log_sha256": "d382fb9923a832fe3e1cb8256a50b44553e83641dc50a5030013ac1bf7fd7dba",
+  "comparisons": {
+    "copasi_refined_vs_scipy": {
+      "pass": 445
+    },
+    "copasi_refined_vs_scipy_refined": {
+      "pass": 427
+    },
+    "copasi_vs_copasi_refined": {
+      "pass": 1017
+    },
+    "copasi_vs_scipy": {
+      "pass": 445
+    },
+    "copasi_vs_scipy_refined": {
+      "pass": 427
+    },
+    "scipy_vs_scipy_refined": {
+      "pass": 427
+    }
+  },
+  "disagreements": [],
+  "model_id": "BIOMD0000000069",
+  "numerical_integrations_performed": 0,
+  "original_arrays": 1785,
+  "original_comparisons_reproduced": 2562,
+  "recovered_cases_claimed": false,
+  "requests": {
+    "copasi": {
+      "atol": 1e-15,
+      "rtol": 1e-13
+    },
+    "copasi_refined": {
+      "atol": 5e-16,
+      "rtol": 5e-14
+    },
+    "scipy": {
+      "atol": 1e-13,
+      "method": "Radau",
+      "rtol": 1e-11
+    },
+    "scipy_refined": {
+      "atol": 1e-14,
+      "method": "Radau",
+      "rtol": 1e-12
+    }
+  },
+  "required_arrays": 5236,
+  "required_branches": 1309,
+  "revision": "57cf4c983fb60d46cda18d4e3d2c9b2a49304e64",
+  "source_producer": "1e09feb192eed1c7be6e59f5771518e49906f026",
+  "total_pairs": 3188,
+  "unavailable_arrays": 2330,
+  "verified_arrays": 2906,
+  "whole_model_pass_claimed": false,
+  "worst_scaled_error_by_pair": {
+    "copasi_refined_vs_scipy": {
+      "branch_id": "205915422672685c5bc3dc20e975e149ccf59a695629d21c34c40f8db0177d15",
+      "max_scaled_error": 0.6395140341878139,
+      "worst_observable": "srco",
+      "worst_time": 2077.20001
+    },
+    "copasi_refined_vs_scipy_refined": {
+      "branch_id": "205915422672685c5bc3dc20e975e149ccf59a695629d21c34c40f8db0177d15",
+      "max_scaled_error": 0.6395140486354788,
+      "worst_observable": "srco",
+      "worst_time": 2077.20001
+    },
+    "copasi_vs_copasi_refined": {
+      "branch_id": "3f40e7e0fb26c11539ecb3509644bb7677d056e384dddca58fd605854ad26695",
+      "max_scaled_error": 0.9734667308161451,
+      "worst_observable": "srco",
+      "worst_time": 2074.3000100000004
+    },
+    "copasi_vs_scipy": {
+      "branch_id": "3eaade086402c13b9b264abd50908e123017b8245851460add0ca7414bbdb5db",
+      "max_scaled_error": 0.5994579189763298,
+      "worst_observable": "srco",
+      "worst_time": 2099.4000100000003
+    },
+    "copasi_vs_scipy_refined": {
+      "branch_id": "3eaade086402c13b9b264abd50908e123017b8245851460add0ca7414bbdb5db",
+      "max_scaled_error": 0.5994560978385157,
+      "worst_observable": "srco",
+      "worst_time": 2099.4000100000003
+    },
+    "scipy_vs_scipy_refined": {
+      "branch_id": "14cb6588fa8b6babb3f0a8b0df907253023b5f23931a99eb489a6c029ab200fe",
+      "max_scaled_error": 1.2536210713981326e-05,
+      "worst_observable": "srco",
+      "worst_time": 1013.40001
+    }
+  }
+}

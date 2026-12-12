@@ -1,0 +1,171 @@
+"""Recheck all available Fuss trajectories, keeping missing requests explicit.
+
+Reads the frozen GRN_ODE scheduling plan, original partition directories and a
+verified collect_fuss_requests output. No integration or case recovery.
+"""
+import argparse
+from collections import Counter, defaultdict
+from hashlib import sha256
+from itertools import combinations
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+REVISION = '57cf4c983fb60d46cda18d4e3d2c9b2a49304e64'
+
+
+def require(condition, reason):
+    if not condition:
+        raise ValueError(reason)
+
+
+def checked(c, path, digest):
+    require(not path.is_symlink() and c.digest(path) == digest, f'Changed file {path.name}')
+    return c.read(path)
+
+
+def original_paths(c, ctx, originals):
+    result = {}
+    for part in ctx['parent']['partitions']:
+        index = part['shard_index']
+        folder = (originals / f'partition-{index}' if originals else Path(part['directory']))
+        report = checked(c, folder / 'report.json', part['report_sha256'])
+        metadata = c.worker.partition_metadata(ctx['plan'], ctx['inventory'], index)
+        require(report['metadata'] == metadata, 'Unexpected partition')
+        result[index] = folder, metadata
+    return result
+
+
+def new_paths(c, ctx, collection, summary):
+    data = checked(c, collection, summary['collection_sha256'])
+    require(data['source_proof'] == c.worker.verify_source(ctx, REVISION)
+            and data['binding_sha256'] == c.worker.BINDING_SHA
+            and data['selection_sha256'] == summary['selection_sha256']
+            and not data['verification_errors'] and not data['missing_artifacts'],
+            'Unverified collection')
+    jobs = {j['job_index']: j for j in summary['verified_jobs']}
+    require(len(jobs) == len(data['jobs']) == len(summary['verified_jobs']), 'Duplicate job')
+    tasks = {}
+    for job in data['jobs']:
+        index = job['job_index']
+        require(all(job[k] == v for k, v in jobs.pop(index).items()), 'Job differs')
+        planned = ctx['plan']['jobs'][index]['tasks']
+        require(sorted(t['index'] for t in job['tasks']) == sorted(planned), 'Job scope differs')
+        for row in job['tasks']:
+            i = row['index']
+            require(i not in tasks and ctx['plan']['tasks'][i]['state'] != 'completed'
+                    and row['status'] == 'completed', 'Duplicate or incomplete task')
+            folder = collection.parent / 'evidence' / f"artifact-{job['artifact_id']}" / 'tasks' / str(i)
+            tasks[i] = row, folder
+    require(len(tasks) == data['new_task_states']['completed'], 'Missing collected task')
+    return tasks
+
+
+def load_branch(c, ctx, bid, requests, sources, new):
+    spec = ctx['inventory']['branches'][bid]
+    info, grid = ctx['info'], ctx['grid']
+    folder, meta = sources[requests[0]['original_partition']]
+    require(bid in meta['selected_branch_ids'] and [t['label'] for t in requests] == c.worker.LABELS,
+            'Unexpected branch or request order')
+    experiment = meta['experiment']
+    prior, traces, identities = None, {}, {}
+    for task in requests:
+        label, i = task['label'], task['index']
+        if task['state'] == 'completed':
+            prior = prior or checked(c, folder / (bid+'.json'), task['source_record_sha256'])
+            require(prior['record_id'] == bid and prior['specification'] == spec and
+                    prior['fingerprint'] == meta['fingerprint'], 'Original branch differs')
+            outcome, saved = prior['integrations'][label], prior['traces'][label]
+            require(saved == task['complete_array'] and
+                    (label.startswith('scipy') or outcome['native_engine'] == 'copasi'),
+                    'Original trace or engine differs')
+            traces[label] = c.worker.load_saved(
+                folder / saved['file'], saved, grid[grid <= spec['stop']], info['observables'],
+                outcome, label, experiment['requests'][label],
+                [c.ResetTrain(**t) for t in spec['reset_trains']], info['sha256'])
+        elif i in new:
+            row, path = new[i]
+            checked(c, path / 'task.json', row['report_sha256'])
+            record, traces[label] = c.worker.verify_task(
+                task, spec, dict(experiment, fingerprint=meta['fingerprint']),
+                grid, info, path, terminal_job=True)
+            saved = record['trace']
+            require(record['status'] == 'completed' and saved == row['trace'], 'Changed task')
+        else:
+            continue
+        identities[label] = saved['sha256']
+    return traces, identities, prior
+
+
+def evaluate(c, ctx, sources, new, summary, details):
+    labels = c.worker.LABELS
+    require(ctx['plan']['experiment']['acceptance'] == c.ACCEPTANCE, 'Tolerance changed')
+    requests = defaultdict(list)
+    for task in ctx['plan']['tasks']:
+        requests[task['branch_id']].append(task)
+    require(len(requests) == 1309, 'Unexpected branch scope')
+    status, coverage, comparisons, worst = Counter(), Counter(), defaultdict(Counter), {}
+    old_checks, verified, mismatches = 0, 0, []
+    with details.open('x') as output:
+        for n, (bid, tasks) in enumerate(requests.items()):
+            traces, hashes, prior = load_branch(c, ctx, bid, tasks, sources, new)
+            verified += len(traces)
+            coverage[str(len(traces))] += 1
+            checks = {}
+            for a, b in combinations(traces, 2):
+                pair = a+'_vs_'+b
+                result = c.comparison(traces[a], traces[b], **c.ACCEPTANCE)
+                if prior and pair in prior['comparisons']:
+                    require(result == prior['comparisons'][pair], 'Original comparison differs')
+                    old_checks += 1
+                comparisons[pair]['pass' if result['passed'] else 'fail'] += 1
+                checks[pair] = result
+                if pair not in worst or result['max_scaled_error'] > worst[pair]['max_scaled_error']:
+                    worst[pair] = dict(branch_id=bid, **{k: result[k] for k in
+                        ('max_scaled_error', 'worst_observable', 'worst_time')})
+            failures = [pair for pair, row in checks.items() if not row['passed']]
+            if failures:
+                mismatches.append(dict(branch_id=bid, pairs=failures))
+            group = 'full' if len(checks) == 6 else 'partial' if checks else 'no_pair'
+            status[group + ('_mismatch' if failures else '_agreement' if checks else '')] += 1
+            output.write(json.dumps(dict(branch_id=bid, traces=hashes, comparisons=checks,
+                                         missing=[k for k in labels if k not in traces]),
+                                    sort_keys=True, allow_nan=False)+'\n')
+            if n % 100 == 0:
+                print(n+1, verified, flush=True, file=sys.stderr)
+    total = sum(sum(row.values()) for row in comparisons.values())
+    require(verified == 1785 + len(new) == summary['combined_complete_arrays'] and
+            total == sum(count * int(k) * (int(k)-1)//2 for k, count in coverage.items()),
+            'Incomplete available comparisons')
+    return dict(revision=REVISION, model_id=ctx['plan']['experiment']['model_id'],
+                binding_sha256=c.worker.BINDING_SHA, collection_sha256=summary['collection_sha256'],
+                source_producer=c.worker.PRODUCER, acceptance=c.ACCEPTANCE, requests=ctx['plan']['experiment']['requests'],
+                required_arrays=5236, verified_arrays=verified, unavailable_arrays=5236-verified,
+                original_arrays=1785, additional_arrays=len(new), required_branches=len(requests),
+                available_arrays_per_branch=coverage, branch_status=status, comparisons=comparisons,
+                total_pairs=total, original_comparisons_reproduced=old_checks,
+                worst_scaled_error_by_pair=worst, disagreements=mismatches,
+                comparison_log_sha256=c.digest(details), numerical_integrations_performed=0,
+                recovered_cases_claimed=False, whole_model_pass_claimed=False)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('repo', type=Path)
+    parser.add_argument('collection', type=Path)
+    parser.add_argument('verification', type=Path)
+    parser.add_argument('details', type=Path)
+    parser.add_argument('--originals', type=Path, help='Directory containing partition-0 through partition-31')
+    args = parser.parse_args()
+    repo = args.repo.resolve()
+    require(subprocess.check_output(['git','-C',repo,'rev-parse','HEAD'], text=True).strip() == REVISION
+            and not subprocess.check_output(['git','-C',repo,'status','--porcelain']), 'Use pinned checkout')
+    sys.path.insert(0, str(repo / 'python'))
+    from scripts import collect_fuss_requests as collector
+    ctx = collector.worker.context()
+    summary = collector.read(args.verification)
+    new = new_paths(collector, ctx, args.collection, summary)
+    paths = original_paths(collector, ctx, args.originals)
+    result = evaluate(collector, ctx, paths, new, summary, args.details)
+    print(json.dumps(result, indent=2, sort_keys=True, allow_nan=False))

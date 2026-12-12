@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-12-12T08:14:25.974083+00:00",
+  "source_runs": {
+    "92": 48947548480,
+    "392": 48948992149,
+    "409": 48948992149
+  },
+  "additional_complete": [
+    92,
+    392,
+    409
+  ],
+  "previous_851_retained": true,
+  "complete_arrays": 854,
+  "branches_agreeing": 60,
+  "pairwise_comparisons": 360,
+  "all_comparisons_passed": true,
+  "branch_counts": {
+    "agreement": 60,
+    "incomplete": 320
+  },
+  "task_counts": {
+    "completed": 854,
+    "checkpointed": 269,
+    "pending": 397
+  },
+  "verification_errors": [],
+  "collection_sha256": "1038032fbcc7cff4705e72afa4cd638805d2a3d731acb99d98a643c943fc0f2a",
+  "audit_sha256": "70166dd7f61f8611756ccdebc2ae30641478751762aa85945faac665548d6d41",
+  "selected_cases_passed": 0,
+  "additional_submission": {
+    "checked_at": "2026-12-12T08:12:08.176952+00:00",
+    "run_id": 48948992149,
+    "revision": "b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5",
+    "gate": 150551468439,
+    "linux_tests": 365,
+    "all_tasks": 1520,
+    "unchanged_tasks": 1492,
+    "branches": 380,
+    "selected_cases": 12,
+    "prior_sha256": "5600cbfd5c16eaecf48143619af99f7b0f5b9ee0370abfd1568a38452bf0847f",
+    "selection_sha256": "28bb4f17f615196d0727089467ad14ce6f7ef7234babd43b5a374e3e4042cc2d",
+    "case_indices": [
+      373,
+      375,
+      392,
+      394,
+      395,
+      398,
+      399,
+      409,
+      411,
+      552,
+      638,
+      736,
+      737,
+      739,
+      812,
+      833,
+      835,
+      881,
+      883,
+      1124,
+      1126,
+      1165,
+      1166,
+      1167,
+      1244,
+      1441,
+      1492,
+      1498
+    ],
+    "prior_indices_preserved": 64,
+    "remaining_unsubmitted": 315,
+    "case_recovery_claimed": false
+  },
+  "whole_model_pass_claimed": false
+}
