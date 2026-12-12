@@ -63,34 +63,35 @@ still need computation.
 
 | Model | Verified results | Remaining work |
 |---|---|---|
-| Ciliberto | [All 65 archive audits](evidence/ciliberto-complete65-audit-20261212.json) cover 7,020 trajectories and 1,755 agreeing branches. All 10,530 comparisons pass. This total includes the two partitions reported earlier. | [134 more archive checks](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) were submitted against the [200 verified receipts](evidence/ciliberto-200-receipt-audit-20261130.json). All 74 selected cases still require a full replay. |
-| Marhl | After [three continuations](evidence/marhl-three-outputs-20261212.json), [695 more archives](evidence/marhl-original695-audit-20261212.json) added 524 complete trajectories. The total is 842 of 1,520. All 354 comparisons across 59 complete branches pass. | 271 trajectories are partial, including [two submitted for continuation](https://github.com/m9h/GRN_ODE/actions/runs/48946666052). Of [407 without outputs](evidence/marhl-terminal-recovery-20261212.json), [64 were submitted for recovery](https://github.com/m9h/GRN_ODE/actions/runs/48947548480). All 12 cases still lack controls. |
-| Rohwer | [511 original archives](evidence/rohwer-terminal-inventory-20261212.json) are accounted for. Partition 23 has a separate recovery. | 208 additional archives await numerical inspection. The inventory alone adds no verified trajectories. |
-| Fuss | [All 33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) verify against their original requests. Together with the 1,785 earlier trajectories, this gives 1,818 of 5,236. | [The next 94 jobs](https://github.com/m9h/GRN_ODE/actions/runs/48946585662) cover 1,713 more requests, including all remaining COPASI requests and Radau requests for previously interrupted branches. Another 1,705 jobs remain unscheduled. |
+| Ciliberto | The [65 reports](evidence/ciliberto-complete65-audit-20261212.json) and [10 more reports](evidence/ciliberto-expanded10-20261212.json) cover 8,100 trajectories. All 12,150 comparisons across these 2,025 branches pass. | The [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) includes the 10 new reports. The [final 51 archive checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) cover the remaining transfer receipts. All 74 cases still need a full replay. |
+| Marhl | [One recovered output](evidence/marhl-pilot-first-result-20261212.json) adds to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 843 of 1,520. All 354 comparisons across 59 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. Every open case still lacks controls. |
+| Rohwer | [All 208 additional archives](evidence/rohwer-original208-audit-20261212.json) add 5,740 trajectories. That gives 16,303 trajectories and 3,746 diagnostic outcomes overall. | 7,928 branches still lack a final outcome. The [solver comparison](kinetics-validation.md#where-the-rohwer-solvers-disagree) explains the remaining mismatches in this batch. |
+| Fuss | The [14 new outputs](evidence/fuss-followup14-20261212.json) add 448 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 2,266 of 5,236. | The 14 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
 
-[All three follow-up runs passed their Linux checks](evidence/three-batches-20261212.json).
-Their job lists match the submitted selections. They cover 134 archive audits,
-94 Fuss jobs and two Marhl continuations. No results from those new jobs are
-included in the counts above.
+These counts include only results verified at each linked snapshot. They
+exclude queued jobs and outputs that arrived later. The [first three runs](evidence/three-batches-20261212.json)
+and [two additional submissions](evidence/additional-submissions-20261212.json)
+have separate records.
 
-The [six original Marhl runs](evidence/marhl-six-original-runs-20261212.json)
-left 407 tasks without an output. Of those, 54 were cancelled before a runner
-started and 353 failed during setup. The [recovery code and evidence](https://github.com/m9h/GRN_ODE/tree/b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5/python/results/catalog-breaking-marhl-terminal-output-20261212)
-passed 365 tests on Linux. We verified the identities of all 64 submitted
-tasks. The remaining 343 have yet to be submitted.
+### Why a complete trajectory can leave a case open
 
-The [251 Ciliberto transfer receipts](evidence/ciliberto-251-receipt-audit-20261212.json)
-cover 610.7 GB. [All 51 additional manifests](evidence/ciliberto-51-fresh-manifests-20261212.json)
-match the saved bytes. We checked [metadata for 255 file chunks](evidence/ciliberto-51-release-metadata-20261212.json)
-without downloading those chunks again. These checks establish which files are
-preserved. The 51 additional archives still need numerical audits.
+One Marhl case requires 36 experimental histories, each evaluated four ways.
+Of those 144 trajectories, 111 were complete when the recovery began. Five
+were already in the first batch. We selected exactly the other 28 from the
+[missing outputs](evidence/marhl-terminal-recovery-20261212.json). The case
+still needs the comparisons, controls and final scoring. An additional 315
+missing outputs outside these batches still need scheduling.
 
-For the 65 reports above, Ciliberto workers reconstructed and checked the numerical
-arrays in the cloud. The local check verified each returned report against its
-source, input data, original archive, selected branches and reported comparisons.
-It did not repeat the full array comparison locally. The Fuss pilot verifies
-individual trajectories. Complete branches still need independent comparisons
-before the eighteen selected cases can be scored.
+### What the Ciliberto checks establish
+
+The [251 transfer receipts](evidence/ciliberto-251-receipt-audit-20261212.json)
+cover 610.7 GB. We checked [51 new manifests](evidence/ciliberto-51-fresh-manifests-20261212.json)
+and [metadata for 255 chunks](evidence/ciliberto-51-release-metadata-20261212.json).
+The [archive worker](https://github.com/m9h/GRN_ODE/tree/4e5ebcb2362f969f1006144e102adaee483a1f87/python/results/catalog-breaking-ciliberto-release-audit-20261129)
+downloads the actual chunks, reconstructs each archive and checks the arrays
+in the cloud. For the 75 reports above, local checks verified the original
+inputs, source revisions, branch identities and comparison totals. They did
+not repeat the full array calculation locally.
 
 The [evidence directory](evidence/) contains the published machine-readable
 records. The [validation guide](kinetics-validation.md) explains the outstanding

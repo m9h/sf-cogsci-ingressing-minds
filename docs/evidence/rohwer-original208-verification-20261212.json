@@ -1,0 +1,22 @@
+{
+  "previous_audits_reverified": 303,
+  "previous_arrays_reverified": 8013,
+  "new_arrays": 5740,
+  "full_selection": 512,
+  "available_original_archives": 511,
+  "original_missing_index": 23,
+  "separate_recovery_retained": true,
+  "expanded_bytes": 19886774640,
+  "new_archive_count": 208,
+  "new_archive_bytes": 19890267692,
+  "input_sha256": "ef252bff300e7715cd32930d744ad7c6d50f6ec8f1d883bd3273e8b2c443b97c",
+  "archive_check_sha256": "3e97c433e92d67cfbc2528b8d3e777e1822edaa708724c94d8f35b428e462e80",
+  "verification_sha256": "a243ce01b52ce0c3f7d4ed01a358f1701d3530581f4441937ec4611aa0f06515",
+  "collection_sha256": "0975acf88328e4e81ca17d419e82d404d79e90a8411c8212ea064795a82d9312",
+  "summary_sha256": "226a816f70ef1e39948b302c7359cd42faa53758f11ec70be24d5a38af23fd6a",
+  "mismatch_sha256": "20efa4d3666ec86f962f5eb8915f05046b32bf441bae6cf6c7baa02fb976110d",
+  "verified_script_sha256": "bdda899439bfdfd9b6d316024fd7d9651a9223e1efc28d4663d4fb6ca0b5e3d6",
+  "verification_errors": [],
+  "numerical_integrations": 0,
+  "full_case_replay_claimed": false
+}

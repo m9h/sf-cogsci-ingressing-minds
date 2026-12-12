@@ -10,6 +10,60 @@ have all ended. Their [verified outputs and subsequent runs](outputs.md#what-the
 are summarized in the output guide. The following accounts describe individual
 stages of the work at the dates indicated.
 
+## Where the Rohwer solvers disagree
+
+We verified [208 additional original archives](evidence/rohwer-original208-verification-20261212.json)
+and rechecked the bytes of all 303 previously audited originals. [The new
+results](evidence/rohwer-original208-audit-20261212.json) add 5,740 complete trajectories.
+Each experimental history calls for two RoadRunner runs and two SciPy Radau
+runs, one of each with tighter solver settings. Four complete trajectories give
+six pairwise comparisons across the original time grid and all 17 observables.
+
+| Outcome in the 208 new archives | Experimental histories |
+|---|---:|
+| All six comparisons pass | 1,212 |
+| All four trajectories available, at least one comparison fails | 64 |
+| Final failure recorded with a missing trajectory | 38 |
+| Interrupted before a final outcome | 207 |
+| Never started | 2,867 |
+
+We [independently rechecked the mismatches](evidence/rohwer-original208-mismatches-20261212.json)
+from 256 original trajectory files. In 59 of the 64 histories, the two
+RoadRunner runs differed beyond tolerance. In 29 histories this was the only
+failed comparison. The two Radau runs agreed in all 64. When we compared
+the refined RoadRunner and Radau runs, they agreed in 35 and disagreed in 29.
+A refined pair agreeing does not erase a failure under the original six-way
+criterion. These checks identify sensitivity to numerical settings. They do
+not establish which trajectory is closer to the exact solution.
+
+The [recheck script](../scripts/inspect_rohwer_mismatches.py) uses the original
+criterion $|x-y| \leq 10^{-7} + 2 \times 10^{-5} \max(|x|,|y|)$ at each sample.
+To repeat the check with the retained collection and NumPy, run this command
+from the hub root.
+
+```sh
+python scripts/inspect_rohwer_mismatches.py \
+  docs/evidence/rohwer-original208-audit-20261212.json \
+  /path/to/rohwer/collection mismatch-recheck.json
+```
+
+The large collection is stored outside this repository. The original
+[producer and audit definitions](https://github.com/m9h/GRN_ODE/tree/988d39156ee4eb758f9a788d8b84c1e235143a39/python/results/catalog-breaking-rohwer-later-controls-20261118)
+describe how to generate it. Combined with earlier results, the incremental
+inventory now covers 16,303 trajectories and 3,746 diagnostic outcomes. Of 11,674 required
+branches, 7,928 still lack an outcome. The denominator includes 750
+first-stage branches and 10,924 later controls.
+
+The [breakdown by stage](evidence/rohwer-stage-coverage-20261212.json)
+shows what remains. Among the 7,928 open histories, 7,333 had never started,
+594 were interrupted, and one in partition 337 had no checkpoint. They
+contain 1,549 complete trajectories and still lack 30,163 of the requested
+trajectories. This count excludes finished runs that recorded a numerical
+failure. The combined audit and scoring of all 123 selected cases are separate
+from these incremental counts.
+
+## Interpreting the simulations
+
 The reading-group question is whether fixed biochemical reaction rules can
 produce responses that depend on earlier stimulation. In an ODE model,
 `dx/dt = f(x, parameters)`, the reaction function and parameters can stay fixed
@@ -93,7 +147,8 @@ unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
 matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux-gate-20261130.json).
 [All 33 pilot outputs now verify](evidence/fuss-pilot-results-20261212.json).
 A subsequent batch schedules another 1,713 requests across 94 jobs.
-The remaining 1,705 jobs are still unscheduled. Individual requests could still
+The [first 14 follow-up outputs](evidence/fuss-followup14-20261212.json) add 448
+complete trajectories. Another 1,705 jobs remain unscheduled. Individual requests could still
 exceed a hosted runner's time limit.
 
 The inventory rechecks all 457 existing branch records and binds their array
@@ -206,7 +261,11 @@ That check does not freshly download the chunk bytes or validate trajectories.
 The [expanded configuration](evidence/ciliberto-expanded-audit-source-20261130.json)
 passes 22 focused tests and [preserves the full scientific scope](evidence/ciliberto-expanded-audit-scope-20261130.json).
 The [134 additional archive audits](https://github.com/m9h/GRN_ODE/actions/runs/48946465287)
-were submitted separately, preserving the 66 earlier audit identities.
+were submitted separately, preserving the 66 earlier audit identities. The
+[first 10 results](evidence/ciliberto-expanded10-20261212.json) add 270 agreeing
+branches. The [last 51 submissions](evidence/additional-submissions-20261212.json)
+use a [new source revision](https://github.com/m9h/GRN_ODE/commit/4e5ebcb2362f969f1006144e102adaee483a1f87)
+that excludes the earlier 200 from scheduling. All 207 local tests passed.
 
 The preceding 68-receipt capture covered 166.3 GB. The [earlier eight receipt audits](evidence/ciliberto-new8-receipt-audit-20261129.json)
 retain all 58 earlier receipt identities and original ZIP hashes. [Fresh downloads

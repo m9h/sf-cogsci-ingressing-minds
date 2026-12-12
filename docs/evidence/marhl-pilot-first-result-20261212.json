@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-12T07:49:23.396102+00:00",
+  "selection_sha256": "5600cbfd5c16eaecf48143619af99f7b0f5b9ee0370abfd1568a38452bf0847f",
+  "collection_sha256": "5432f59bfb051bc5731993063e4d18043b20f91176e906b7bb98026e4637e7d9",
+  "audit_sha256": "157de3b2c01d2fcee516567555a4056dd29e112c9e09f80e55eef9410e54983f",
+  "verification_errors": [],
+  "previous_842_arrays_unchanged": true,
+  "scope": {
+    "tasks": 1520,
+    "branches": 380,
+    "cases": 12
+  },
+  "verified_run": 48947548480,
+  "verified_task": 68,
+  "archive_sha256": "sha256:f3ed608127e1ffc8452332c04847dd5fca70d392183279dbc036fc6d8e11d15d",
+  "verified_array_sha256": "021d16f60ccc72988a205f6834cc5273cc75fc70ef1b28c283266326503f3880",
+  "complete_arrays": 843,
+  "complete_branches": 59,
+  "selected_cases_passed": 0,
+  "snapshot_task_states": {
+    "completed": 843,
+    "checkpointed": 269,
+    "pending": 408
+  },
+  "whole_model_pass_claimed": false
+}

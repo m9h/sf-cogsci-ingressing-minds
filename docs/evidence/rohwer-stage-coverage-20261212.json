@@ -1,0 +1,55 @@
+{
+  "model_id": "BIOMD0000000038",
+  "source_revision": "988d39156ee4eb758f9a788d8b84c1e235143a39",
+  "selection_sha256": "4ecaa91cbca48275ae20f2600a132821945c90ccf2618603dc61513551c596d2",
+  "coverage_sha256": "8e76cec98d890cf01465ad4b266156a6a9fc5c2759d84a23e23289bbf98f1ef3",
+  "combined": {
+    "branches": 11674,
+    "status": {
+      "not_started": 7333,
+      "confirmed": 3424,
+      "interrupted": 594,
+      "mismatch": 162,
+      "no_checkpoint": 1,
+      "incomplete": 160
+    },
+    "still_open": 7928,
+    "complete_arrays_in_open_branches": 1549,
+    "missing_requests_in_open_branches": 30163,
+    "all_verified_arrays": 16303
+  },
+  "later_controls": {
+    "branches": 10924,
+    "status": {
+      "not_started": 7241,
+      "interrupted": 512,
+      "confirmed": 2962,
+      "incomplete": 85,
+      "mismatch": 123,
+      "no_checkpoint": 1
+    },
+    "still_open": 7754,
+    "complete_arrays_in_open_branches": 1337,
+    "missing_requests_in_open_branches": 29679,
+    "all_verified_arrays": 13897
+  },
+  "diagnostics": {
+    "branches": 750,
+    "status": {
+      "confirmed": 462,
+      "mismatch": 39,
+      "interrupted": 82,
+      "not_started": 92,
+      "incomplete": 75
+    },
+    "still_open": 174,
+    "complete_arrays_in_open_branches": 212,
+    "missing_requests_in_open_branches": 484,
+    "all_verified_arrays": 2406
+  },
+  "partitions_without_checkpoint": [
+    337
+  ],
+  "additional_work_dispatched": false,
+  "full_replay_performed": false
+}
