@@ -8,6 +8,7 @@ claims about intelligence and agency to specific models and measurements.
 ## Start here
 
 - **Tuesday, 15 December meeting:** [progress review, ready-to-show examples and discussion plan](docs/meeting-2026-12-15.md).
+- [Compare all 35 models](docs/model-coverage.md) by input, retention result, solver support and open cases.
 - **See the computational outputs:** [plots, the 35-model results, and current cloud work](docs/outputs.md).
   Start here to see what is finished and what the ongoing computations produce.
 - **Read the paper:** [Levin, Philosophies 11(5), 161 (2026)](https://www.mdpi.com/2409-9287/11/5/161)
@@ -94,7 +95,9 @@ are finished; the full memory-validation goal remains open.
 | Paired stimulation | 4,205/4,208 cases pass | Three Vilar cases unresolved |
 | Conditional breaking | 35/35 initial inventories fully auditable; 27/35 whole-model audits pass | Finish remaining case/control validation and document retained failures |
 
-These counts measure numerical validation, not proof that every network learns.
+Four models had no eligible intervention cases. Among the 31 with candidates,
+23 pass the whole-model audit. The [model table](docs/model-coverage.md)
+distinguishes agreement between simulators from a measurable retention effect.
 Completed jobs, software tests and partially verified trajectories do not add
 whole-model passes. The evidence links and outstanding work follow below.
 A documented disagreement or model-domain limitation can be a completed
@@ -112,10 +115,10 @@ distinguish archived outputs from numerical results. See the
 |---|---|
 | [Reduced Goldbeter (3)](https://github.com/m9h/GRN_ODE/blob/12c0693df1d68d1736b274a9364e1ef7b2533b06/python/CATALOG_BREAKING.md#a-domain-limit-exposed-by-the-goldbeter-model) | Four integration failures affect two of eight cases; all 24 dedicated diagnostic attempts also stop before the required endpoint. |
 | Tyson (5) | [All 58 cases are now audited](docs/evidence/tyson-full-inventory-audit-20261126.json): 55 pass and three retain failures, with 2,189 branch records and no unresolved conditional decisions. All sixteen original ZIPs are preserved in the [complete evidence release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-tyson-complete-20261126); a fresh download reproduces the audit. Raw full trajectories are unavailable. The missing-evidence recovery is complete; this is not a whole-model numerical pass. |
-| Fuss (8) | The [first 14 follow-up jobs](docs/evidence/fuss-followup14-20261212.json) add 448 trajectories. There are 2,266 of 5,236 verified in total. We still need the four-way comparisons across 1,309 branches and scoring of 18 cases. |
+| Fuss (8) | The [first 24 follow-up jobs](docs/evidence/fuss-followup24-20261212.json) add 768 trajectories. There are 2,586 of 5,236 verified in total. The 1,309 branches and 18 cases still need complete comparisons. |
 | François (25) | [All 41 native capture branches are now audited](docs/evidence/francois-native-capture-audit-20261128.json): 66 full arrays, 17 agreeing branches, eight completed mismatches, and sixteen COPASI failures at the configured 100,000-step limit. Fourteen failures also report clock-resolution warnings. All six selected conditional trials remain unresolved; the original 118-case inventory remains 80 passes and 38 failures. The [native evidence release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-francois-native-capture-20261128) preserves the raw outputs and logs with an offline reproduction guide; a [fresh download reproduces the full audit](docs/evidence/francois-native-release-verification-20261128.json). This completed capture is a diagnostic result, not case recovery. |
-| Ciliberto (28) | The [65 reports](docs/evidence/ciliberto-complete65-audit-20261212.json) and [10 additional reports](docs/evidence/ciliberto-expanded10-20261212.json) cover 2,025 agreeing branches. Three earlier diagnostic mismatches remain. The [last batch](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) covers 51 more receipts. We still need all 256 partitions, 7,334 branches and the 74-case replay. |
-| Marhl (30) | The [first verified recovery](docs/evidence/marhl-pilot-first-result-20261212.json) brings the total to 843 of 1,520 trajectories. All 59 complete branches agree, but 12 cases still lack controls. [How the next 28 tasks were selected](docs/outputs.md#why-a-complete-trajectory-can-leave-a-case-open). |
+| Ciliberto (28) | [91 distinct partitions](docs/evidence/ciliberto-91-union-20261212.json) cover 2,457 agreeing branches. Three earlier diagnostic mismatches remain. The complete audit needs all 256 partitions, 7,334 branches and 74 selected cases. |
+| Marhl (30) | [Six verified recoveries](docs/evidence/marhl-pilot-six-20261212.json) bring the total to 848 of 1,520 trajectories. All 60 complete branches agree, but 12 cases still lack controls. [How the next 28 tasks were selected](docs/outputs.md#why-a-complete-trajectory-can-leave-a-case-open). |
 | Vilar (32) | The [retained evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-retained-20261126) preserves all 17 selected partitions and 39 complete trajectories: four diagnostics agree, including the baseline, and nine retain native mismatches despite Taylor precision convergence. [All outputs from the two latest continuation runs are now audited](docs/evidence/vilar-terminal-checkpoint-audit-20261128.json). Four newly audited attempts add 2,088 samples after 352 million integration steps and 16.09 hours of integration time, preserving every earlier sample. Partitions 8, 9, 11 and 16 now contain 14,214, 14,843, 14,327 and 13,965 of 30,001 required samples. All four remain incomplete; no new trajectory or case completes. The [checkpoint evidence supplement](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-terminal-20261128) preserves the five output ZIPs and four direct parents with offline reproduction. Breaking validation and three paired cases remain unresolved. |
 | Rohwer (35) | [208 additional archives](docs/evidence/rohwer-original208-audit-20261212.json) bring the total to 16,303 trajectories and 3,746 diagnostic outcomes. Of 11,674 branches, 7,928 remain missing or incomplete. [Where the solvers disagree](docs/kinetics-validation.md#where-the-rohwer-solvers-disagree). |
 
@@ -194,8 +197,9 @@ also passes all 538 cases on macOS and Linux. The JAX catalog audit validates
 has evaluated all 4,208 cases: the original run records 4,166 passes and 42
 failures. Separate François, Vilar, Rohwer and
 [Marhl recoveries](https://github.com/m9h/GRN_ODE/blob/f8d4e26e62c6fd940f6e940c1c0d9b3439100622/python/results/catalog-paired-marhl-case-recovery/README.md)
-bring combined validation to **4,205/4,208 cases**, with complete passing
-inventories in 34 models. Three Vilar cases remain unresolved. Marhl's full
+bring combined validation to **4,205/4,208 cases**, with all paired cases passing
+in 29 of the 30 models that contributed cases. Five models had no paired cases.
+Three Vilar cases remain unresolved. Marhl's full
 case audit uses independent high-precision Taylor implementations; its native
 solver disagreements remain documented.
 As of **18 November 2026 UTC**, the conditional breaking screen has

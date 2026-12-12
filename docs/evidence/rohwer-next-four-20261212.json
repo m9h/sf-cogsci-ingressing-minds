@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-12-12T07:57:54.500572+00:00",
+  "source_revision": "762d8812b516c10e90892a230a0baee3423988b6",
+  "request_sha256": "d9dc42960763a77bb6ca4bc41add9686f8931f0ff4019dca0118627c199e2155",
+  "selection_sha256": "a181b49da3f5d15e7da31e24b77f899435d8021f0228746cd4fe8ebba1227eeb",
+  "results": [
+    {
+      "index": 20,
+      "parent_artifact_id": 14642612068,
+      "parent_zip_sha256": "c15af57da7629292338dc0f591c417ebbcd4a382f88b75e1955c37b80d923651",
+      "terminal": 20,
+      "untouched": 1,
+      "resume": 1,
+      "previous_verified_arrays": 82
+    },
+    {
+      "index": 64,
+      "parent_artifact_id": 14825177122,
+      "parent_zip_sha256": "48acba57d25b807a6de3b19948bec1ea60f00cc0c9b52ce99eb2013bead5cd2f",
+      "terminal": 17,
+      "untouched": 4,
+      "resume": 1,
+      "previous_verified_arrays": 70
+    },
+    {
+      "index": 271,
+      "parent_artifact_id": 14625041181,
+      "parent_zip_sha256": "11d6d01b77073277bdd66348be1ae5c97475e87c2616962738fe6ba41268c423",
+      "terminal": 20,
+      "untouched": 0,
+      "resume": 1,
+      "previous_verified_arrays": 83
+    },
+    {
+      "index": 359,
+      "parent_artifact_id": 15080102841,
+      "parent_zip_sha256": "ce8ad5e2b3c69a4d3238b7554fcb1c167a613c84f938bee1b1cc2b7f3db02ce1",
+      "terminal": 16,
+      "untouched": 4,
+      "resume": 1,
+      "previous_verified_arrays": 66
+    }
+  ],
+  "eligible_previously_unsubmitted": 227,
+  "previous_run": 45910304847,
+  "remaining_requests": 42,
+  "new_integrations": 0,
+  "new_scientific_passes": 0,
+  "validated_at": "2026-12-12T08:03:20.434866+00:00",
+  "run_id": 48949724180,
+  "linux_tests": 323,
+  "validation_job_id": 150553812692,
+  "binding_sha256": "6b8b41db2d960ad39b4b82d37cde4c9f6f751fb878129fd0b85d3b256eaa99c4",
+  "original_partitions": 512,
+  "branches": 11674,
+  "cases": 123,
+  "submitted_job_ids": {
+    "20": 150555134036,
+    "64": 150555134061,
+    "271": 150555134230,
+    "359": 150555134047
+  },
+  "still_unscheduled_in_earlier_capture": 223,
+  "new_results_included": false
+}

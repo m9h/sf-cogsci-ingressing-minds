@@ -1,6 +1,7 @@
 # What the kinetics project demonstrates
 
-For the finished plots, per-model tables and current cloud outputs, start with
+For a side-by-side [35-model comparison](model-coverage.md), see the per-model
+table and its reproducible scoring script. For plots and current cloud outputs, see
 [Where are the computational outputs?](outputs.md).
 The [15 December meeting review](meeting-2026-12-15.md) selects the finished
 examples for discussion. The dated execution accounts below preserve historical
@@ -147,7 +148,7 @@ unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
 matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux-gate-20261130.json).
 [All 33 pilot outputs now verify](evidence/fuss-pilot-results-20261212.json).
 A subsequent batch schedules another 1,713 requests across 94 jobs.
-The [first 14 follow-up outputs](evidence/fuss-followup14-20261212.json) add 448
+The [first 24 follow-up outputs](evidence/fuss-followup24-20261212.json) add 768
 complete trajectories. Another 1,705 jobs remain unscheduled. Individual requests could still
 exceed a hosted runner's time limit.
 
