@@ -57,24 +57,40 @@ with the guide's commands.
 
 ## What the current cloud work produces
 
-Job-status snapshot: **12 December 2026 UTC**. Numerical result totals below
-remain the last audited totals from 30 November; new job completion is not counted
-as new numerical validation. Recent work mainly produces trajectory files,
-comparison reports and checkpoint records. It has not produced a new finished
-35-model figure collection.
+**Verified on 12 December 2026 UTC.** No new whole-model pass has been added.
+The most recent work checks the saved trajectories and identifies which controls
+still need computation.
 
-| Work | Latest verified output | Current next step |
+| Model | Verified results | Remaining work |
 |---|---|---|
-| Ciliberto archive audits | [Two additional partition results](evidence/ciliberto-next65-first2-results-20261130.json): 216 trajectories, 54 agreeing branches, 324 passing comparisons | All 65 submitted audit jobs have now succeeded. Collect and verify the other 63 outputs, then continue toward all 74 selected case replays |
-| Ciliberto preservation | [200 verified archive receipts](evidence/ciliberto-200-receipt-audit-20261130.json), covering 485.6 GB of original archives; [132 new manifest downloads match](evidence/ciliberto-132-fresh-manifests-20261130.json) | The [expanded audit configuration](evidence/ciliberto-expanded-audit-source-20261130.json) is published and locally checked; its 134 additional audits are not yet submitted |
-| Marhl recovery | [317 complete trajectories, 35 agreeing branches and three new checkpoints](evidence/marhl-five-recovery-output-audit-20261130.json) | [All three continuation jobs have ended](https://github.com/m9h/GRN_ODE/actions/runs/46346661494): task 82 succeeded; tasks 83 and 87 have failed job statuses. Inspect and audit their saved outputs before classifying numerical outcomes |
-| Fuss request scheduling | [215-test Linux validation passes](evidence/fuss-request-pilot-linux-gate-20261130.json); both jobs in the [33-request pilot](https://github.com/m9h/GRN_ODE/actions/runs/46343854645) have finished successfully | Collect and validate the actual pilot outputs before counting new trajectories; the other 1,799 jobs have not been submitted |
+| Ciliberto | [All 65 archive audits](evidence/ciliberto-complete65-audit-20261212.json) cover 7,020 trajectories and 1,755 agreeing branches. All 10,530 comparisons pass. This total includes the two partitions reported earlier. | [134 more archive checks](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) were submitted against the [200 verified receipts](evidence/ciliberto-200-receipt-audit-20261130.json). All 74 selected cases still require a full replay. |
+| Marhl | After [three continuations](evidence/marhl-three-outputs-20261212.json), [695 more archives](evidence/marhl-original695-audit-20261212.json) added 524 complete trajectories. The total is 842 of 1,520. All 354 comparisons across 59 complete branches pass. | 271 trajectories are partial, including [two submitted for continuation](https://github.com/m9h/GRN_ODE/actions/runs/48946666052). Of [407 without outputs](evidence/marhl-terminal-recovery-20261212.json), [64 were submitted for recovery](https://github.com/m9h/GRN_ODE/actions/runs/48947548480). All 12 cases still lack controls. |
+| Rohwer | [511 original archives](evidence/rohwer-terminal-inventory-20261212.json) are accounted for. Partition 23 has a separate recovery. | 208 additional archives await numerical inspection. The inventory alone adds no verified trajectories. |
+| Fuss | [All 33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) verify against their original requests. Together with the 1,785 earlier trajectories, this gives 1,818 of 5,236. | [The next 94 jobs](https://github.com/m9h/GRN_ODE/actions/runs/48946585662) cover 1,713 more requests, including all remaining COPASI requests and Radau requests for previously interrupted branches. Another 1,705 jobs remain unscheduled. |
 
-Archive preservation, a successful job and a software test are different from
-a verified numerical result. None of these recent updates adds a whole-model
-pass or completes the full validation goal. [The fresh status record](evidence/meeting-cloud-status-20261212.json)
-covers only these three submitted runs, not every cloud workflow. No local
-computation worker was resumed during this review.
+[All three follow-up runs passed their Linux checks](evidence/three-batches-20261212.json).
+Their job lists match the submitted selections. They cover 134 archive audits,
+94 Fuss jobs and two Marhl continuations. No results from those new jobs are
+included in the counts above.
+
+The [six original Marhl runs](evidence/marhl-six-original-runs-20261212.json)
+left 407 tasks without an output. Of those, 54 were cancelled before a runner
+started and 353 failed during setup. The [recovery code and evidence](https://github.com/m9h/GRN_ODE/tree/b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5/python/results/catalog-breaking-marhl-terminal-output-20261212)
+passed 365 tests on Linux. We verified the identities of all 64 submitted
+tasks. The remaining 343 have yet to be submitted.
+
+The [251 Ciliberto transfer receipts](evidence/ciliberto-251-receipt-audit-20261212.json)
+cover 610.7 GB. [All 51 additional manifests](evidence/ciliberto-51-fresh-manifests-20261212.json)
+match the saved bytes. We checked [metadata for 255 file chunks](evidence/ciliberto-51-release-metadata-20261212.json)
+without downloading those chunks again. These checks establish which files are
+preserved. The 51 additional archives still need numerical audits.
+
+For the 65 reports above, Ciliberto workers reconstructed and checked the numerical
+arrays in the cloud. The local check verified each returned report against its
+source, input data, original archive, selected branches and reported comparisons.
+It did not repeat the full array comparison locally. The Fuss pilot verifies
+individual trajectories. Complete branches still need independent comparisons
+before the eighteen selected cases can be scored.
 
 The [evidence directory](evidence/) contains the published machine-readable
 records. The [validation guide](kinetics-validation.md) explains the outstanding

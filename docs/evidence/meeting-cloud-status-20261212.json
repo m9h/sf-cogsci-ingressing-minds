@@ -143,6 +143,6 @@
   "new_workflow_dispatches": 0,
   "new_case_recovery_claimed": false,
   "new_whole_model_pass_claimed": false,
-  "raw_snapshot_directory": "/Users/mhough/Workspace/grn-computation-evidence/finished-output-collection-20261211/api",
+  "raw_snapshot_directory": "grn-computation-evidence/finished-output-collection-20261211/api",
   "scope_note": "Only these three accepted runs were refreshed. This is not a fresh inventory of all cloud work."
 }

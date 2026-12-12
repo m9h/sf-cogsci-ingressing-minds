@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-12T07:37:16.973887+00:00",
+  "api_hashes": {
+    "44419997278": {
+      "run": "5af15c839b0e74e86642af0372ab1bf893daf99189ba53b1797ef9391f8e3c62",
+      "jobs": "fe888c47058aeaa76be4adc473118e70ad38790c23b5105c84e594427ab7faef",
+      "artifacts": "bdf9dd449aa46769319f8d60f83374d9680e0cb6eceab11bd29694609a95665a"
+    },
+    "44420020715": {
+      "run": "89a8f4f85e72b045512b34375ee52a627d9c0f1e7d720a6c94a6edd0ca4c1205",
+      "jobs": "0bc59e635786d695ea0a9621353e64471567e2c4e26eff8b550dfc9642ea67c3",
+      "artifacts": "d32ca6840926c4a1ae65c0c3f25e67057c6ac9234b41c57d5b278adb67cc2f7b"
+    }
+  },
+  "selection_sha256": "4ecaa91cbca48275ae20f2600a132821945c90ccf2618603dc61513551c596d2",
+  "previous_plan_sha256": "d70fd50f082a173cac951c227d4ed0675d9dd312904214de94b670a9c48cf543",
+  "bound_partitions": 512,
+  "archives_available": 511,
+  "missing_original": [
+    23
+  ],
+  "previous_identities_matched": 303,
+  "new_archives": 208,
+  "additional_bytes": 19890267692,
+  "additional_numerical_results_claimed": false
+}

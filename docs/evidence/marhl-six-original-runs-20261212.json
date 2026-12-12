@@ -1,0 +1,55 @@
+{
+  "runs": [
+    {
+      "run_id": 44608641889,
+      "conclusion": "failure",
+      "bound_jobs": 257,
+      "artifacts": 157,
+      "previous_artifacts": 71
+    },
+    {
+      "run_id": 44608843472,
+      "conclusion": "failure",
+      "bound_jobs": 257,
+      "artifacts": 186,
+      "previous_artifacts": 71
+    },
+    {
+      "run_id": 44625023792,
+      "conclusion": "failure",
+      "bound_jobs": 257,
+      "artifacts": 212,
+      "previous_artifacts": 70
+    },
+    {
+      "run_id": 44625203552,
+      "conclusion": "failure",
+      "bound_jobs": 257,
+      "artifacts": 173,
+      "previous_artifacts": 66
+    },
+    {
+      "run_id": 44657098734,
+      "conclusion": "failure",
+      "bound_jobs": 257,
+      "artifacts": 203,
+      "previous_artifacts": 66
+    },
+    {
+      "run_id": 44657261295,
+      "conclusion": "failure",
+      "bound_jobs": 241,
+      "artifacts": 167,
+      "previous_artifacts": 59
+    }
+  ],
+  "available": 695,
+  "bytes": 6039131487,
+  "missing": 407,
+  "missing_conclusions": {
+    "cancelled": 54,
+    "failure": 353
+  },
+  "missing_zero_steps": 54,
+  "selection_sha256": "ebd62998c039474af0d740556a745ff27b487654c48e9e9409057e86ac3888c9"
+}

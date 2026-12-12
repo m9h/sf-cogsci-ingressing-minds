@@ -1,0 +1,421 @@
+{
+  "checked_at": "2026-12-12T07:36:46.798602+00:00",
+  "receipt_audit_sha256": "85e1bd96b0ae540bc36d45fdadea9da9545feec540fc68853318a7ae62f7f966",
+  "release_metadata_verification_sha256": "dc3f9ec2f98d9a27213a2eaf1b75b3606909fa706a0670e41ee8e345595e1ebe",
+  "fresh_manifests": 51,
+  "combined_receipts": 251,
+  "all_manifest_bytes_match": true,
+  "verification_errors": [],
+  "new_chunk_downloads": 0,
+  "scientific_pass_claimed": false,
+  "manifests": [
+    {
+      "index": 147,
+      "artifact_id": 14949667609,
+      "asset_id": 810925934,
+      "bytes": 1823,
+      "sha256": "016ac4df25916028edf0a2a9359049db456fe2bc1f0a4bfc25de429ab9c9f432",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14949667609.manifest.json"
+    },
+    {
+      "index": 148,
+      "artifact_id": 14951786964,
+      "asset_id": 811072513,
+      "bytes": 1823,
+      "sha256": "cfe990c1f5ea83cdef810446dd3bb9ca38353931fda89dcb2e4df3fd8212d228",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14951786964.manifest.json"
+    },
+    {
+      "index": 149,
+      "artifact_id": 14951610593,
+      "asset_id": 811086032,
+      "bytes": 1823,
+      "sha256": "64d47e5e9e1995d010fb87905fd3ea59b8f8a6618aa06de610201b95a2e1deb3",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14951610593.manifest.json"
+    },
+    {
+      "index": 150,
+      "artifact_id": 14957961476,
+      "asset_id": 811147236,
+      "bytes": 1823,
+      "sha256": "b51153a1d94c82f6b14d0aa1fa5ff6a096af5e20e4d705481e5b06fd648bf013",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14957961476.manifest.json"
+    },
+    {
+      "index": 151,
+      "artifact_id": 14960387743,
+      "asset_id": 811161697,
+      "bytes": 1823,
+      "sha256": "5336654d3c4f285dfa640198d90db96bcf1590416f46e3fd49b9fd16c64f4999",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14960387743.manifest.json"
+    },
+    {
+      "index": 152,
+      "artifact_id": 14967475208,
+      "asset_id": 811296167,
+      "bytes": 1823,
+      "sha256": "2360dee02705965c6de245637dc32230bb2efca35b5a6aa562a24aa0aa708638",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14967475208.manifest.json"
+    },
+    {
+      "index": 153,
+      "artifact_id": 14973355541,
+      "asset_id": 811350630,
+      "bytes": 1823,
+      "sha256": "dc6172f2d94ec7d18f4860dca9f718b718ce314d5bb28c144149291ae3a19a7d",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14973355541.manifest.json"
+    },
+    {
+      "index": 154,
+      "artifact_id": 14977723634,
+      "asset_id": 811430433,
+      "bytes": 1823,
+      "sha256": "8222372565ea11a02290861e191a1762cfb068358a96ca00d891d5333edd7881",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14977723634.manifest.json"
+    },
+    {
+      "index": 155,
+      "artifact_id": 14975313880,
+      "asset_id": 811434908,
+      "bytes": 1823,
+      "sha256": "6eeac8b059a531ee05514a684c88ae36faedc745ff82a6eaa52d8b8aa7fdb874",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14975313880.manifest.json"
+    },
+    {
+      "index": 156,
+      "artifact_id": 14980084347,
+      "asset_id": 811443191,
+      "bytes": 1823,
+      "sha256": "cea26251ba16c129151933854f4f70490f8ae8f361095d09c344cc547b1ef58c",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14980084347.manifest.json"
+    },
+    {
+      "index": 157,
+      "artifact_id": 14992781192,
+      "asset_id": 811553303,
+      "bytes": 1823,
+      "sha256": "9409f867d4b835354ad32e17c074751d75ca7d42e13088cceb478361b571e96f",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14992781192.manifest.json"
+    },
+    {
+      "index": 158,
+      "artifact_id": 14995556247,
+      "asset_id": 811557859,
+      "bytes": 1823,
+      "sha256": "af772fe5f42099b95f26d6931fb35af9508b507b6aec02b74abadf3866faede8",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14995556247.manifest.json"
+    },
+    {
+      "index": 159,
+      "artifact_id": 14990440980,
+      "asset_id": 811562136,
+      "bytes": 1823,
+      "sha256": "9ed7f1cff15387ac74610a363fb1dc0ecae1d0a7a2bebea0e9aef5c3074dfa47",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g04/artifact-14990440980.manifest.json"
+    },
+    {
+      "index": 160,
+      "artifact_id": 14998628285,
+      "asset_id": 811839924,
+      "bytes": 1823,
+      "sha256": "600e09c064a2232c5513fc2d2a66fff3ce1810da45cf2d871bf4e4385eb69b15",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-14998628285.manifest.json"
+    },
+    {
+      "index": 161,
+      "artifact_id": 15002142827,
+      "asset_id": 811892429,
+      "bytes": 1823,
+      "sha256": "36ea11eac28c3bc72d634a134362615310de9807e84f006dcc447a456173d042",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15002142827.manifest.json"
+    },
+    {
+      "index": 162,
+      "artifact_id": 15000893094,
+      "asset_id": 811914046,
+      "bytes": 1823,
+      "sha256": "8410dee3aa8b8410947a7f0b1c99f6ebd0d4d39b53d9d5195bab9227e013dd34",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15000893094.manifest.json"
+    },
+    {
+      "index": 163,
+      "artifact_id": 15002925179,
+      "asset_id": 811926880,
+      "bytes": 1823,
+      "sha256": "b626e420e99d594a16a84bda050934b3427195611d982c4e376f628fca083379",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15002925179.manifest.json"
+    },
+    {
+      "index": 164,
+      "artifact_id": 15024395618,
+      "asset_id": 811932445,
+      "bytes": 1823,
+      "sha256": "53c29c8d5497168fe15b0670685b480a54654e21c1815ceef7c005e6bc96175d",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15024395618.manifest.json"
+    },
+    {
+      "index": 165,
+      "artifact_id": 15017268594,
+      "asset_id": 811943804,
+      "bytes": 1823,
+      "sha256": "487c71dd420cbe7dcca70d8925aecf963a1ca80cc3fe753016f75d9dfb265454",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15017268594.manifest.json"
+    },
+    {
+      "index": 166,
+      "artifact_id": 15026341031,
+      "asset_id": 811958981,
+      "bytes": 1823,
+      "sha256": "8706528872d6e7f524331f16e65a2118390f97ccfa19f07e78542bb66cae6521",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15026341031.manifest.json"
+    },
+    {
+      "index": 167,
+      "artifact_id": 15033953824,
+      "asset_id": 812170324,
+      "bytes": 1823,
+      "sha256": "7a2cdbc772dda07c2b67b79345902a2ac5a9a8270a6b5bd3b640a573d5066175",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15033953824.manifest.json"
+    },
+    {
+      "index": 168,
+      "artifact_id": 15051005296,
+      "asset_id": 812203499,
+      "bytes": 1823,
+      "sha256": "307cf9c2657ea7d30b21ef454a9f65cfe212d9879b3c481305da5cd651166326",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15051005296.manifest.json"
+    },
+    {
+      "index": 169,
+      "artifact_id": 15058420723,
+      "asset_id": 812278703,
+      "bytes": 1823,
+      "sha256": "4c931176e0b96d95da5d8e3ff5a0ac495429f5ed91b44578043daa918814495a",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15058420723.manifest.json"
+    },
+    {
+      "index": 170,
+      "artifact_id": 15066660357,
+      "asset_id": 812315733,
+      "bytes": 1823,
+      "sha256": "f69294ff7bcc8dce49895decdc5178fe3f9f5a8e60a98ebaca416f0e2744ff2e",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15066660357.manifest.json"
+    },
+    {
+      "index": 171,
+      "artifact_id": 15064818397,
+      "asset_id": 812377678,
+      "bytes": 1823,
+      "sha256": "75d0fff887a41b8cbec3dc642e562690d9223e89eb8f2a3cd23461be4159be58",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15064818397.manifest.json"
+    },
+    {
+      "index": 172,
+      "artifact_id": 15070349613,
+      "asset_id": 812390259,
+      "bytes": 1823,
+      "sha256": "efc6e5e8075849043b868ddae9dfd84e328b8574ab895bf2b94b54ba62f70525",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15070349613.manifest.json"
+    },
+    {
+      "index": 173,
+      "artifact_id": 15069316788,
+      "asset_id": 812526509,
+      "bytes": 1823,
+      "sha256": "9e15d330c58e95111c2d4cd619ad8dfb3880f471cd4b5ff2a6bc57324bd39771",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15069316788.manifest.json"
+    },
+    {
+      "index": 174,
+      "artifact_id": 15074838655,
+      "asset_id": 812545169,
+      "bytes": 1823,
+      "sha256": "4f8935e40cd011db63112f95d27ba4fd256e84326bd8747382f1abd54d07322b",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15074838655.manifest.json"
+    },
+    {
+      "index": 175,
+      "artifact_id": 15081055628,
+      "asset_id": 812723063,
+      "bytes": 1823,
+      "sha256": "c7b6c0bdc98786dbd4c2510b8feb7ec5cc87076732d52c5b05ddc0324a0f97aa",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15081055628.manifest.json"
+    },
+    {
+      "index": 176,
+      "artifact_id": 15084437600,
+      "asset_id": 812729867,
+      "bytes": 1823,
+      "sha256": "a7c6260890674a43dbab8aa2485df9cb2fe6b08aafc10cc014b8c6e3b7c62d7a",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15084437600.manifest.json"
+    },
+    {
+      "index": 177,
+      "artifact_id": 15088595791,
+      "asset_id": 812754916,
+      "bytes": 1823,
+      "sha256": "36b65678b74c1e1d895c82e8b0283548fb1d39b478f47688191b947440e9b68f",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15088595791.manifest.json"
+    },
+    {
+      "index": 178,
+      "artifact_id": 15097946023,
+      "asset_id": 812793640,
+      "bytes": 1823,
+      "sha256": "69d3b29018bcf179b15d9a3fe8c147aac5ae977b1360a9610f4ba8f9df2dd2da",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15097946023.manifest.json"
+    },
+    {
+      "index": 179,
+      "artifact_id": 15096537145,
+      "asset_id": 812924935,
+      "bytes": 1823,
+      "sha256": "a2953ee481fcf61f7ee4a63e83e6c11cdfaba127d2537633f32d42e30ab158d6",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15096537145.manifest.json"
+    },
+    {
+      "index": 180,
+      "artifact_id": 15099877016,
+      "asset_id": 813056145,
+      "bytes": 1823,
+      "sha256": "5fc7b03c2d6b049f5d56114997373a38ce3f5071d73e361d3c9e54c9d808f3fc",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15099877016.manifest.json"
+    },
+    {
+      "index": 181,
+      "artifact_id": 15101057267,
+      "asset_id": 813091926,
+      "bytes": 1823,
+      "sha256": "1a092108c2177db6f721c64d46c88815f4388411585edf7a46e42f07820e6cb9",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15101057267.manifest.json"
+    },
+    {
+      "index": 182,
+      "artifact_id": 15115100078,
+      "asset_id": 813125140,
+      "bytes": 1823,
+      "sha256": "4b154aadab2e15f3c305b938a1cf57f95731ba8dff845e9251400ab1f27862d2",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15115100078.manifest.json"
+    },
+    {
+      "index": 183,
+      "artifact_id": 15107931891,
+      "asset_id": 813122454,
+      "bytes": 1823,
+      "sha256": "c4f14ae602a9016b4435e0bea67863dab1a75d185c411c320ba36e223040c1f7",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15107931891.manifest.json"
+    },
+    {
+      "index": 184,
+      "artifact_id": 15116072482,
+      "asset_id": 813151576,
+      "bytes": 1823,
+      "sha256": "c47fac545f8d804cbe862acc66342f9de6e7dfef34cc5c9f0d38413b71a331a0",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15116072482.manifest.json"
+    },
+    {
+      "index": 185,
+      "artifact_id": 15114725577,
+      "asset_id": 813211644,
+      "bytes": 1823,
+      "sha256": "c5546703457537193622e37a390847ce2d385303dd56be12ddeb6ab339136664",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15114725577.manifest.json"
+    },
+    {
+      "index": 186,
+      "artifact_id": 15122285344,
+      "asset_id": 813329725,
+      "bytes": 1823,
+      "sha256": "caf501ae214abe0c94d8761b64cda3260d615b67c7b187dfca0d36bfb2c2315c",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15122285344.manifest.json"
+    },
+    {
+      "index": 187,
+      "artifact_id": 15124360382,
+      "asset_id": 813526020,
+      "bytes": 1823,
+      "sha256": "f6f2a63905be04e944b6199ea8206896398cf22f17bec5a9ba7259ff693b81a4",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15124360382.manifest.json"
+    },
+    {
+      "index": 188,
+      "artifact_id": 15128405533,
+      "asset_id": 813540075,
+      "bytes": 1823,
+      "sha256": "816b953bc0e640d5818a64dbba861b1aa0f3e3ff4131b67afb697e9403cfd3cc",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15128405533.manifest.json"
+    },
+    {
+      "index": 189,
+      "artifact_id": 15132374541,
+      "asset_id": 813580718,
+      "bytes": 1823,
+      "sha256": "7ca7aac8e49d1a22b06386e1e077e8564c178b38ceb1c8861d188939d56a32db",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15132374541.manifest.json"
+    },
+    {
+      "index": 190,
+      "artifact_id": 15142656870,
+      "asset_id": 813597328,
+      "bytes": 1823,
+      "sha256": "d979462697e85c8ddfc85803cbbf478c765ac2dbf3361cbccc025fcc9b00604d",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15142656870.manifest.json"
+    },
+    {
+      "index": 191,
+      "artifact_id": 15147658627,
+      "asset_id": 813616417,
+      "bytes": 1823,
+      "sha256": "0b48aa62d8c814027376c220d74c19640235eafef0a95cd1fd5726316c7e7599",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g05/artifact-15147658627.manifest.json"
+    },
+    {
+      "index": 192,
+      "artifact_id": 15147601029,
+      "asset_id": 813638849,
+      "bytes": 1823,
+      "sha256": "4c00344c37515a814a92b825e85f03cc9749b62cf590cb9e13977df5d3e7094e",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g06/artifact-15147601029.manifest.json"
+    },
+    {
+      "index": 193,
+      "artifact_id": 15153192672,
+      "asset_id": 813643727,
+      "bytes": 1823,
+      "sha256": "0c7c793b0d6b16c21189a70d500ac2186dc06ef183168ab0561af43b29368e4c",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g06/artifact-15153192672.manifest.json"
+    },
+    {
+      "index": 195,
+      "artifact_id": 15157701587,
+      "asset_id": 813723432,
+      "bytes": 1823,
+      "sha256": "ad421affae0f608effd536bd3cfe98297c22a2dccbaf58459f48fa92a1d5c6fa",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g06/artifact-15157701587.manifest.json"
+    },
+    {
+      "index": 196,
+      "artifact_id": 15158027553,
+      "asset_id": 813745229,
+      "bytes": 1823,
+      "sha256": "3a30a8569fa88e74192b31ef3025a596337fe3b1981cbef18b25b8cab8fbc136",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g06/artifact-15158027553.manifest.json"
+    },
+    {
+      "index": 197,
+      "artifact_id": 15152413725,
+      "asset_id": 813757666,
+      "bytes": 1823,
+      "sha256": "67f9622df83df88239b446be5adbabda2135f2312dac4812f8c90455cb9e05e1",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g06/artifact-15152413725.manifest.json"
+    },
+    {
+      "index": 198,
+      "artifact_id": 15163397386,
+      "asset_id": 813761097,
+      "bytes": 1823,
+      "sha256": "c0cb32e9d90896e0426652b9e50d05c6424e96edfe1436f16f3b19c5ab55a163",
+      "url": "https://github.com/m9h/GRN_ODE/releases/download/kinetics-ciliberto-archives-20261126-g06/artifact-15163397386.manifest.json"
+    }
+  ]
+}
