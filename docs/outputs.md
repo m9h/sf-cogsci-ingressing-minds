@@ -61,6 +61,11 @@ The baseline report includes per-model errors and initial/final values. Full
 compressed baseline trajectories are excluded from git and can be regenerated
 with the guide's commands.
 
+In the [three open Vilar cases](vilar-paired.md), the two refined solvers
+agree on all seven response classifications. One delayed effect is 732.66
+in one calculation and 812.94 in the other. That difference matters if
+we want to predict how much the response will change.
+
 ## What the current cloud work produces
 
 **Verified on 12 December 2026 UTC.** No new whole-model pass has been added.
@@ -69,10 +74,10 @@ still need computation.
 
 | Model | Verified results | Remaining work |
 |---|---|---|
-| Ciliberto | [91 of 256 archive reports](evidence/ciliberto-91-union-20261212.json) cover 9,828 trajectories. All 14,742 comparisons across those 2,457 branches pass. | 114 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [51 further checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
-| Marhl | [Six recovery outputs](evidence/marhl-pilot-six-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 848 of 1,520. All 360 comparisons across 60 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. All 12 cases still lack controls. |
+| Ciliberto | [98 of 256 archive reports](evidence/ciliberto-98-union-20261212.json) cover 10,584 trajectories. All 15,876 comparisons across those 2,646 branches pass. | 107 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [51 further checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
+| Marhl | [Nine recovery outputs](evidence/marhl-pilot-nine-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 851 of 1,520. All 360 comparisons across 60 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. All 12 cases still lack controls. |
 | Rohwer | [All 208 additional archives](evidence/rohwer-original208-audit-20261212.json) add 5,740 trajectories. That gives 16,303 trajectories and 3,746 diagnostic outcomes overall. | 7,928 branches still lack a final outcome. The [solver comparison](kinetics-validation.md#where-the-rohwer-solvers-disagree) explains the remaining mismatches in this batch. |
-| Fuss | [24 jobs](evidence/fuss-followup24-20261212.json) add 768 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 2,586 of 5,236. | The 24 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
+| Fuss | [31 jobs](evidence/fuss-followup31-20261212.json) add 992 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 2,810 of 5,236. | The 31 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
 
 These counts include only results verified at each linked snapshot. They
 exclude queued jobs and outputs that arrived later. The [first three runs](evidence/three-batches-20261212.json)
@@ -96,9 +101,9 @@ and [metadata for 255 chunks](evidence/ciliberto-51-release-metadata-20261212.js
 The [archive worker](https://github.com/m9h/GRN_ODE/tree/4e5ebcb2362f969f1006144e102adaee483a1f87/python/results/catalog-breaking-ciliberto-release-audit-20261129)
 downloads the actual chunks, reconstructs each archive and checks the arrays
 in the cloud. To reconcile the results we checked the reports against each
-original branch list and excluded duplicate partitions. The 91 reports
+original branch list and excluded duplicate partitions. The 98 reports
 comprise the pilot, [65 original reports](evidence/ciliberto-complete65-audit-20261212.json),
-[20 subsequent reports](evidence/ciliberto-expanded20-20261212.json), separately
+[27 subsequent reports](evidence/ciliberto-expanded27-20261212.json), separately
 preserved partitions 0, 194, 200 and 201, and recovered partition 43. This
 reconciliation used the saved numerical audits without repeating integrations.
 

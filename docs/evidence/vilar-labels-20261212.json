@@ -1,0 +1,567 @@
+{
+  "case_recovery_claimed": false,
+  "diagnostic_only": {
+    "DAp__up--DR__up": {
+      "mismatches": {
+        "paired_delayed": {
+          "partition": 15,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 44,
+            "scipy_refined": 36
+          }
+        },
+        "paired_normal": {
+          "partition": 5,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 44,
+            "scipy_refined": 39
+          }
+        },
+        "paired_sham": {
+          "partition": 12,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 44,
+            "scipy_refined": 38
+          }
+        }
+      },
+      "responses": {
+        "DA": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "below_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": false,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": true,
+            "ucs_direction": -1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": 812.9422804322426,
+              "normal": 626.7889036026893
+            },
+            "scipy_refined": {
+              "delayed": 732.6584207818523,
+              "normal": 610.2484366348156
+            }
+          }
+        },
+        "DRp": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "below_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": true,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": true,
+            "ucs_direction": 1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": 334.2576054201713,
+              "normal": 295.5833384493705
+            },
+            "scipy_refined": {
+              "delayed": 325.5901727365448,
+              "normal": 294.31800303925246
+            }
+          }
+        },
+        "MR": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "below_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": true,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": true,
+            "ucs_direction": 1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": 33339.8104197168,
+              "normal": 26144.979883308002
+            },
+            "scipy_refined": {
+              "delayed": 32472.146172827852,
+              "normal": 25550.487963396175
+            }
+          }
+        },
+        "R": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "below_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 0,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": 1,
+                "none": 1,
+                "ucs": 1
+              },
+              "interaction_direction": 1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": false,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": true,
+            "ucs_direction": -1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": 860241.2873006127,
+              "normal": 709382.9037693558
+            },
+            "scipy_refined": {
+              "delayed": 822406.4725197116,
+              "normal": 690947.6602965387
+            }
+          }
+        }
+      }
+    },
+    "DAp__up--DRp__up": {
+      "mismatches": {
+        "paired_delayed": {
+          "partition": 7,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 33,
+            "scipy_refined": 2
+          }
+        },
+        "paired_normal": {
+          "partition": 3,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 37,
+            "scipy_refined": 1
+          }
+        },
+        "paired_sham": {
+          "partition": 13,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 24,
+            "scipy_refined": 0
+          }
+        }
+      },
+      "responses": {
+        "DA": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": -1,
+                "none": 1,
+                "paired": -1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": -1,
+                "none": -1,
+                "ucs": -1
+              },
+              "interaction_direction": -1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "joint_exposure_candidate",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": -1,
+                "none": 1,
+                "paired": -1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": -1,
+                "none": -1,
+                "ucs": -1
+              },
+              "interaction_direction": -1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": true,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": true,
+            "ucs_direction": -1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": -1305.3690569930059,
+              "normal": -1411.2091943612566
+            },
+            "scipy_refined": {
+              "delayed": -1305.2283931719371,
+              "normal": -1411.109628083885
+            }
+          }
+        }
+      }
+    },
+    "DAp__up--MR__up": {
+      "mismatches": {
+        "paired_delayed": {
+          "partition": 10,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 0,
+            "scipy_refined": 0
+          }
+        },
+        "paired_normal": {
+          "partition": 14,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 0,
+            "scipy_refined": 0
+          }
+        },
+        "paired_sham": {
+          "partition": 6,
+          "window_means_outside_tolerance_of_192": {
+            "roadrunner_refined": 0,
+            "scipy_refined": 0
+          }
+        }
+      },
+      "responses": {
+        "DA": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "cue_response_without_joint_specificity",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 1,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": -1,
+                "none": -1,
+                "ucs": -1
+              },
+              "interaction_direction": -1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "cue_response_without_joint_specificity",
+              "cs_history_direction": 1,
+              "cue_directions": {
+                "cs": 1,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": -1,
+                "none": -1,
+                "ucs": -1
+              },
+              "interaction_direction": -1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": false,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": true,
+            "ucs_direction": -1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": 0.009891790979195826,
+              "normal": 0.009731673184751752
+            },
+            "scipy_refined": {
+              "delayed": 0.009891814789060753,
+              "normal": 0.009731696303418691
+            }
+          }
+        },
+        "DR": {
+          "common_controlled_labels": {
+            "delayed": {
+              "category": "cue_response_without_joint_specificity",
+              "cs_history_direction": -1,
+              "cue_directions": {
+                "cs": 1,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": -1,
+                "none": -1,
+                "ucs": -1
+              },
+              "interaction_direction": -1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            },
+            "normal": {
+              "category": "cue_response_without_joint_specificity",
+              "cs_history_direction": 1,
+              "cue_directions": {
+                "cs": 1,
+                "none": 1,
+                "paired": 1,
+                "ucs": 1
+              },
+              "difference_directions": {
+                "cs": -1,
+                "none": -1,
+                "ucs": -1
+              },
+              "interaction_direction": -1,
+              "recall_category": "retained_half",
+              "ucs_history_direction": 1
+            }
+          },
+          "common_paper_like_labels": {
+            "association": false,
+            "cs_direction": 0,
+            "delayed_cue_candidate": false,
+            "long_recall": false,
+            "matlab_later_relaxation_candidate": false,
+            "pairing_memory": false,
+            "pairing_memory_without_ucs_memory": false,
+            "pretest": true,
+            "short_recall": false,
+            "transfer": false,
+            "ucs_direction": -1,
+            "ucs_memory": true
+          },
+          "paired_cue_effects": {
+            "roadrunner_refined": {
+              "delayed": 1.0149175467363415e-05,
+              "normal": 9.984894332991271e-06
+            },
+            "scipy_refined": {
+              "delayed": 1.01492108974652e-05,
+              "normal": 9.984928875865332e-06
+            }
+          }
+        }
+      }
+    }
+  },
+  "incomplete_precision_controls": {
+    "11": [
+      "DA__up--DAp__down",
+      "ucs_delayed"
+    ],
+    "16": [
+      "DA__up--DAp__down",
+      "ucs_normal"
+    ],
+    "8": [
+      "DA__up--DRp__down",
+      "ucs_delayed"
+    ],
+    "9": [
+      "DA__up--DRp__down",
+      "ucs_normal"
+    ]
+  },
+  "model": "BIOMD0000000035",
+  "reference_scores_reproduced": {
+    "DA__up--DAp__down": [
+      "DR"
+    ],
+    "DA__up--DR__up": [
+      "DRp",
+      "MR",
+      "R"
+    ],
+    "DA__up--DRp__down": [
+      "C"
+    ]
+  },
+  "revision": "00f7a294c41cea036de3287a9214ea6b2035e194"
+}

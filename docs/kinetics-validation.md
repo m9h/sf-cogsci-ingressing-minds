@@ -148,7 +148,7 @@ unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
 matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux-gate-20261130.json).
 [All 33 pilot outputs now verify](evidence/fuss-pilot-results-20261212.json).
 A subsequent batch schedules another 1,713 requests across 94 jobs.
-The [first 24 follow-up outputs](evidence/fuss-followup24-20261212.json) add 768
+The [first 31 follow-up outputs](evidence/fuss-followup31-20261212.json) add 992
 complete trajectories. Another 1,705 jobs remain unscheduled. Individual requests could still
 exceed a hosted runner's time limit.
 
