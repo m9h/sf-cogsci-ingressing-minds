@@ -161,7 +161,7 @@ unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
 matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux-gate-20261130.json).
 [All 33 pilot outputs now verify](evidence/fuss-pilot-results-20261212.json).
 A subsequent batch schedules another 1,713 requests across 94 jobs.
-The [first 39 follow-up outputs](evidence/fuss-followup39-20261212.json) add 1,248
+The [first 41 follow-up outputs](evidence/fuss-followup41-20261212.json) add 1,312
 complete trajectories. Another 1,705 jobs remain unscheduled. Individual requests could still
 exceed a hosted runner's time limit.
 
@@ -179,21 +179,21 @@ controls and unfinished trajectories cannot be counted as validated cases.
 ## What the Fuss comparisons establish
 
 For [BIOMD0000000069](https://github.com/m9h/GRN_ODE/blob/57cf4c983fb60d46cda18d4e3d2c9b2a49304e64/python/models/BIOMD0000000069.xml),
-we reloaded 1,785 original trajectories and 1,281 later ones. We checked the
+we reloaded 1,785 original trajectories and 1,345 later ones. We checked the
 identity of each file, observation times, solver settings and 12 measured
-variables. **All 3,268 available pairs agreed within tolerance.** The
-[summary](evidence/fuss-pairs-current-20261212.json) separates comparisons across
+variables. **All 3,300 available pairs agreed within tolerance.** The
+[summary](evidence/fuss-pairs-41-20261212.json) separates comparisons across
 solvers from comparisons between settings of the same solver.
 
 | Available trajectories for one experimental history | Histories | Pairs checked |
 |---|---:|---:|
 | COPASI and SciPy Radau, each at two settings | 427 | 2,562 |
 | Both COPASI settings and one Radau run | 18 | 54 |
-| Both COPASI settings only | 652 | 652 |
-| None yet | 212 | 0 |
+| Both COPASI settings only | 684 | 684 |
+| None yet | 180 | 0 |
 
 Only **445 of 1,309 histories** have an independent solver comparison.
-For 652 others we can say how sensitive COPASI is to its own settings.
+For 684 others we can say how sensitive COPASI is to its own settings.
 The largest difference was between the two COPASI settings for `srco`
 at time 2074.30001. It reached 97.35% of the allowed difference, using
 the same error rule as the [Rohwer comparison](#where-the-rohwer-solvers-disagree).
@@ -203,10 +203,10 @@ All 18 cases still require the full protocol and controls.
 
 The [initial log](evidence/fuss-pairs-20261212.jsonl.gz) has one JSON
 record per history with trajectory hashes, missing solver requests, and
-the maximum error for each measured variable. The [80 additions](evidence/fuss-pairs-additions-20261212.jsonl.gz)
-fill previously empty histories. The first replay computed 3,188 pairs
+the maximum error for each measured variable. The [first 80 additions](evidence/fuss-pairs-additions-20261212.jsonl.gz)
+and [next 32](evidence/fuss-pairs-additions41-20261212.jsonl.gz) fill previously empty histories. The first replay computed 3,188 pairs
 from the raw arrays. Matching input hashes let us carry those results
-forward and compute the 80 new COPASI comparisons. From the hub root, check
+forward and compute the 112 new COPASI comparisons. From the hub root, check
 the log hash, pair selection, maxima and totals with the standard library.
 
 ```sh
@@ -220,14 +220,14 @@ files. Use a clean GRN_ODE checkout at
 `57cf4c983fb60d46cda18d4e3d2c9b2a49304e64` with its Python dependencies,
 the 32 original evidence directories named `partition-0` through
 `partition-31`, and the retained [collector](https://github.com/m9h/GRN_ODE/blob/57cf4c983fb60d46cda18d4e3d2c9b2a49304e64/python/scripts/collect_fuss_requests.py)
-output matching the [41 verified jobs](evidence/fuss-followup39-20261212.json).
+output matching the [43 verified jobs](evidence/fuss-followup41-20261212.json).
 The collection includes the two pilot jobs. Its JSON and extracted evidence
 are stored outside this hub. Use a new output filename.
 
 ```sh
 ../GRN_ODE/python/.venv/bin/python -B scripts/inspect_fuss_pairs.py \
   ../GRN_ODE /path/to/collection/collection.json \
-  docs/evidence/fuss-followup39-20261212.json comparisons.jsonl \
+  docs/evidence/fuss-followup41-20261212.json comparisons.jsonl \
   --originals /path/to/originals > replay.json
 ```
 

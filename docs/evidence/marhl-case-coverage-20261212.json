@@ -1,0 +1,105 @@
+{
+  "agreeing_histories": 61,
+  "audit_sha256": "4d4e93f2d8d1b14c8e0189e263426d37ad63ecb60f4ede00eead4c07b94e21fc",
+  "cases": {
+    "CaER__down--CaM__down": {
+      "checkpointed": 1,
+      "pending": 47,
+      "required": 144,
+      "verified": 96
+    },
+    "CaER__up--CaM__down": {
+      "checkpointed": 31,
+      "pending": 38,
+      "required": 144,
+      "verified": 75
+    },
+    "CaM__down--CaER__down": {
+      "checkpointed": 0,
+      "pending": 25,
+      "required": 144,
+      "verified": 119
+    },
+    "CaM__down--CaPr__down": {
+      "checkpointed": 1,
+      "pending": 30,
+      "required": 144,
+      "verified": 113
+    },
+    "CaM__down--Pr__down": {
+      "checkpointed": 3,
+      "pending": 25,
+      "required": 144,
+      "verified": 116
+    },
+    "CaM__down--Pr__up": {
+      "checkpointed": 7,
+      "pending": 30,
+      "required": 144,
+      "verified": 107
+    },
+    "CaM__up--CaPr__down": {
+      "checkpointed": 55,
+      "pending": 40,
+      "required": 176,
+      "verified": 81
+    },
+    "CaM__up--CaPr__up": {
+      "checkpointed": 54,
+      "pending": 46,
+      "required": 176,
+      "verified": 76
+    },
+    "CaM__up--Ca_cyt__down": {
+      "checkpointed": 53,
+      "pending": 45,
+      "required": 176,
+      "verified": 78
+    },
+    "CaM__up--Pr__down": {
+      "checkpointed": 53,
+      "pending": 43,
+      "required": 176,
+      "verified": 80
+    },
+    "CaM__up--Pr__up": {
+      "checkpointed": 50,
+      "pending": 46,
+      "required": 176,
+      "verified": 80
+    },
+    "Ca_cyt__up--CaM__down": {
+      "checkpointed": 29,
+      "pending": 41,
+      "required": 144,
+      "verified": 74
+    }
+  },
+  "checked_at": "2026-12-12T08:41:02.706720+00:00",
+  "checked_comparisons": 366,
+  "collection_sha256": "ec6a03142480d149b892a57d90cb1a413761eb51bc94085c2a8ce6d97992857b",
+  "different_integrator_family_claimed": false,
+  "histories_by_number_of_cases": {
+    "1": 352,
+    "2": 3,
+    "3": 1,
+    "4": 11,
+    "5": 11,
+    "12": 1
+  },
+  "model_id": "BIOMD0000000039",
+  "raw_arrays_reintegrated": false,
+  "selected_cases_passed": 0,
+  "unique_tasks": {
+    "checkpointed": 269,
+    "pending": 392,
+    "required": 1520,
+    "verified": 859
+  },
+  "untreated_control": {
+    "checkpointed": 0,
+    "pending": 0,
+    "required": 4,
+    "verified": 4
+  }
+}

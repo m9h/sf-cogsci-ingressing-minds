@@ -63,7 +63,7 @@ def apply_additions(raw, additions):
     for line in additions.splitlines(keepends=True):
         row = json.loads(line)
         bid = row["branch_id"]
-        require(bid not in replacement and set(row["traces"]) == {"copasi", "copasi_refined"},
+        require(bid not in replacement and set(row["traces"]) <= set(LABELS),
                 "Duplicate branch or unexpected new traces")
         replacement[bid] = line
     result = []
@@ -71,8 +71,13 @@ def apply_additions(raw, additions):
         row = json.loads(line)
         bid = row["branch_id"]
         if bid in replacement:
-            require(not row["traces"] and not row["comparisons"], "Would overwrite a prior result")
             line = replacement.pop(bid)
+            new = json.loads(line)
+            require(row["traces"].items() < new["traces"].items(),
+                    "Update must add a trace and preserve every prior hash")
+            require(all(new["comparisons"].get(key) == value
+                        for key, value in row["comparisons"].items()),
+                    "Would overwrite a prior comparison")
         result.append(line)
     require(not replacement, "Unknown branch in update")
     return b"".join(result)
@@ -85,16 +90,28 @@ if __name__ == "__main__":
             report["verified_arrays"] == source["combined_complete_arrays"], "Wrong collection")
     raw = gzip.decompress((ROOT / "fuss-pairs-20261212.jsonl.gz").read_bytes())
     n, total = check(report, raw)
-    updated = json.loads((ROOT / "fuss-pairs-current-20261212.json").read_bytes())
-    followup = json.loads((ROOT / "fuss-followup39-20261212.json").read_bytes())
-    additions = gzip.decompress((ROOT / "fuss-pairs-additions-20261212.jsonl.gz").read_bytes())
-    require(updated["collection_sha256"] == followup["collection_sha256"] and
-            updated["verified_arrays"] == followup["combined_complete_arrays"] and
-            followup["prior_collection_sha256"] == report["collection_sha256"] and
-            all(j in followup["verified_jobs"] for j in source["verified_jobs"]) and
-            updated["carried_forward_pairs"] == total and
-            updated["recomputed_pairs"] == updated["recomputed_histories"] == len(additions.splitlines()),
-            "Invalid update provenance")
-    n, current = check(updated, apply_additions(raw, additions))
-    require(current == total + updated["recomputed_pairs"], "Wrong change in total")
-    print(f"Checked {n} branch records and {current} saved comparisons.")
+    # The numerical replay always compares against the first retained log.
+    # Archive checks and compact changes to the log use the immediate parent.
+    base = {r["branch_id"]: r for r in map(json.loads, raw.splitlines())}
+    for jobs, name, delta in [(39, "current", "additions"), (41, "41", "additions41")]:
+        updated = json.loads((ROOT / f"fuss-pairs-{name}-20261212.json").read_bytes())
+        followup = json.loads((ROOT / f"fuss-followup{jobs}-20261212.json").read_bytes())
+        additions = gzip.decompress((ROOT / f"fuss-pairs-{delta}-20261212.jsonl.gz").read_bytes())
+        require(updated["collection_sha256"] == followup["collection_sha256"] and
+                updated["verified_arrays"] == followup["combined_complete_arrays"] and
+                followup["prior_collection_sha256"] == source["collection_sha256"] and
+                followup["verified_reused_payloads"] == len(source["verified_jobs"]) and
+                len(followup["verified_jobs"]) == jobs + 2 and
+                all(j in followup["verified_jobs"] for j in source["verified_jobs"]) and
+                all(updated[k] == report[k] for k in ("acceptance", "revision", "binding_sha256", "requests")),
+                "Invalid update provenance")
+        raw = apply_additions(raw, additions)
+        n, total = check(updated, raw)
+        changed = [row for row in map(json.loads, raw.splitlines())
+                   if row["traces"] != base[row["branch_id"]]["traces"]]
+        replayed = sum(len(row["comparisons"]) for row in changed)
+        require(len(changed) == updated["recomputed_histories"] and
+                replayed == updated["recomputed_pairs"] and
+                total - replayed == updated["carried_forward_pairs"], "Wrong replay counts")
+        source = followup
+    print(f"Checked {n} branch records and {total} saved comparisons.")

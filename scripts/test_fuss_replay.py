@@ -42,6 +42,19 @@ class CollectionTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check(summary, raw)
 
+    def test_extend_existing_history(self):
+        previous = {"branch_id": "a", "traces": {"copasi": "c", "copasi_refined": "r"},
+                    "comparisons": {"copasi_vs_copasi_refined": {"passed": True}}}
+        raw = json.dumps(previous).encode()
+        updated = {**previous, "traces": {**previous["traces"], "scipy": "s"}}
+        payload = json.dumps(updated).encode()
+        self.assertEqual(apply_additions(raw, payload), payload)
+        for bad in (previous, {**updated, "comparisons": {}},
+                    {**updated, "traces": {**updated["traces"], "copasi": "changed"}},
+                    {**updated, "branch_id": "unknown"}):
+            with self.assertRaises(ValueError):
+                apply_additions(raw, json.dumps(bad).encode())
+
     def test_interval_order(self):
         from fuss_shared_intervals import common
         from struct import pack

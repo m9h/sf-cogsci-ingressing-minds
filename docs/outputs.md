@@ -74,10 +74,10 @@ still need computation.
 
 | Model | Verified results | Remaining work |
 |---|---|---|
-| Ciliberto | [106 of 256 archive reports](evidence/ciliberto-106-union-20261212.json) cover 11,448 trajectories. All 17,172 comparisons across those 2,862 branches pass. | 104 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [46 of the final 51 checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
-| Marhl | [Thirteen recovery outputs](evidence/marhl-thirteen-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 855 of 1,520. All 360 comparisons across 60 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. [Two more cases](#why-a-complete-trajectory-can-leave-a-case-open) have new recovery requests. All 12 cases still lack controls. |
+| Ciliberto | [110 of 256 archive reports](evidence/ciliberto-110-union-20261212.json) cover 11,880 trajectories. All 17,820 comparisons across those 2,970 branches pass. | 102 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [44 of the final 51 checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
+| Marhl | [Seventeen recovery outputs](evidence/marhl-seventeen-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 859 of 1,520. All 366 comparisons across 61 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. [Two more cases](#why-a-complete-trajectory-can-leave-a-case-open) have new recovery requests. All 12 cases still lack controls. |
 | Rohwer | [All 208 additional archives](evidence/rohwer-original208-audit-20261212.json) add 5,740 trajectories. The [combined audit](evidence/rohwer-combined-coverage-20261212.json) verified 16,303 trajectories and 3,746 diagnostic outcomes overall. | 7,928 branches still lack a final outcome. The [solver comparison](kinetics-validation.md#where-the-rohwer-solvers-disagree) explains the remaining mismatches in this batch. |
-| Fuss | [39 jobs](evidence/fuss-followup39-20261212.json) add 1,248 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 3,066 of 5,236. [445 histories have cross-solver comparisons](kinetics-validation.md#what-the-fuss-comparisons-establish). | The 39 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
+| Fuss | [41 jobs](evidence/fuss-followup41-20261212.json) add 1,312 trajectories to [33 pilot trajectories](evidence/fuss-pilot-results-20261212.json) and the original 1,785. That makes 3,130 of 5,236. [445 histories have cross-solver comparisons](kinetics-validation.md#what-the-fuss-comparisons-establish). | The 41 jobs are part of a [94-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946585662). Another 1,705 jobs remain unscheduled. All 18 cases still require independent comparisons. |
 
 These counts include only results verified at each linked snapshot. They
 exclude queued jobs and outputs that arrived later. The [first three runs](evidence/three-batches-20261212.json)
@@ -90,10 +90,10 @@ One Marhl case requires 36 experimental histories, each evaluated four ways.
 Of those 144 trajectories, 111 were complete when the recovery began. Five
 were already in the first batch. We selected exactly the other 28 from the
 [missing outputs](evidence/marhl-terminal-recovery-20261212.json). The case
-still needs the comparisons, controls and final scoring. At the last check, 116 of the 144 were complete.
+still needs the comparisons, controls and final scoring. At the last check, 119 of the 144 were complete.
 
 The [next two cases](evidence/marhl-three-cases-20261212.json) each have
-one interrupted high-precision run. The remaining work breaks down as follows.
+one interrupted high-precision run. The table records the counts at submission.
 
 | Case | Complete out of 144 | Previously submitted and pending | New requests | Checkpoint to resume |
 |---|---:|---:|---:|---|
@@ -101,10 +101,24 @@ one interrupted high-precision run. The remaining work breaks down as follows.
 | CaER down, CaM down | 96 | 4 | 43 | [218,009 of 221,001 samples](https://github.com/m9h/GRN_ODE/actions/runs/48951357369) |
 
 The [60 new requests](https://github.com/m9h/GRN_ODE/actions/runs/48951372444)
-exclude previously submitted work. Both saved checkpoints still need to pass
-the Linux restart checks. None of these submissions contributes to the 855
+exclude previously submitted work. Both restart workflows passed their Linux validation tests.
+The resumed trajectories still need to be verified. None of these submissions contributes to the 859
 verified outputs above. Across all twelve cases, 255 missing outputs remain
 unscheduled, in addition to the backlog of interrupted runs.
+
+#### Why the twelve case totals overlap
+
+The [case breakdown](evidence/marhl-case-coverage-20261212.json) counts
+379 distinct histories plus a separate untreated control. Of the 379,
+352 belong to just one case and 27 are shared. One appears in all twelve.
+Each history requires four trajectories. Adding the individual case totals
+would count the shared work more than once.
+
+The [coverage checker](../scripts/marhl_coverage.py) verifies all 366
+comparisons against the retained report and trajectory hashes. The four
+runs per history use two implementations at two precisions. Both use
+Taylor methods. To regenerate the breakdown from the saved audit directory,
+run `python3 -B scripts/marhl_coverage.py /path/to/full-audit` from the hub root.
 
 ### What the Ciliberto checks establish
 
@@ -114,10 +128,10 @@ and [metadata for 255 chunks](evidence/ciliberto-51-release-metadata-20261212.js
 The [archive worker](https://github.com/m9h/GRN_ODE/tree/4e5ebcb2362f969f1006144e102adaee483a1f87/python/results/catalog-breaking-ciliberto-release-audit-20261129)
 downloads the actual chunks, reconstructs each archive and checks the arrays
 in the cloud. To reconcile the results we checked the reports against each
-original branch list and excluded duplicate partitions. The 106 reports
+original branch list and excluded duplicate partitions. The 110 reports
 comprise the pilot, [65 original reports](evidence/ciliberto-complete65-audit-20261212.json),
-[30 subsequent reports](evidence/ciliberto-expanded30-20261212.json),
-[the first five from the final batch](evidence/ciliberto-final5-20261212.json), separately
+[32 subsequent reports](evidence/ciliberto-expanded32-20261212.json),
+[the first seven from the final batch](evidence/ciliberto-final7-20261212.json), separately
 preserved partitions 0, 194, 200 and 201, and recovered partition 43. This
 reconciliation used the saved numerical audits without repeating integrations.
 
