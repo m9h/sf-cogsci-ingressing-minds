@@ -7,6 +7,7 @@ import argparse
 from collections import Counter, defaultdict
 from hashlib import sha256
 from itertools import combinations
+import gzip
 import json
 from pathlib import Path
 import subprocess
@@ -98,7 +99,50 @@ def load_branch(c, ctx, bid, requests, sources, new):
     return traces, identities, prior
 
 
-def evaluate(c, ctx, sources, new, summary, details):
+def previous_results(ctx, new, summary):
+    """Only reuse a published comparison for exactly the same immutable inputs."""
+    from check_fuss_log import ROOT, check
+    previous = json.loads((ROOT / 'fuss-pairs-20261212.json').read_bytes())
+    source = json.loads((ROOT / 'fuss-followup34-20261212.json').read_bytes())
+    raw = gzip.decompress((ROOT / 'fuss-pairs-20261212.jsonl.gz').read_bytes())
+    require(sha256(raw).hexdigest() == 'd382fb9923a832fe3e1cb8256a50b44553e83641dc50a5030013ac1bf7fd7dba',
+            'Unexpected starting log')
+    check(previous, raw)
+    require(previous['collection_sha256'] == source['collection_sha256']
+            and previous['revision'] == summary['source_revision'] == REVISION
+            and previous['binding_sha256'] == summary['binding_sha256'] == source['binding_sha256']
+            and previous['requests'] == ctx['plan']['experiment']['requests']
+            and previous['acceptance'] == ctx['plan']['experiment']['acceptance'],
+            'Reference settings changed')
+    require(all(j in summary['verified_jobs'] for j in source['verified_jobs']),
+            'Previously verified jobs missing or changed')
+    rows = [json.loads(line) for line in raw.splitlines()]
+    expected = defaultdict(dict)
+    for task in ctx['plan']['tasks']:
+        if task['state'] == 'completed':
+            saved = task['complete_array']
+        elif task['index'] in new:
+            saved = new[task['index']][0]['trace']
+        else:
+            continue
+        expected[task['branch_id']][task['label']] = saved['sha256']
+    return unchanged_rows(rows, expected, ctx['inventory']['branches'])
+
+
+def unchanged_rows(rows, expected, branches):
+    require({r['branch_id'] for r in rows} == set(branches) and len(rows) == len(branches),
+            'Different branch inventory')
+    reuse = {}
+    for row in rows:
+        bid = row['branch_id']
+        current = expected.get(bid, {})
+        require(row['traces'].items() <= current.items(), 'Missing or changed trace')
+        if current == row['traces']:
+            reuse[bid] = row
+    return reuse
+
+
+def evaluate(c, ctx, sources, new, summary, details, reuse=None):
     labels = c.worker.LABELS
     require(ctx['plan']['experiment']['acceptance'] == c.ACCEPTANCE, 'Tolerance changed')
     requests = defaultdict(list)
@@ -107,15 +151,24 @@ def evaluate(c, ctx, sources, new, summary, details):
     require(len(requests) == 1309, 'Unexpected branch scope')
     status, coverage, comparisons, worst = Counter(), Counter(), defaultdict(Counter), {}
     old_checks, verified, mismatches = 0, 0, []
+    reused_pairs = 0
     with details.open('x') as output:
         for n, (bid, tasks) in enumerate(requests.items()):
-            traces, hashes, prior = load_branch(c, ctx, bid, tasks, sources, new)
-            verified += len(traces)
-            coverage[str(len(traces))] += 1
+            cached = reuse.get(bid) if reuse is not None else None
+            if cached is None:
+                traces, hashes, prior = load_branch(c, ctx, bid, tasks, sources, new)
+            else:
+                hashes, prior = cached['traces'], None
+            verified += len(hashes)
+            coverage[str(len(hashes))] += 1
             checks = {}
-            for a, b in combinations(traces, 2):
+            for a, b in combinations((k for k in labels if k in hashes), 2):
                 pair = a+'_vs_'+b
-                result = c.comparison(traces[a], traces[b], **c.ACCEPTANCE)
+                if cached is not None:
+                    result = cached['comparisons'][pair]
+                    reused_pairs += 1
+                else:
+                    result = c.comparison(traces[a], traces[b], **c.ACCEPTANCE)
                 if prior and pair in prior['comparisons']:
                     require(result == prior['comparisons'][pair], 'Original comparison differs')
                     old_checks += 1
@@ -130,7 +183,7 @@ def evaluate(c, ctx, sources, new, summary, details):
             group = 'full' if len(checks) == 6 else 'partial' if checks else 'no_pair'
             status[group + ('_mismatch' if failures else '_agreement' if checks else '')] += 1
             output.write(json.dumps(dict(branch_id=bid, traces=hashes, comparisons=checks,
-                                         missing=[k for k in labels if k not in traces]),
+                                         missing=[k for k in labels if k not in hashes]),
                                     sort_keys=True, allow_nan=False)+'\n')
             if n % 100 == 0:
                 print(n+1, verified, flush=True, file=sys.stderr)
@@ -138,7 +191,10 @@ def evaluate(c, ctx, sources, new, summary, details):
     require(verified == 1785 + len(new) == summary['combined_complete_arrays'] and
             total == sum(count * int(k) * (int(k)-1)//2 for k, count in coverage.items()),
             'Incomplete available comparisons')
-    return dict(revision=REVISION, model_id=ctx['plan']['experiment']['model_id'],
+    provenance = {} if reuse is None else dict(
+        prior_log='fuss-pairs-20261212.jsonl.gz', carried_forward_pairs=reused_pairs,
+        recomputed_pairs=total-reused_pairs, recomputed_histories=len(requests)-len(reuse))
+    return dict(revision=REVISION, model_id=ctx['plan']['experiment']['model_id'], **provenance,
                 binding_sha256=c.worker.BINDING_SHA, collection_sha256=summary['collection_sha256'],
                 source_producer=c.worker.PRODUCER, acceptance=c.ACCEPTANCE, requests=ctx['plan']['experiment']['requests'],
                 required_arrays=5236, verified_arrays=verified, unavailable_arrays=5236-verified,
@@ -157,6 +213,8 @@ if __name__ == '__main__':
     parser.add_argument('verification', type=Path)
     parser.add_argument('details', type=Path)
     parser.add_argument('--originals', type=Path, help='Directory containing partition-0 through partition-31')
+    parser.add_argument('--reuse-dec12', action='store_true',
+                        help='Use the first December 12 log only for histories with identical trace hashes')
     args = parser.parse_args()
     repo = args.repo.resolve()
     require(subprocess.check_output(['git','-C',repo,'rev-parse','HEAD'], text=True).strip() == REVISION
@@ -167,5 +225,6 @@ if __name__ == '__main__':
     summary = collector.read(args.verification)
     new = new_paths(collector, ctx, args.collection, summary)
     paths = original_paths(collector, ctx, args.originals)
-    result = evaluate(collector, ctx, paths, new, summary, args.details)
+    reuse = previous_results(ctx, new, summary) if args.reuse_dec12 else None
+    result = evaluate(collector, ctx, paths, new, summary, args.details, reuse)
     print(json.dumps(result, indent=2, sort_keys=True, allow_nan=False))

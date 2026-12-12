@@ -60,8 +60,21 @@ shows what remains. Among the 7,928 open histories, 7,333 had never started,
 594 were interrupted, and one in partition 337 had no checkpoint. They
 contain 1,549 complete trajectories and still lack 30,163 of the requested
 trajectories. This count excludes finished runs that recorded a numerical
-failure. The combined audit and scoring of all 123 selected cases are separate
-from these incremental counts.
+failure.
+
+The [combined auditor](https://github.com/m9h/GRN_ODE/blob/988d39156ee4eb758f9a788d8b84c1e235143a39/python/scripts/audit_rohwer_generation_cases.py)
+finished checking the retained evidence. All 11,674 history identifiers,
+outcomes and trajectory counts matched the incremental inventory. Of
+3,746 terminal outcomes, 3,424 agreed, 162 had a numerical mismatch, and
+160 ended without every trajectory. No verification errors were reported.
+
+The [123-case coverage report](evidence/rohwer-combined-coverage-20261212.json)
+counts every potential trial, including controls that depend on earlier
+responses. Between 45 and 93 histories per case still lack a terminal
+outcome. Histories can be shared across cases. Two of the missing controls
+are [required by all 123](outputs.md#which-rohwer-partitions-resume-next).
+The auditor therefore did not score these cases. Zero recovered cases here
+means scoring has yet to run.
 
 ## Interpreting the simulations
 
@@ -148,7 +161,7 @@ unchanged eighteen-case auditor. A single 33-request pilot is accepted with a
 matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux-gate-20261130.json).
 [All 33 pilot outputs now verify](evidence/fuss-pilot-results-20261212.json).
 A subsequent batch schedules another 1,713 requests across 94 jobs.
-The [first 34 follow-up outputs](evidence/fuss-followup34-20261212.json) add 1,088
+The [first 39 follow-up outputs](evidence/fuss-followup39-20261212.json) add 1,248
 complete trajectories. Another 1,705 jobs remain unscheduled. Individual requests could still
 exceed a hosted runner's time limit.
 
@@ -166,21 +179,21 @@ controls and unfinished trajectories cannot be counted as validated cases.
 ## What the Fuss comparisons establish
 
 For [BIOMD0000000069](https://github.com/m9h/GRN_ODE/blob/57cf4c983fb60d46cda18d4e3d2c9b2a49304e64/python/models/BIOMD0000000069.xml),
-we reloaded 1,785 original trajectories and 1,121 later ones. We checked the
+we reloaded 1,785 original trajectories and 1,281 later ones. We checked the
 identity of each file, observation times, solver settings and 12 measured
-variables. **All 3,188 available pairs agreed within tolerance.** The
-[summary](evidence/fuss-pairs-20261212.json) separates comparisons across
+variables. **All 3,268 available pairs agreed within tolerance.** The
+[summary](evidence/fuss-pairs-current-20261212.json) separates comparisons across
 solvers from comparisons between settings of the same solver.
 
 | Available trajectories for one experimental history | Histories | Pairs checked |
 |---|---:|---:|
 | COPASI and SciPy Radau, each at two settings | 427 | 2,562 |
 | Both COPASI settings and one Radau run | 18 | 54 |
-| Both COPASI settings only | 572 | 572 |
-| None yet | 292 | 0 |
+| Both COPASI settings only | 652 | 652 |
+| None yet | 212 | 0 |
 
 Only **445 of 1,309 histories** have an independent solver comparison.
-For 572 others we can say how sensitive COPASI is to its own settings.
+For 652 others we can say how sensitive COPASI is to its own settings.
 The largest difference was between the two COPASI settings for `srco`
 at time 2074.30001. It reached 97.35% of the allowed difference, using
 the same error rule as the [Rohwer comparison](#where-the-rohwer-solvers-disagree).
@@ -188,9 +201,12 @@ All 18 cases still require the full protocol and controls.
 
 ### Check the saved evidence
 
-The [compressed log](evidence/fuss-pairs-20261212.jsonl.gz) has one JSON
+The [initial log](evidence/fuss-pairs-20261212.jsonl.gz) has one JSON
 record per history with trajectory hashes, missing solver requests, and
-the maximum error for each measured variable. From the hub root, check
+the maximum error for each measured variable. The [80 additions](evidence/fuss-pairs-additions-20261212.jsonl.gz)
+fill previously empty histories. The first replay computed 3,188 pairs
+from the raw arrays. Matching input hashes let us carry those results
+forward and compute the 80 new COPASI comparisons. From the hub root, check
 the log hash, pair selection, maxima and totals with the standard library.
 
 ```sh
@@ -204,20 +220,56 @@ files. Use a clean GRN_ODE checkout at
 `57cf4c983fb60d46cda18d4e3d2c9b2a49304e64` with its Python dependencies,
 the 32 original evidence directories named `partition-0` through
 `partition-31`, and the retained [collector](https://github.com/m9h/GRN_ODE/blob/57cf4c983fb60d46cda18d4e3d2c9b2a49304e64/python/scripts/collect_fuss_requests.py)
-output matching the [36 verified jobs](evidence/fuss-followup34-20261212.json).
+output matching the [41 verified jobs](evidence/fuss-followup39-20261212.json).
 The collection includes the two pilot jobs. Its JSON and extracted evidence
 are stored outside this hub. Use a new output filename.
 
 ```sh
 ../GRN_ODE/python/.venv/bin/python -B scripts/inspect_fuss_pairs.py \
   ../GRN_ODE /path/to/collection/collection.json \
-  docs/evidence/fuss-followup34-20261212.json comparisons.jsonl \
+  docs/evidence/fuss-followup39-20261212.json comparisons.jsonl \
   --originals /path/to/originals > replay.json
 ```
 
 Compare the SHA-256 of `comparisons.jsonl` with `comparison_log_sha256`
 in the summary. The replay checks every available pair. It performs no
-new integrations and does not run the final case auditor.
+new integrations and does not run the final case auditor. For the incremental
+version, pass `--reuse-dec12` to reuse the earlier log only where the complete
+set of trajectory hashes is unchanged. Both modes write the same log format.
+
+### How much of the Fuss calculation repeats?
+
+Of the 1,705 Radau runs still unscheduled in this snapshot, many start with
+the same stimulation history. For example, two experiments can follow the
+same training sequence and then apply different probes. We compared
+[the ordered solver calls](evidence/fuss-shared-intervals-20261212.json)
+before the histories diverge. We matched start and end times, reset values,
+the sampling grid and the solver setting. We counted each common initial
+sequence once per setting. Calls after a divergence always count separately.
+
+| Radau setting | Unscheduled runs | All intervals | Distinct intervals after grouping common starts |
+|---|---:|---:|---:|
+| Standard | 852 | 6,287,016 | 1,030,835 |
+| Tighter | 853 | 6,297,517 | 1,031,835 |
+
+**83.6% of these intervals repeat.** Integration costs vary by interval, so
+this fraction cannot predict the time saved. In 871 original Radau trajectories,
+we compared adjacent histories after sorting by their sequences of solver
+calls, separately for each setting. Of 863 pairs that shared a starting
+sequence, 211 differed at the bit level in the shared portion. The largest
+difference was less than 0.000002 times the allowed error. The stored samples
+do not establish the exact internal state at a reset. This check made no
+substitutions and did not reduce the number of required runs.
+
+To reproduce the interval counts with the same checkout, run
+
+```sh
+../GRN_ODE/python/.venv/bin/python -B scripts/fuss_shared_intervals.py ../GRN_ODE
+```
+
+Add `--check-arrays --originals /path/to/originals` to check the original
+trajectories as well. The [script](../scripts/fuss_shared_intervals.py)
+uses the two submission inventories from this snapshot.
 
 ## A completed diagnostic: François's mixed feedback loop
 

@@ -58,6 +58,26 @@ def check(report, raw):
     return len(seen), sum(pairs.values())
 
 
+def apply_additions(raw, additions):
+    replacement = {}
+    for line in additions.splitlines(keepends=True):
+        row = json.loads(line)
+        bid = row["branch_id"]
+        require(bid not in replacement and set(row["traces"]) == {"copasi", "copasi_refined"},
+                "Duplicate branch or unexpected new traces")
+        replacement[bid] = line
+    result = []
+    for line in raw.splitlines(keepends=True):
+        row = json.loads(line)
+        bid = row["branch_id"]
+        if bid in replacement:
+            require(not row["traces"] and not row["comparisons"], "Would overwrite a prior result")
+            line = replacement.pop(bid)
+        result.append(line)
+    require(not replacement, "Unknown branch in update")
+    return b"".join(result)
+
+
 if __name__ == "__main__":
     report = json.loads((ROOT / "fuss-pairs-20261212.json").read_bytes())
     source = json.loads((ROOT / "fuss-followup34-20261212.json").read_bytes())
@@ -65,4 +85,16 @@ if __name__ == "__main__":
             report["verified_arrays"] == source["combined_complete_arrays"], "Wrong collection")
     raw = gzip.decompress((ROOT / "fuss-pairs-20261212.jsonl.gz").read_bytes())
     n, total = check(report, raw)
-    print(f"Checked {n} branch records and {total} saved comparisons.")
+    updated = json.loads((ROOT / "fuss-pairs-current-20261212.json").read_bytes())
+    followup = json.loads((ROOT / "fuss-followup39-20261212.json").read_bytes())
+    additions = gzip.decompress((ROOT / "fuss-pairs-additions-20261212.jsonl.gz").read_bytes())
+    require(updated["collection_sha256"] == followup["collection_sha256"] and
+            updated["verified_arrays"] == followup["combined_complete_arrays"] and
+            followup["prior_collection_sha256"] == report["collection_sha256"] and
+            all(j in followup["verified_jobs"] for j in source["verified_jobs"]) and
+            updated["carried_forward_pairs"] == total and
+            updated["recomputed_pairs"] == updated["recomputed_histories"] == len(additions.splitlines()),
+            "Invalid update provenance")
+    n, current = check(updated, apply_additions(raw, additions))
+    require(current == total + updated["recomputed_pairs"], "Wrong change in total")
+    print(f"Checked {n} branch records and {current} saved comparisons.")

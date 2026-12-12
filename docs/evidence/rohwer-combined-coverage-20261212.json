@@ -1,0 +1,1384 @@
+{
+  "checked_at": "2026-12-12T08:28:37.655987+00:00",
+  "model_id": "BIOMD0000000038",
+  "scope_sha256": "f160378dcbccabbeaf0c2ab5a823ccc3aa2b5db29a3f7652e84b1a38d50bce99",
+  "inventory_sha256": "33ea164ce61d07598a4fe616ad3f54fa857d0dd81f473dc725576221fcbec511",
+  "summary": {
+    "branches": 11674,
+    "arrays": 16303,
+    "terminal": 3746,
+    "states": {
+      "not_started": 7333,
+      "confirmed": 3424,
+      "interrupted": 594,
+      "mismatch": 162,
+      "no_checkpoint": 1,
+      "incomplete": 160
+    },
+    "audit_sha256": "1b5a8e41e2716fd24ca233cc2900fb709248d94b98a8b616733c5632feabbb7f",
+    "index_sha256": "441833feea4b36a3130e05082ef0f86195f3ad1a0087090a24e880766fbc097a",
+    "coverage_sha256": "8e76cec98d890cf01465ad4b266156a6a9fc5c2759d84a23e23289bbf98f1ef3",
+    "status": "incomplete",
+    "recovered_selected_cases": 0,
+    "selected_cases": 123,
+    "unresolved_branches": 7928,
+    "verification_errors": []
+  },
+  "whole_audit": {
+    "completed_at": "2026-12-12T08:28:36.944482+00:00",
+    "exit_code": 0
+  },
+  "common": {
+    "bd99c37459b698e7e02459b13cc0634b589c77198e570b76215248368d663b50": {
+      "partition": 362,
+      "required_cases": 123,
+      "untreated_baseline": true,
+      "trial_roles": {}
+    },
+    "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95": {
+      "partition": 129,
+      "required_cases": 123,
+      "untreated_baseline": false,
+      "trial_roles": {
+        "none_sham": 123
+      }
+    }
+  },
+  "baseline_continuation": {
+    "run_id": 48952353894,
+    "created_at": "2026-12-12T08:27:49Z",
+    "parent": {
+      "checked_at": "2026-12-12T08:27:39.370823+00:00",
+      "source_revision": "762d8812b516c10e90892a230a0baee3423988b6",
+      "request_sha256": "c95c99c74dbf322469eb8557e3651f98cd9145a82de44dc45717259296424d07",
+      "selection_sha256": "9293278ca03c9c95abaf2fd9204434981fbfacbd4176f8e355e0df9317d08a55",
+      "results": [
+        {
+          "index": 362,
+          "parent_artifact_id": 15119881419,
+          "parent_zip_sha256": "dce53f62e6f5c68758dd352eae02518305ca43412a4a107cc1dcb51d996bb1f4",
+          "terminal": 6,
+          "untouched": 14,
+          "resume": 1,
+          "previous_verified_arrays": 27
+        }
+      ],
+      "eligible_previously_unsubmitted": 223,
+      "previous_run": 48949724180,
+      "remaining_requests": 57,
+      "new_integrations": 0,
+      "new_scientific_passes": 0
+    },
+    "scientific_results_included": false
+  },
+  "case_replay_performed": false,
+  "case_recovery_claimed": false,
+  "case_coverage": {
+    "EIIAP__up--EIICBP__down": {
+      "histories": 101,
+      "terminal": 27,
+      "unfinished": 74,
+      "states": {
+        "not_started": 71,
+        "confirmed": 27,
+        "interrupted": 3
+      }
+    },
+    "EIIAP__up--EIICBP__up": {
+      "histories": 101,
+      "terminal": 27,
+      "unfinished": 74,
+      "states": {
+        "incomplete": 5,
+        "confirmed": 10,
+        "not_started": 63,
+        "mismatch": 12,
+        "interrupted": 10,
+        "no_checkpoint": 1
+      }
+    },
+    "EIIAP__up--EIICB__down": {
+      "histories": 101,
+      "terminal": 33,
+      "unfinished": 68,
+      "states": {
+        "not_started": 67,
+        "confirmed": 33,
+        "interrupted": 1
+      }
+    },
+    "EIIAP__up--EIPHPr__down": {
+      "histories": 101,
+      "terminal": 44,
+      "unfinished": 57,
+      "states": {
+        "confirmed": 44,
+        "not_started": 55,
+        "interrupted": 2
+      }
+    },
+    "EIIAP__up--HPrPIIA__up": {
+      "histories": 101,
+      "terminal": 28,
+      "unfinished": 73,
+      "states": {
+        "not_started": 73,
+        "confirmed": 28
+      }
+    },
+    "EIIAP__up--HPr__down": {
+      "histories": 101,
+      "terminal": 38,
+      "unfinished": 63,
+      "states": {
+        "confirmed": 38,
+        "not_started": 60,
+        "interrupted": 3
+      }
+    },
+    "EIIA__down--EIICBPGlc__up": {
+      "histories": 109,
+      "terminal": 41,
+      "unfinished": 68,
+      "states": {
+        "interrupted": 5,
+        "not_started": 63,
+        "confirmed": 38,
+        "mismatch": 3
+      }
+    },
+    "EIIA__down--EIICBP__up": {
+      "histories": 109,
+      "terminal": 41,
+      "unfinished": 68,
+      "states": {
+        "not_started": 63,
+        "mismatch": 2,
+        "confirmed": 39,
+        "interrupted": 5
+      }
+    },
+    "EIIA__down--EIPHPr__down": {
+      "histories": 109,
+      "terminal": 40,
+      "unfinished": 69,
+      "states": {
+        "not_started": 69,
+        "confirmed": 40
+      }
+    },
+    "EIIA__down--EIP__up": {
+      "histories": 109,
+      "terminal": 39,
+      "unfinished": 70,
+      "states": {
+        "not_started": 70,
+        "confirmed": 38,
+        "incomplete": 1
+      }
+    },
+    "EIIA__down--HPr__up": {
+      "histories": 109,
+      "terminal": 41,
+      "unfinished": 68,
+      "states": {
+        "not_started": 64,
+        "incomplete": 10,
+        "confirmed": 28,
+        "mismatch": 3,
+        "interrupted": 4
+      }
+    },
+    "EIICBPGlc__down--EIICBP__down": {
+      "histories": 101,
+      "terminal": 36,
+      "unfinished": 65,
+      "states": {
+        "confirmed": 36,
+        "not_started": 65
+      }
+    },
+    "EIICBPGlc__down--EIICBP__up": {
+      "histories": 101,
+      "terminal": 31,
+      "unfinished": 70,
+      "states": {
+        "interrupted": 8,
+        "not_started": 62,
+        "confirmed": 30,
+        "mismatch": 1
+      }
+    },
+    "EIICBPGlc__down--EIPHPr__down": {
+      "histories": 101,
+      "terminal": 36,
+      "unfinished": 65,
+      "states": {
+        "confirmed": 36,
+        "not_started": 65
+      }
+    },
+    "EIICBPGlc__down--EIP__down": {
+      "histories": 101,
+      "terminal": 30,
+      "unfinished": 71,
+      "states": {
+        "not_started": 71,
+        "confirmed": 30
+      }
+    },
+    "EIICBPGlc__down--EI__down": {
+      "histories": 101,
+      "terminal": 41,
+      "unfinished": 60,
+      "states": {
+        "not_started": 60,
+        "confirmed": 41
+      }
+    },
+    "EIICBPGlc__down--EI__up": {
+      "histories": 101,
+      "terminal": 37,
+      "unfinished": 64,
+      "states": {
+        "not_started": 63,
+        "confirmed": 35,
+        "mismatch": 2,
+        "interrupted": 1
+      }
+    },
+    "EIICBPGlc__down--HPrP__down": {
+      "histories": 101,
+      "terminal": 27,
+      "unfinished": 74,
+      "states": {
+        "not_started": 73,
+        "confirmed": 27,
+        "interrupted": 1
+      }
+    },
+    "EIICBPGlc__down--HPr__down": {
+      "histories": 101,
+      "terminal": 28,
+      "unfinished": 73,
+      "states": {
+        "not_started": 73,
+        "confirmed": 28
+      }
+    },
+    "EIICBPGlc__down--HPr__up": {
+      "histories": 101,
+      "terminal": 29,
+      "unfinished": 72,
+      "states": {
+        "not_started": 70,
+        "confirmed": 24,
+        "incomplete": 3,
+        "interrupted": 2,
+        "mismatch": 2
+      }
+    },
+    "EIICBPGlc__down--PyrPI__down": {
+      "histories": 101,
+      "terminal": 29,
+      "unfinished": 72,
+      "states": {
+        "confirmed": 29,
+        "not_started": 72
+      }
+    },
+    "EIICBPGlc__up--EIIAP__down": {
+      "histories": 101,
+      "terminal": 32,
+      "unfinished": 69,
+      "states": {
+        "not_started": 60,
+        "confirmed": 32,
+        "interrupted": 9
+      }
+    },
+    "EIICBPGlc__up--EIIAP__up": {
+      "histories": 101,
+      "terminal": 24,
+      "unfinished": 77,
+      "states": {
+        "not_started": 70,
+        "confirmed": 11,
+        "incomplete": 5,
+        "interrupted": 7,
+        "mismatch": 8
+      }
+    },
+    "EIICBPGlc__up--EIICBP__down": {
+      "histories": 109,
+      "terminal": 27,
+      "unfinished": 82,
+      "states": {
+        "not_started": 70,
+        "confirmed": 27,
+        "interrupted": 12
+      }
+    },
+    "EIICBPGlc__up--EIICBP__up": {
+      "histories": 109,
+      "terminal": 32,
+      "unfinished": 77,
+      "states": {
+        "not_started": 68,
+        "interrupted": 9,
+        "confirmed": 32
+      }
+    },
+    "EIICBPGlc__up--EIPHPr__up": {
+      "histories": 109,
+      "terminal": 37,
+      "unfinished": 72,
+      "states": {
+        "confirmed": 36,
+        "not_started": 68,
+        "interrupted": 4,
+        "incomplete": 1
+      }
+    },
+    "EIICBPGlc__up--EIP__up": {
+      "histories": 109,
+      "terminal": 32,
+      "unfinished": 77,
+      "states": {
+        "not_started": 75,
+        "confirmed": 32,
+        "interrupted": 2
+      }
+    },
+    "EIICBPGlc__up--EI__down": {
+      "histories": 109,
+      "terminal": 37,
+      "unfinished": 72,
+      "states": {
+        "not_started": 64,
+        "confirmed": 36,
+        "incomplete": 1,
+        "interrupted": 8
+      }
+    },
+    "EIICBPGlc__up--EI__up": {
+      "histories": 109,
+      "terminal": 26,
+      "unfinished": 83,
+      "states": {
+        "confirmed": 26,
+        "not_started": 73,
+        "interrupted": 10
+      }
+    },
+    "EIICBPGlc__up--HPrPIIA__down": {
+      "histories": 109,
+      "terminal": 35,
+      "unfinished": 74,
+      "states": {
+        "confirmed": 33,
+        "not_started": 66,
+        "incomplete": 1,
+        "interrupted": 8,
+        "mismatch": 1
+      }
+    },
+    "EIICBPGlc__up--HPrPIIA__up": {
+      "histories": 109,
+      "terminal": 27,
+      "unfinished": 82,
+      "states": {
+        "not_started": 75,
+        "interrupted": 7,
+        "confirmed": 27
+      }
+    },
+    "EIICBPGlc__up--HPrP__down": {
+      "histories": 109,
+      "terminal": 32,
+      "unfinished": 77,
+      "states": {
+        "confirmed": 31,
+        "not_started": 72,
+        "incomplete": 1,
+        "interrupted": 5
+      }
+    },
+    "EIICBPGlc__up--HPrP__up": {
+      "histories": 109,
+      "terminal": 33,
+      "unfinished": 76,
+      "states": {
+        "not_started": 70,
+        "confirmed": 28,
+        "interrupted": 6,
+        "incomplete": 5
+      }
+    },
+    "EIICBPGlc__up--HPr__down": {
+      "histories": 109,
+      "terminal": 34,
+      "unfinished": 75,
+      "states": {
+        "interrupted": 6,
+        "not_started": 69,
+        "confirmed": 34
+      }
+    },
+    "EIICBPGlc__up--HPr__up": {
+      "histories": 109,
+      "terminal": 35,
+      "unfinished": 74,
+      "states": {
+        "not_started": 65,
+        "interrupted": 9,
+        "confirmed": 35
+      }
+    },
+    "EIICBPGlc__up--PyrPI__up": {
+      "histories": 109,
+      "terminal": 38,
+      "unfinished": 71,
+      "states": {
+        "not_started": 65,
+        "confirmed": 36,
+        "interrupted": 6,
+        "mismatch": 1,
+        "incomplete": 1
+      }
+    },
+    "EIICBP__down--EIIAP__up": {
+      "histories": 109,
+      "terminal": 42,
+      "unfinished": 67,
+      "states": {
+        "not_started": 65,
+        "confirmed": 42,
+        "interrupted": 2
+      }
+    },
+    "EIICBP__down--EIIA__up": {
+      "histories": 109,
+      "terminal": 44,
+      "unfinished": 65,
+      "states": {
+        "not_started": 63,
+        "confirmed": 44,
+        "interrupted": 2
+      }
+    },
+    "EIICBP__down--EIICBPGlc__up": {
+      "histories": 109,
+      "terminal": 39,
+      "unfinished": 70,
+      "states": {
+        "confirmed": 39,
+        "not_started": 62,
+        "interrupted": 8
+      }
+    },
+    "EIICBP__down--EIPHPr__down": {
+      "histories": 109,
+      "terminal": 40,
+      "unfinished": 69,
+      "states": {
+        "not_started": 68,
+        "confirmed": 40,
+        "interrupted": 1
+      }
+    },
+    "EIICBP__down--EIP__down": {
+      "histories": 109,
+      "terminal": 42,
+      "unfinished": 67,
+      "states": {
+        "not_started": 67,
+        "confirmed": 42
+      }
+    },
+    "EIICBP__down--EI__down": {
+      "histories": 109,
+      "terminal": 38,
+      "unfinished": 71,
+      "states": {
+        "not_started": 69,
+        "confirmed": 37,
+        "mismatch": 1,
+        "interrupted": 2
+      }
+    },
+    "EIICBP__down--EI__up": {
+      "histories": 109,
+      "terminal": 36,
+      "unfinished": 73,
+      "states": {
+        "not_started": 71,
+        "confirmed": 35,
+        "interrupted": 2,
+        "mismatch": 1
+      }
+    },
+    "EIICBP__down--HPrPIIA__up": {
+      "histories": 109,
+      "terminal": 39,
+      "unfinished": 70,
+      "states": {
+        "not_started": 70,
+        "confirmed": 39
+      }
+    },
+    "EIICBP__down--HPrP__down": {
+      "histories": 109,
+      "terminal": 40,
+      "unfinished": 69,
+      "states": {
+        "not_started": 68,
+        "confirmed": 40,
+        "interrupted": 1
+      }
+    },
+    "EIICBP__down--HPr__up": {
+      "histories": 109,
+      "terminal": 38,
+      "unfinished": 71,
+      "states": {
+        "interrupted": 1,
+        "mismatch": 1,
+        "not_started": 70,
+        "confirmed": 33,
+        "incomplete": 4
+      }
+    },
+    "EIICBP__down--PyrPI__down": {
+      "histories": 109,
+      "terminal": 37,
+      "unfinished": 72,
+      "states": {
+        "not_started": 70,
+        "confirmed": 37,
+        "interrupted": 2
+      }
+    },
+    "EIICBP__up--EIIAPIICB__down": {
+      "histories": 109,
+      "terminal": 33,
+      "unfinished": 76,
+      "states": {
+        "confirmed": 32,
+        "incomplete": 1,
+        "not_started": 65,
+        "interrupted": 11
+      }
+    },
+    "EIICBP__up--EIIAPIICB__up": {
+      "histories": 109,
+      "terminal": 24,
+      "unfinished": 85,
+      "states": {
+        "not_started": 72,
+        "confirmed": 24,
+        "interrupted": 13
+      }
+    },
+    "EIICBP__up--EIIAP__down": {
+      "histories": 101,
+      "terminal": 21,
+      "unfinished": 80,
+      "states": {
+        "confirmed": 17,
+        "mismatch": 4,
+        "not_started": 63,
+        "interrupted": 17
+      }
+    },
+    "EIICBP__up--EIIAP__up": {
+      "histories": 101,
+      "terminal": 42,
+      "unfinished": 59,
+      "states": {
+        "incomplete": 18,
+        "interrupted": 22,
+        "confirmed": 24,
+        "not_started": 37
+      }
+    },
+    "EIICBP__up--EIIA__down": {
+      "histories": 109,
+      "terminal": 24,
+      "unfinished": 85,
+      "states": {
+        "not_started": 76,
+        "confirmed": 20,
+        "interrupted": 9,
+        "mismatch": 4
+      }
+    },
+    "EIICBP__up--EIIA__up": {
+      "histories": 109,
+      "terminal": 31,
+      "unfinished": 78,
+      "states": {
+        "not_started": 64,
+        "confirmed": 30,
+        "interrupted": 14,
+        "mismatch": 1
+      }
+    },
+    "EIICBP__up--EIICBPGlc__down": {
+      "histories": 109,
+      "terminal": 23,
+      "unfinished": 86,
+      "states": {
+        "confirmed": 17,
+        "not_started": 69,
+        "interrupted": 17,
+        "incomplete": 1,
+        "mismatch": 5
+      }
+    },
+    "EIICBP__up--EIICBPGlc__up": {
+      "histories": 109,
+      "terminal": 35,
+      "unfinished": 74,
+      "states": {
+        "confirmed": 27,
+        "interrupted": 14,
+        "not_started": 60,
+        "mismatch": 6,
+        "incomplete": 2
+      }
+    },
+    "EIICBP__up--EIPHPr__up": {
+      "histories": 109,
+      "terminal": 28,
+      "unfinished": 81,
+      "states": {
+        "confirmed": 22,
+        "not_started": 67,
+        "interrupted": 14,
+        "mismatch": 5,
+        "incomplete": 1
+      }
+    },
+    "EIICBP__up--EIP__down": {
+      "histories": 109,
+      "terminal": 22,
+      "unfinished": 87,
+      "states": {
+        "not_started": 71,
+        "confirmed": 15,
+        "mismatch": 7,
+        "interrupted": 16
+      }
+    },
+    "EIICBP__up--EIP__up": {
+      "histories": 109,
+      "terminal": 17,
+      "unfinished": 92,
+      "states": {
+        "mismatch": 3,
+        "confirmed": 14,
+        "not_started": 79,
+        "interrupted": 13
+      }
+    },
+    "EIICBP__up--EI__down": {
+      "histories": 109,
+      "terminal": 16,
+      "unfinished": 93,
+      "states": {
+        "confirmed": 13,
+        "not_started": 71,
+        "incomplete": 2,
+        "interrupted": 22,
+        "mismatch": 1
+      }
+    },
+    "EIICBP__up--EI__up": {
+      "histories": 109,
+      "terminal": 26,
+      "unfinished": 83,
+      "states": {
+        "confirmed": 16,
+        "not_started": 66,
+        "interrupted": 17,
+        "mismatch": 10
+      }
+    },
+    "EIICBP__up--HPrPIIA__down": {
+      "histories": 109,
+      "terminal": 22,
+      "unfinished": 87,
+      "states": {
+        "confirmed": 20,
+        "not_started": 74,
+        "interrupted": 13,
+        "incomplete": 2
+      }
+    },
+    "EIICBP__up--HPrPIIA__up": {
+      "histories": 109,
+      "terminal": 22,
+      "unfinished": 87,
+      "states": {
+        "confirmed": 21,
+        "not_started": 76,
+        "interrupted": 11,
+        "mismatch": 1
+      }
+    },
+    "EIICBP__up--HPrP__down": {
+      "histories": 109,
+      "terminal": 22,
+      "unfinished": 87,
+      "states": {
+        "not_started": 78,
+        "confirmed": 20,
+        "interrupted": 9,
+        "mismatch": 2
+      }
+    },
+    "EIICBP__up--HPrP__up": {
+      "histories": 109,
+      "terminal": 24,
+      "unfinished": 85,
+      "states": {
+        "confirmed": 18,
+        "not_started": 68,
+        "incomplete": 5,
+        "mismatch": 1,
+        "interrupted": 17
+      }
+    },
+    "EIICBP__up--HPr__down": {
+      "histories": 109,
+      "terminal": 26,
+      "unfinished": 83,
+      "states": {
+        "not_started": 66,
+        "confirmed": 21,
+        "interrupted": 17,
+        "mismatch": 5
+      }
+    },
+    "EIICBP__up--HPr__up": {
+      "histories": 109,
+      "terminal": 24,
+      "unfinished": 85,
+      "states": {
+        "confirmed": 22,
+        "not_started": 71,
+        "mismatch": 2,
+        "interrupted": 14
+      }
+    },
+    "EIICBP__up--PyrPI__down": {
+      "histories": 109,
+      "terminal": 22,
+      "unfinished": 87,
+      "states": {
+        "interrupted": 14,
+        "confirmed": 14,
+        "not_started": 73,
+        "mismatch": 7,
+        "incomplete": 1
+      }
+    },
+    "EIICBP__up--PyrPI__up": {
+      "histories": 109,
+      "terminal": 20,
+      "unfinished": 89,
+      "states": {
+        "confirmed": 11,
+        "not_started": 79,
+        "mismatch": 9,
+        "interrupted": 10
+      }
+    },
+    "EIICB__down--EIIAP__up": {
+      "histories": 109,
+      "terminal": 45,
+      "unfinished": 64,
+      "states": {
+        "confirmed": 45,
+        "not_started": 62,
+        "interrupted": 2
+      }
+    },
+    "EIICB__down--EIIA__up": {
+      "histories": 109,
+      "terminal": 34,
+      "unfinished": 75,
+      "states": {
+        "not_started": 74,
+        "confirmed": 34,
+        "interrupted": 1
+      }
+    },
+    "EIPHPr__down--EIIAPIICB__down": {
+      "histories": 109,
+      "terminal": 39,
+      "unfinished": 70,
+      "states": {
+        "confirmed": 39,
+        "not_started": 70
+      }
+    },
+    "EIPHPr__down--EIIAPIICB__up": {
+      "histories": 109,
+      "terminal": 42,
+      "unfinished": 67,
+      "states": {
+        "confirmed": 42,
+        "not_started": 66,
+        "interrupted": 1
+      }
+    },
+    "EIPHPr__down--EIIAP__up": {
+      "histories": 109,
+      "terminal": 44,
+      "unfinished": 65,
+      "states": {
+        "confirmed": 44,
+        "not_started": 64,
+        "interrupted": 1
+      }
+    },
+    "EIPHPr__down--EIIA__up": {
+      "histories": 109,
+      "terminal": 34,
+      "unfinished": 75,
+      "states": {
+        "confirmed": 34,
+        "not_started": 73,
+        "interrupted": 2
+      }
+    },
+    "EIPHPr__down--EIICBPGlc__down": {
+      "histories": 109,
+      "terminal": 43,
+      "unfinished": 66,
+      "states": {
+        "confirmed": 43,
+        "not_started": 66
+      }
+    },
+    "EIPHPr__down--EIICBPGlc__up": {
+      "histories": 109,
+      "terminal": 33,
+      "unfinished": 76,
+      "states": {
+        "confirmed": 33,
+        "not_started": 71,
+        "interrupted": 5
+      }
+    },
+    "EIPHPr__down--EIICBP__up": {
+      "histories": 109,
+      "terminal": 36,
+      "unfinished": 73,
+      "states": {
+        "not_started": 68,
+        "confirmed": 36,
+        "interrupted": 5
+      }
+    },
+    "EIPHPr__down--EI__up": {
+      "histories": 109,
+      "terminal": 36,
+      "unfinished": 73,
+      "states": {
+        "not_started": 73,
+        "confirmed": 34,
+        "mismatch": 2
+      }
+    },
+    "EIPHPr__down--HPrPIIA__up": {
+      "histories": 109,
+      "terminal": 36,
+      "unfinished": 73,
+      "states": {
+        "not_started": 72,
+        "confirmed": 36,
+        "interrupted": 1
+      }
+    },
+    "EIPHPr__down--HPrP__down": {
+      "histories": 109,
+      "terminal": 44,
+      "unfinished": 65,
+      "states": {
+        "confirmed": 42,
+        "not_started": 64,
+        "mismatch": 2,
+        "interrupted": 1
+      }
+    },
+    "EIPHPr__down--HPrP__up": {
+      "histories": 109,
+      "terminal": 64,
+      "unfinished": 45,
+      "states": {
+        "confirmed": 64,
+        "not_started": 42,
+        "interrupted": 3
+      }
+    },
+    "EIPHPr__down--HPr__up": {
+      "histories": 109,
+      "terminal": 36,
+      "unfinished": 73,
+      "states": {
+        "confirmed": 36,
+        "not_started": 72,
+        "interrupted": 1
+      }
+    },
+    "EI__down--EIIAPIICB__down": {
+      "histories": 109,
+      "terminal": 37,
+      "unfinished": 72,
+      "states": {
+        "confirmed": 37,
+        "not_started": 69,
+        "interrupted": 3
+      }
+    },
+    "EI__down--EIIAPIICB__up": {
+      "histories": 109,
+      "terminal": 37,
+      "unfinished": 72,
+      "states": {
+        "confirmed": 33,
+        "not_started": 70,
+        "incomplete": 4,
+        "interrupted": 2
+      }
+    },
+    "EI__down--EIIAP__down": {
+      "histories": 109,
+      "terminal": 32,
+      "unfinished": 77,
+      "states": {
+        "confirmed": 32,
+        "not_started": 76,
+        "interrupted": 1
+      }
+    },
+    "EI__down--EIIAP__up": {
+      "histories": 109,
+      "terminal": 41,
+      "unfinished": 68,
+      "states": {
+        "not_started": 66,
+        "confirmed": 41,
+        "interrupted": 2
+      }
+    },
+    "EI__down--EIIA__down": {
+      "histories": 109,
+      "terminal": 38,
+      "unfinished": 71,
+      "states": {
+        "confirmed": 38,
+        "not_started": 66,
+        "interrupted": 5
+      }
+    },
+    "EI__down--EIIA__up": {
+      "histories": 109,
+      "terminal": 25,
+      "unfinished": 84,
+      "states": {
+        "not_started": 83,
+        "confirmed": 25,
+        "interrupted": 1
+      }
+    },
+    "EI__down--EIICBPGlc__down": {
+      "histories": 109,
+      "terminal": 47,
+      "unfinished": 62,
+      "states": {
+        "confirmed": 45,
+        "not_started": 60,
+        "interrupted": 2,
+        "mismatch": 2
+      }
+    },
+    "EI__down--EIICBP__up": {
+      "histories": 109,
+      "terminal": 32,
+      "unfinished": 77,
+      "states": {
+        "not_started": 65,
+        "confirmed": 31,
+        "interrupted": 12,
+        "mismatch": 1
+      }
+    },
+    "EI__down--EIICB__up": {
+      "histories": 109,
+      "terminal": 42,
+      "unfinished": 67,
+      "states": {
+        "not_started": 66,
+        "confirmed": 42,
+        "interrupted": 1
+      }
+    },
+    "EI__down--EIPHPr__down": {
+      "histories": 109,
+      "terminal": 39,
+      "unfinished": 70,
+      "states": {
+        "confirmed": 39,
+        "not_started": 69,
+        "interrupted": 1
+      }
+    },
+    "EI__down--HPrPIIA__down": {
+      "histories": 109,
+      "terminal": 35,
+      "unfinished": 74,
+      "states": {
+        "not_started": 72,
+        "confirmed": 35,
+        "interrupted": 2
+      }
+    },
+    "EI__down--HPrP__down": {
+      "histories": 109,
+      "terminal": 35,
+      "unfinished": 74,
+      "states": {
+        "confirmed": 35,
+        "not_started": 73,
+        "interrupted": 1
+      }
+    },
+    "EI__down--HPr__down": {
+      "histories": 109,
+      "terminal": 38,
+      "unfinished": 71,
+      "states": {
+        "confirmed": 36,
+        "mismatch": 2,
+        "not_started": 70,
+        "interrupted": 1
+      }
+    },
+    "EI__down--HPr__up": {
+      "histories": 109,
+      "terminal": 37,
+      "unfinished": 72,
+      "states": {
+        "not_started": 70,
+        "incomplete": 4,
+        "confirmed": 33,
+        "interrupted": 2
+      }
+    },
+    "EI__down--PyrPI__down": {
+      "histories": 109,
+      "terminal": 30,
+      "unfinished": 79,
+      "states": {
+        "not_started": 78,
+        "confirmed": 30,
+        "interrupted": 1
+      }
+    },
+    "HPr__down--EIIAPIICB__down": {
+      "histories": 109,
+      "terminal": 28,
+      "unfinished": 81,
+      "states": {
+        "not_started": 79,
+        "confirmed": 27,
+        "mismatch": 1,
+        "interrupted": 2
+      }
+    },
+    "HPr__down--EIIAPIICB__up": {
+      "histories": 109,
+      "terminal": 31,
+      "unfinished": 78,
+      "states": {
+        "not_started": 77,
+        "confirmed": 29,
+        "incomplete": 2,
+        "interrupted": 1
+      }
+    },
+    "HPr__down--EIIAP__up": {
+      "histories": 109,
+      "terminal": 48,
+      "unfinished": 61,
+      "states": {
+        "not_started": 57,
+        "interrupted": 4,
+        "confirmed": 48
+      }
+    },
+    "HPr__down--EIICBPGlc__up": {
+      "histories": 109,
+      "terminal": 39,
+      "unfinished": 70,
+      "states": {
+        "not_started": 70,
+        "confirmed": 39
+      }
+    },
+    "HPr__down--EIICBP__up": {
+      "histories": 109,
+      "terminal": 22,
+      "unfinished": 87,
+      "states": {
+        "not_started": 80,
+        "interrupted": 7,
+        "confirmed": 22
+      }
+    },
+    "HPr__up--EIIAPIICB__down": {
+      "histories": 109,
+      "terminal": 30,
+      "unfinished": 79,
+      "states": {
+        "not_started": 71,
+        "interrupted": 8,
+        "confirmed": 26,
+        "mismatch": 2,
+        "incomplete": 2
+      }
+    },
+    "HPr__up--EIIAPIICB__up": {
+      "histories": 109,
+      "terminal": 40,
+      "unfinished": 69,
+      "states": {
+        "confirmed": 39,
+        "not_started": 65,
+        "interrupted": 4,
+        "mismatch": 1
+      }
+    },
+    "HPr__up--EIIAP__down": {
+      "histories": 109,
+      "terminal": 33,
+      "unfinished": 76,
+      "states": {
+        "not_started": 74,
+        "interrupted": 2,
+        "confirmed": 32,
+        "mismatch": 1
+      }
+    },
+    "HPr__up--EIIAP__up": {
+      "histories": 109,
+      "terminal": 35,
+      "unfinished": 74,
+      "states": {
+        "not_started": 70,
+        "confirmed": 35,
+        "interrupted": 4
+      }
+    },
+    "HPr__up--EIIA__down": {
+      "histories": 109,
+      "terminal": 27,
+      "unfinished": 82,
+      "states": {
+        "not_started": 79,
+        "confirmed": 27,
+        "interrupted": 3
+      }
+    },
+    "HPr__up--EIIA__up": {
+      "histories": 109,
+      "terminal": 34,
+      "unfinished": 75,
+      "states": {
+        "confirmed": 16,
+        "not_started": 74,
+        "incomplete": 18,
+        "interrupted": 1
+      }
+    },
+    "HPr__up--EIICBPGlc__down": {
+      "histories": 109,
+      "terminal": 48,
+      "unfinished": 61,
+      "states": {
+        "incomplete": 7,
+        "not_started": 60,
+        "confirmed": 39,
+        "interrupted": 1,
+        "mismatch": 2
+      }
+    },
+    "HPr__up--EIICBPGlc__up": {
+      "histories": 109,
+      "terminal": 41,
+      "unfinished": 68,
+      "states": {
+        "not_started": 64,
+        "confirmed": 40,
+        "interrupted": 4,
+        "mismatch": 1
+      }
+    },
+    "HPr__up--EIICBP__down": {
+      "histories": 109,
+      "terminal": 49,
+      "unfinished": 60,
+      "states": {
+        "confirmed": 40,
+        "not_started": 58,
+        "mismatch": 3,
+        "incomplete": 6,
+        "interrupted": 2
+      }
+    },
+    "HPr__up--EIICBP__up": {
+      "histories": 109,
+      "terminal": 32,
+      "unfinished": 77,
+      "states": {
+        "not_started": 76,
+        "confirmed": 30,
+        "mismatch": 2,
+        "interrupted": 1
+      }
+    },
+    "HPr__up--EIICB__down": {
+      "histories": 109,
+      "terminal": 33,
+      "unfinished": 76,
+      "states": {
+        "not_started": 71,
+        "incomplete": 5,
+        "interrupted": 5,
+        "confirmed": 26,
+        "mismatch": 2
+      }
+    },
+    "HPr__up--EIICB__up": {
+      "histories": 109,
+      "terminal": 57,
+      "unfinished": 52,
+      "states": {
+        "not_started": 49,
+        "confirmed": 56,
+        "interrupted": 3,
+        "mismatch": 1
+      }
+    },
+    "HPr__up--EIPHPr__down": {
+      "histories": 109,
+      "terminal": 50,
+      "unfinished": 59,
+      "states": {
+        "not_started": 57,
+        "confirmed": 46,
+        "interrupted": 2,
+        "incomplete": 2,
+        "mismatch": 2
+      }
+    },
+    "HPr__up--EIPHPr__up": {
+      "histories": 109,
+      "terminal": 40,
+      "unfinished": 69,
+      "states": {
+        "not_started": 66,
+        "confirmed": 31,
+        "incomplete": 7,
+        "mismatch": 2,
+        "interrupted": 3
+      }
+    },
+    "HPr__up--EIP__down": {
+      "histories": 109,
+      "terminal": 27,
+      "unfinished": 82,
+      "states": {
+        "confirmed": 23,
+        "not_started": 78,
+        "interrupted": 4,
+        "incomplete": 4
+      }
+    },
+    "HPr__up--EIP__up": {
+      "histories": 109,
+      "terminal": 31,
+      "unfinished": 78,
+      "states": {
+        "not_started": 70,
+        "confirmed": 22,
+        "incomplete": 7,
+        "mismatch": 2,
+        "interrupted": 8
+      }
+    },
+    "HPr__up--EI__down": {
+      "histories": 109,
+      "terminal": 31,
+      "unfinished": 78,
+      "states": {
+        "not_started": 75,
+        "interrupted": 3,
+        "confirmed": 29,
+        "incomplete": 2
+      }
+    },
+    "HPr__up--EI__up": {
+      "histories": 109,
+      "terminal": 30,
+      "unfinished": 79,
+      "states": {
+        "interrupted": 5,
+        "not_started": 74,
+        "confirmed": 21,
+        "incomplete": 6,
+        "mismatch": 3
+      }
+    },
+    "HPr__up--HPrPIIA__down": {
+      "histories": 109,
+      "terminal": 45,
+      "unfinished": 64,
+      "states": {
+        "not_started": 61,
+        "confirmed": 38,
+        "incomplete": 5,
+        "interrupted": 3,
+        "mismatch": 2
+      }
+    },
+    "HPr__up--PyrPI__down": {
+      "histories": 109,
+      "terminal": 34,
+      "unfinished": 75,
+      "states": {
+        "not_started": 71,
+        "interrupted": 4,
+        "confirmed": 31,
+        "mismatch": 1,
+        "incomplete": 2
+      }
+    },
+    "HPr__up--PyrPI__up": {
+      "histories": 109,
+      "terminal": 25,
+      "unfinished": 84,
+      "states": {
+        "not_started": 78,
+        "incomplete": 6,
+        "interrupted": 6,
+        "mismatch": 14,
+        "confirmed": 5
+      }
+    }
+  }
+}

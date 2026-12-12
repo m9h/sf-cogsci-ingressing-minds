@@ -1,0 +1,83 @@
+{
+  "payload_verification": {
+    "previous_collection_sha256": "1038032fbcc7cff4705e72afa4cd638805d2a3d731acb99d98a643c943fc0f2a",
+    "collection_sha256": "8195990eaf67055187b1da9597e827b69001eb7cfc01a32b6fffc4a369a2dd39",
+    "verified_reused_payloads": 1123,
+    "all_original_zip_hashes_checked": true,
+    "all_available_arrays_reaudited": true,
+    "wrapper_sha256": "09bac8f64df356df36a9260fd34dc49044d56c735feb392948eb5d763790569a"
+  },
+  "checked_at": "2026-12-12T08:23:35.493705+00:00",
+  "source_runs": {
+    "373": 48948992149
+  },
+  "additional_complete": [
+    373
+  ],
+  "previous_854_retained": true,
+  "complete_arrays": 855,
+  "branches_agreeing": 60,
+  "pairwise_comparisons": 360,
+  "all_comparisons_passed": true,
+  "branch_counts": {
+    "agreement": 60,
+    "incomplete": 320
+  },
+  "task_counts": {
+    "completed": 855,
+    "checkpointed": 269,
+    "pending": 396
+  },
+  "verification_errors": [],
+  "collection_sha256": "8195990eaf67055187b1da9597e827b69001eb7cfc01a32b6fffc4a369a2dd39",
+  "audit_sha256": "43588613e1ff09cefc29d845cb70f97b29dfc926984e5f3557350483c8fd4014",
+  "selected_cases_passed": 0,
+  "additional_submission": {
+    "checked_at": "2026-12-12T08:21:14.007681+00:00",
+    "run_id": 48948992149,
+    "revision": "b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5",
+    "gate": 150551468439,
+    "linux_tests": 365,
+    "all_tasks": 1520,
+    "unchanged_tasks": 1492,
+    "branches": 380,
+    "selected_cases": 12,
+    "prior_sha256": "5600cbfd5c16eaecf48143619af99f7b0f5b9ee0370abfd1568a38452bf0847f",
+    "selection_sha256": "28bb4f17f615196d0727089467ad14ce6f7ef7234babd43b5a374e3e4042cc2d",
+    "case_indices": [
+      373,
+      375,
+      392,
+      394,
+      395,
+      398,
+      399,
+      409,
+      411,
+      552,
+      638,
+      736,
+      737,
+      739,
+      812,
+      833,
+      835,
+      881,
+      883,
+      1124,
+      1126,
+      1165,
+      1166,
+      1167,
+      1244,
+      1441,
+      1492,
+      1498
+    ],
+    "prior_indices_preserved": 64,
+    "remaining_unsubmitted_at_original_binding": 315,
+    "remaining_unsubmitted": 255,
+    "case_recovery_claimed": false
+  },
+  "whole_model_pass_claimed": false
+}

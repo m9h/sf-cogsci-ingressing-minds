@@ -1,0 +1,56 @@
+{
+  "acceptance": {
+    "atol": 1e-07,
+    "rtol": 2e-05
+  },
+  "binding_sha256": "17411ed01a592629d5293ffb1c1b79439c6f6fd77c7965aa224fa35a37348c10",
+  "integrations_performed": 0,
+  "model_id": "BIOMD0000000069",
+  "original": {
+    "scipy": {
+      "adjacent_pairs_sharing_intervals": 440,
+      "cross_partition_pairs": 428,
+      "different_bits": 103,
+      "distinct": 660977,
+      "max_scaled_error": 1.0843216510281941e-06,
+      "requests": 444,
+      "sample_vectors": 75360930,
+      "segments": 3258006,
+      "shared": 2597029
+    },
+    "scipy_refined": {
+      "adjacent_pairs_sharing_intervals": 423,
+      "cross_partition_pairs": 412,
+      "different_bits": 108,
+      "distinct": 641991,
+      "max_scaled_error": 1.0294781089280194e-07,
+      "requests": 427,
+      "sample_vectors": 72233860,
+      "segments": 3107503,
+      "shared": 2465512
+    }
+  },
+  "restart_validated": false,
+  "reused_integrations": 0,
+  "revision": "57cf4c983fb60d46cda18d4e3d2c9b2a49304e64",
+  "submitted_runs": [
+    46343854645,
+    48946585662
+  ],
+  "unscheduled": {
+    "scipy": {
+      "adjacent_pairs_sharing_intervals": 848,
+      "distinct": 1030835,
+      "requests": 852,
+      "segments": 6287016,
+      "shared": 5256181
+    },
+    "scipy_refined": {
+      "adjacent_pairs_sharing_intervals": 849,
+      "distinct": 1031835,
+      "requests": 853,
+      "segments": 6297517,
+      "shared": 5265682
+    }
+  }
+}
