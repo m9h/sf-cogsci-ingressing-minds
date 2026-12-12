@@ -27,7 +27,11 @@ No local numerical worker has been resumed; the user's instruction to leave
 them stopped remains in force. The dated results below retain the earlier
 evidence history.
 
-## Current execution
+## Execution snapshot: 29 November 2026
+
+For the meeting-ready material and the latest targeted job check, see the
+[15 December progress review](docs/meeting-2026-12-15.md) and
+[output guide](docs/outputs.md). The account below retains its original date.
 
 The [current validation table](README.md#2-regulatory-network-memory) is the
 canonical summary of verified results through **29 November 2026 UTC**. Each

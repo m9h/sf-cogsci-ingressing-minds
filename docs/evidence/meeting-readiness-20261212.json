@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-12T07:18:32.476954+00:00",
+  "meeting_date": "2026-12-15",
+  "remote_branch_heads_verified": true,
+  "notebooks": [
+    {
+      "repository": "m9h/cell_research",
+      "revision": "397e94c4c1f5b7c6367c2c4cb603eab4fdd274a2",
+      "notebook": "examples/01_progress.ipynb",
+      "sha256": "397e39d5da69ef21f2f1a79c61c661857eb37a76528bbad65ce799527a36a5fa",
+      "code_cells": 4,
+      "executed_cells": 4,
+      "output_cells": 3,
+      "saved_errors": 0
+    },
+    {
+      "repository": "m9h/cell_research",
+      "revision": "397e94c4c1f5b7c6367c2c4cb603eab4fdd274a2",
+      "notebook": "examples/02_damage.ipynb",
+      "sha256": "daa44c6f8d09ec63e685c8dc18456f64dfc926cddfe820b9ff3919c11af4f135",
+      "code_cells": 4,
+      "executed_cells": 4,
+      "output_cells": 3,
+      "saved_errors": 0
+    },
+    {
+      "repository": "m9h/cell_research",
+      "revision": "397e94c4c1f5b7c6367c2c4cb603eab4fdd274a2",
+      "notebook": "examples/03_clustering.ipynb",
+      "sha256": "a01864d92d6bd7ef4a2310f608b90a1f29d579646b627d8e9990d3ae3986d334",
+      "code_cells": 4,
+      "executed_cells": 4,
+      "output_cells": 3,
+      "saved_errors": 0
+    },
+    {
+      "repository": "m9h/paradox-dynamics",
+      "revision": "1c3ab6ad40f0546d952e331c40b45ed0881f25ae",
+      "notebook": "examples/paradox_lab.ipynb",
+      "sha256": "2beb2466395728969a2bf9cdb7df53c430dc1b7f8732cb31d4b0d1ae5f7e46b8",
+      "code_cells": 12,
+      "executed_cells": 12,
+      "output_cells": 12,
+      "saved_errors": 0
+    },
+    {
+      "repository": "m9h/GRN_ODE",
+      "revision": "70a3afad61357e94873ff62a7300c099b4c7ae3e",
+      "notebook": "python/examples/memory_lab.ipynb",
+      "sha256": "661a615565d2f814ff3305d90c794fa6cc90d5432909f89e4bdc6b8b06adb524",
+      "code_cells": 9,
+      "executed_cells": 9,
+      "output_cells": 8,
+      "saved_errors": 0
+    }
+  ],
+  "saved_notebooks_checked": 5,
+  "fresh_kernel_execution_performed": false,
+  "figure_guide": {
+    "figures": 15,
+    "sha256": "ff1ba41ffa455268562708b127d123db55572894ea121195cea827fb5aac5130"
+  },
+  "interpretation": "Saved outputs are ready to read without installing software. This check does not assert fresh execution or browser widget compatibility.",
+  "flowersteam_pull_request_9": {
+    "state": "open",
+    "merged": false,
+    "url": "https://github.com/flowersteam/sbmltoodejax/pull/9"
+  }
+}

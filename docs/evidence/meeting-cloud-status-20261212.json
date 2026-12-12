@@ -1,0 +1,148 @@
+{
+  "checked_at": "2026-12-12 07:18:32 UTC",
+  "runs": [
+    {
+      "kind": "fuss-pilot",
+      "run_id": 46343854645,
+      "source_revision": "57cf4c983fb60d46cda18d4e3d2c9b2a49304e64",
+      "run_status": "completed",
+      "run_conclusion": "success",
+      "jobs": [
+        {
+          "id": 141601486243,
+          "name": "validation",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-11-30T03:20:10Z"
+        },
+        {
+          "id": 141609629124,
+          "name": "fuss-request-job-54",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-11-30T04:12:57Z"
+        },
+        {
+          "id": 141609629368,
+          "name": "fuss-request-job-0",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-11-30T03:42:54Z"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15346756068,
+          "name": "fuss-requests-job-54-attempt-1",
+          "size_in_bytes": 6764330,
+          "digest": "sha256:fc1ac0b90413b3dac9f18aa485cf28fa4659ca0fe917cc9faa425aa4047e96c2",
+          "expired": false
+        },
+        {
+          "id": 15344987929,
+          "name": "fuss-requests-job-0-attempt-1",
+          "size_in_bytes": 198120359,
+          "digest": "sha256:07195cd6e1881ddf357604e40c648ec68b98a3017c2bf850b151b50fbdafd441",
+          "expired": false
+        },
+        {
+          "id": 15343893380,
+          "name": "fuss-request-validation",
+          "size_in_bytes": 3733,
+          "digest": "sha256:10486bca279640af0bc748793a8e6151eb48bd773f222d51fec4ab6b8e1090ca",
+          "expired": false
+        }
+      ],
+      "new_outputs_numerically_audited": false
+    },
+    {
+      "kind": "marhl-three-continuations",
+      "run_id": 46346661494,
+      "source_revision": "33c3c1d068e36b57b7d9070ebc5957b1faa7baac",
+      "run_status": "completed",
+      "run_conclusion": "failure",
+      "jobs": [
+        {
+          "id": 141610412311,
+          "name": "marhl-full-precision",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-11-30T03:32:55Z"
+        },
+        {
+          "id": 141613958015,
+          "name": "marhl-precision-task-82",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-11-30T05:21:27Z"
+        },
+        {
+          "id": 141613958016,
+          "name": "marhl-precision-task-83",
+          "status": "completed",
+          "conclusion": "failure",
+          "completed_at": "2026-11-30T07:43:47Z"
+        },
+        {
+          "id": 141613958057,
+          "name": "marhl-precision-task-87",
+          "status": "completed",
+          "conclusion": "failure",
+          "completed_at": "2026-11-30T08:21:04Z"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15357784301,
+          "name": "marhl-precision-task-87-attempt-1",
+          "size_in_bytes": 1105328,
+          "digest": "sha256:793725f69e8ff6a4259bd7c22b76bccff2aee92d392349cb1362f799a8575b49",
+          "expired": false
+        },
+        {
+          "id": 15356576624,
+          "name": "marhl-precision-task-83-attempt-1",
+          "size_in_bytes": 4916821,
+          "digest": "sha256:88058107aeb0efbac3562bb73698ca421e45d6fb951c1646891cc03542555785",
+          "expired": false
+        },
+        {
+          "id": 15348962927,
+          "name": "marhl-precision-task-82-attempt-1",
+          "size_in_bytes": 12550754,
+          "digest": "sha256:0b145bdcccdced47b78f66e28cf84b9058228b96174a9bd653a427cf2227b3a2",
+          "expired": false
+        },
+        {
+          "id": 15344099773,
+          "name": "marhl-collection-test-report",
+          "size_in_bytes": 5611,
+          "digest": "sha256:e68fd4411d2819844f92e20351b10519d98a7b95e27250376826bf62b4e2d035",
+          "expired": false
+        }
+      ],
+      "new_outputs_numerically_audited": false
+    },
+    {
+      "kind": "ciliberto-65-audits",
+      "run_id": 46343576742,
+      "source_revision": "9a72069c47a0b3aef5c59aa2caccc89b919d69e2",
+      "run_status": "completed",
+      "run_conclusion": "success",
+      "total_jobs": 66,
+      "successful_jobs": 66,
+      "artifacts": 65,
+      "locally_verified_output_partitions": [
+        4,
+        5
+      ],
+      "remaining_output_artifacts_to_verify": 63
+    }
+  ],
+  "new_numerical_integrations": 0,
+  "new_workflow_dispatches": 0,
+  "new_case_recovery_claimed": false,
+  "new_whole_model_pass_claimed": false,
+  "raw_snapshot_directory": "/Users/mhough/Workspace/grn-computation-evidence/finished-output-collection-20261211/api",
+  "scope_note": "Only these three accepted runs were refreshed. This is not a fresh inventory of all cloud work."
+}

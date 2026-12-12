@@ -57,21 +57,24 @@ with the guide's commands.
 
 ## What the current cloud work produces
 
-Snapshot: **30 November 2026 UTC**. Recent work mainly produces trajectory files,
+Job-status snapshot: **12 December 2026 UTC**. Numerical result totals below
+remain the last audited totals from 30 November; new job completion is not counted
+as new numerical validation. Recent work mainly produces trajectory files,
 comparison reports and checkpoint records. It has not produced a new finished
 35-model figure collection.
 
 | Work | Latest verified output | Current next step |
 |---|---|---|
-| Ciliberto archive audits | [Two additional partition results](evidence/ciliberto-next65-first2-results-20261130.json): 216 trajectories, 54 agreeing branches, 324 passing comparisons | Collect the other accepted audit outputs and eventually replay all 74 selected cases |
+| Ciliberto archive audits | [Two additional partition results](evidence/ciliberto-next65-first2-results-20261130.json): 216 trajectories, 54 agreeing branches, 324 passing comparisons | All 65 submitted audit jobs have now succeeded. Collect and verify the other 63 outputs, then continue toward all 74 selected case replays |
 | Ciliberto preservation | [200 verified archive receipts](evidence/ciliberto-200-receipt-audit-20261130.json), covering 485.6 GB of original archives; [132 new manifest downloads match](evidence/ciliberto-132-fresh-manifests-20261130.json) | The [expanded audit configuration](evidence/ciliberto-expanded-audit-source-20261130.json) is published and locally checked; its 134 additional audits are not yet submitted |
-| Marhl recovery | [317 complete trajectories, 35 agreeing branches and three new checkpoints](evidence/marhl-five-recovery-output-audit-20261130.json) | [Three accepted continuation jobs](https://github.com/m9h/GRN_ODE/actions/runs/46346661494) are running from those checkpoints; their [347-test gate and exact ancestry verify](evidence/marhl-three-checkpoint-continuation-20261130.json) |
+| Marhl recovery | [317 complete trajectories, 35 agreeing branches and three new checkpoints](evidence/marhl-five-recovery-output-audit-20261130.json) | [All three continuation jobs have ended](https://github.com/m9h/GRN_ODE/actions/runs/46346661494): task 82 succeeded; tasks 83 and 87 have failed job statuses. Inspect and audit their saved outputs before classifying numerical outcomes |
 | Fuss request scheduling | [215-test Linux validation passes](evidence/fuss-request-pilot-linux-gate-20261130.json); both jobs in the [33-request pilot](https://github.com/m9h/GRN_ODE/actions/runs/46343854645) have finished successfully | Collect and validate the actual pilot outputs before counting new trajectories; the other 1,799 jobs have not been submitted |
 
 Archive preservation, a successful job and a software test are different from
 a verified numerical result. None of these recent updates adds a whole-model
-pass or completes the full validation goal. The nine local computation workers
-remain stopped as requested; current numerical continuations run in the cloud.
+pass or completes the full validation goal. [The fresh status record](evidence/meeting-cloud-status-20261212.json)
+covers only these three submitted runs, not every cloud workflow. No local
+computation worker was resumed during this review.
 
 The [evidence directory](evidence/) contains the published machine-readable
 records. The [validation guide](kinetics-validation.md) explains the outstanding

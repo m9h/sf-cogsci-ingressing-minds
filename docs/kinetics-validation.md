@@ -2,6 +2,11 @@
 
 For the finished plots, per-model tables and current cloud outputs, start with
 [Where are the computational outputs?](outputs.md).
+The [15 December meeting review](meeting-2026-12-15.md) selects the finished
+examples for discussion. The dated execution accounts below preserve historical
+observations; [12 December's job check](evidence/meeting-cloud-status-20261212.json)
+confirms the Fuss pilot, Ciliberto 65-audit batch and three Marhl continuations
+have all ended. Newly available outputs still require collection and validation.
 
 The reading-group question is whether fixed biochemical reaction rules can
 produce responses that depend on earlier stimulation. In an ODE model,
