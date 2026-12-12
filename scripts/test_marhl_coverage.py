@@ -41,3 +41,18 @@ class MarhlTest(unittest.TestCase):
         for record in [*data["cases"].values(), data["unique_tasks"]]:
             self.assertEqual(record["required"], sum(record[k] for k in
                                                      ("verified", "checkpointed", "pending")))
+
+    def test_restarted_histories_preserve_parents(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        old = json.loads((root / "marhl-seventeen-20261212.json").read_bytes())
+        new = json.loads((root / "marhl-eighteen-20261212.json").read_bytes())
+        binding = json.loads((root / "marhl-recovery-binding-20261212.json").read_bytes())
+        self.assertEqual(new["selection_sha256"], binding["updated_selection_sha256"])
+        self.assertEqual(new["payload_verification"]["previous_collection_sha256"], old["collection_sha256"])
+        self.assertEqual(new["prior_complete_preserved"], old["complete_arrays"])
+        parents = new["payload_verification"]["pending_parents"]
+        self.assertEqual(set(parents), {"683", "1379"})
+        states = new["unique_tasks"]
+        self.assertEqual(states["verified"], old["complete_arrays"]+len(new["additional_complete"]))
+        self.assertEqual(states["pending"], new["missing_without_prior_checkpoint"]+len(parents))
+        self.assertEqual(new["agreeing_histories"]*6, new["checked_comparisons"])

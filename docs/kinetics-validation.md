@@ -11,6 +11,60 @@ have all ended. Their [verified outputs and subsequent runs](outputs.md#what-the
 are summarized in the output guide. The following accounts describe individual
 stages of the work at the dates indicated.
 
+## Where Ciliberto trajectories disagree
+
+**All 4,680 comparisons of window means passed. Seven comparisons of the
+same trajectories failed at individual sample times.** The [case map and
+diagnostic replay](evidence/ciliberto-case-map-20261212.json) cover all
+three disagreements in the [original 260 diagnostics](evidence/ciliberto-first-complete-20261121.json).
+Each history has 221,001 samples for 20 observables. We checked all six pairs
+of four trajectories, using RoadRunner and SciPy Radau at two settings each.
+
+| Third-trial history | Where the solvers differ | Sample times outside tolerance | Largest error divided by tolerance |
+|---|---|---:|---:|
+| Xic down, with cue | The two Radau settings disagree on Kin_a | 3, from 2204.04 through 2204.06 | 1.017 |
+| Xic down, sham | The two Radau settings disagree on Kin_a | 4, from 2203.96 through 2203.99 | 1.037 |
+| Deg_a down, sham | Five pairs disagree on Deg_a. The two Radau settings agree with each other. | 69–77 per failing pair, within 2026.21–2026.97 | 9.053 |
+
+The first two rows both belong to the case starting with Xic_PCdk2_CycE up
+and Deg_a up. The last belongs to Kin_a down and Xic_PCdk2_CycErem down.
+These are possible third trials. Whether a particular search takes that
+path depends on earlier responses. The [case auditor](https://github.com/m9h/GRN_ODE/blob/4e5ebcb2362f969f1006144e102adaee483a1f87/python/scripts/audit_scipy_breaking_cases.py#L89-L101)
+requires all possible controls to agree. Both cases therefore retain a
+numerical failure under the current evidence.
+
+For a second check, we compared the sample means for each of 13 windows
+and 20 variables, across all six pairs and three histories. The worst
+difference was **1.88% of the allowed difference**. A short excursion
+can have little influence on a window mean. The comparison uses
+`1e-7 + 2e-5 × max(|a|, |b|)` for both individual samples and means.
+We left the full trajectory criterion unchanged. The replay did not
+recompute case classifications or identify which integrator is more accurate.
+
+The 7,334 required histories include 215 previously confirmed histories,
+257 agreements and three disagreements in the diagnostic run, and
+[3,024 confirmed later controls](evidence/ciliberto-112-union-20261212.json).
+That leaves 3,835 histories awaiting audit. Cases share controls, so the
+per-case counts in the report overlap.
+
+### Reproduce the Ciliberto check
+
+Use a clean [GRN_ODE checkout](https://github.com/m9h/GRN_ODE/tree/4e5ebcb2362f969f1006144e102adaee483a1f87)
+at revision `4e5ebcb2362f969f1006144e102adaee483a1f87` with its Python
+dependencies. From the hub, point the [replay script](../scripts/ciliberto_cases.py)
+at a directory containing the original ZIPs from [run 44407336593](https://github.com/m9h/GRN_ODE/actions/runs/44407336593).
+The expected filenames are `artifact-14520871978.zip`, `artifact-14564125376.zip`
+and `artifact-14569556549.zip`. The raw ZIPs are retained separately from
+the hub. GitHub downloads depend on artifact retention.
+
+```sh
+../GRN_ODE/python/.venv/bin/python -B scripts/ciliberto_cases.py ../GRN_ODE /path/to/archives
+```
+
+The script verifies archive and array hashes, observation grids and solver
+settings. It reads the twelve disputed-history arrays and uses existing
+audit reports for the other histories.
+
 ## Where the Rohwer solvers disagree
 
 We verified [208 additional original archives](evidence/rohwer-original208-verification-20261212.json)
