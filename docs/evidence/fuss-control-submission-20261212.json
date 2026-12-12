@@ -1,0 +1,27 @@
+{
+  "id": 48954112907,
+  "run_attempt": 1,
+  "head_sha": "57cf4c983fb60d46cda18d4e3d2c9b2a49304e64",
+  "head_branch": "kinetics-fuss-request-scheduling",
+  "workflow_id": 420439895,
+  "path": ".github/workflows/scipy-case-controls.yml",
+  "created_at": "2026-12-12T08:47:08Z",
+  "event": "workflow_dispatch",
+  "request": {
+    "ref": "kinetics-fuss-request-scheduling",
+    "inputs": {
+      "operation": "compute",
+      "job_indices": "[68,69,536,537,570,571,699,700,731,732,839,840,1021,1022,1111,1112,1159,1160,1319,1320]"
+    }
+  },
+  "previous_runs": [
+    46343854645,
+    48946585662
+  ],
+  "coverage_sha256": "de1d4798a223681f7a6d61f7a8fcdc6a4e0e98a8c15a7f243589b4dc908c109e",
+  "unassigned_after_submission": 1685,
+  "prior_jobs": 96,
+  "requested_jobs": 20,
+  "new_results_included": false,
+  "status_at_submission": "queued"
+}

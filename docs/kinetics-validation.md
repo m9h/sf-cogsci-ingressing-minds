@@ -162,7 +162,7 @@ matching [215-test Linux gate that now passes](evidence/fuss-request-pilot-linux
 [All 33 pilot outputs now verify](evidence/fuss-pilot-results-20261212.json).
 A subsequent batch schedules another 1,713 requests across 94 jobs.
 The [first 41 follow-up outputs](evidence/fuss-followup41-20261212.json) add 1,312
-complete trajectories. Another 1,705 jobs remain unscheduled. Individual requests could still
+complete trajectories. After a further 20 submissions, 1,685 jobs remain unscheduled. Individual requests could still
 exceed a hosted runner's time limit.
 
 The inventory rechecks all 457 existing branch records and binds their array
@@ -237,9 +237,38 @@ new integrations and does not run the final case auditor. For the incremental
 version, pass `--reuse-dec12` to reuse the earlier log only where the complete
 set of trajectory hashes is unchanged. Both modes write the same log format.
 
+### Which Fuss controls come first?
+
+The [case inventory](evidence/fuss-control-coverage-20261212.json) shows that
+each of the 18 cases could require 85 histories, including the untreated
+baseline. Thirteen are common to every case. The remaining 72 in each
+case are unique. That gives 13 + 18 × 72 = 1,309 histories across the model.
+
+Four shared histories already have all four solver trajectories. The other
+nine each have two COPASI trajectories and still need both Radau settings.
+The [new cloud run](https://github.com/m9h/GRN_ODE/actions/runs/48954112907)
+requests those 18 integrations plus two for one additional history in
+`srco__up--srci__up`. That case had the fewest missing trajectories for
+its first trial, with 28 of 36 already verified. Six of the missing eight
+are also in the shared set.
+
+The [submission record](evidence/fuss-control-submission-20261212.json)
+counts each request once. Its 20 jobs are separate from the preceding 96
+and leave 1,685 in the schedule. The counts above include no results from
+the new run. Even if all first-trial trajectories agree, later trials and
+the original scoring rules still apply.
+
+To reproduce the selection from the pre-submission snapshot, use the
+same pinned checkout as for the array replay. This [script](../scripts/fuss_case_coverage.py)
+reads the retained log and scheduling inventory without dispatching jobs.
+
+```sh
+../GRN_ODE/python/.venv/bin/python -B scripts/fuss_case_coverage.py ../GRN_ODE
+```
+
 ### How much of the Fuss calculation repeats?
 
-Of the 1,705 Radau runs still unscheduled in this snapshot, many start with
+Before the 20 new submissions, many of the 1,705 unscheduled Radau runs began with
 the same stimulation history. For example, two experiments can follow the
 same training sequence and then apply different probes. We compared
 [the ordered solver calls](evidence/fuss-shared-intervals-20261212.json)

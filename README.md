@@ -135,8 +135,10 @@ reject unbound or interrupted outputs, and use the unchanged branch and case
 auditors. A [single 33-request pilot](https://github.com/m9h/GRN_ODE/actions/runs/46343854645)
 has [passed its 215-test Linux gate](docs/evidence/fuss-request-pilot-linux-gate-20261130.json).
 [Both pilot outputs now verify](docs/evidence/fuss-pilot-results-20261212.json).
-The remaining fixed schedule includes the newly submitted 94 jobs and 1,705
-further jobs. The [output guide](docs/outputs.md) records current coverage.
+After the 94-job follow-up, we submitted [20 Radau runs for shared controls
+and one first trial](docs/kinetics-validation.md#which-fuss-controls-come-first).
+The schedule still has 1,685 unsubmitted jobs. The [output guide](docs/outputs.md)
+separates submitted work from verified results.
 The dated accounts below describe earlier stages of verification.
 
 Marhl's [subsequent task-35 continuation audit](docs/evidence/marhl-task35-checkpoint-audit-20261129.json)
