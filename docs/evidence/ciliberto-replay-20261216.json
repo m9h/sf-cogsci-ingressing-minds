@@ -1,0 +1,549 @@
+{
+  "revision": "4e5ebcb2362f969f1006144e102adaee483a1f87",
+  "model_id": "BIOMD0000000697",
+  "stage_counts": {
+    "published": 215,
+    "diagnostics": 260,
+    "controls": 6859
+  },
+  "statuses": {
+    "confirmed": 7330,
+    "mismatch": 4
+  },
+  "failed_pairs": 8,
+  "checked_pairs": 44004,
+  "verified_trajectories": 29336,
+  "baseline_passed": true,
+  "cases_replayed": 74,
+  "cases_passing": 72,
+  "search_paths_differ": 0,
+  "original_passing_histories_to_revalidate": 0,
+  "case_results": {
+    "Cdk2_CycE__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Cdk2_CycE__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Cdk2_CycErem__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Cdk2_CycErem__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Deg_a__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Deg_a__down--Xic_Cdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Deg_a__down--Xic_PCdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Deg_a__down--Xic_PCdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Deg_a__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__down--Xic_PCdk2_CycErem__down": {
+      "passed": false,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": false
+    },
+    "Kin_a__up--Cdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Cdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Cdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Cdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Deg_a__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Deg_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--PCdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": false,
+      "refined_matches_original_path": false,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--PCdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--PCdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Wee1_a__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Wee1_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_Cdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_Cdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_Cdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_Cdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_PCdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_PCdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_PCdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic_PCdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xic__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xicrem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Kin_a__up--Xicrem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Cdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Cdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Cdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Cdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Deg_a__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Deg_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": false,
+      "refined_matches_original_path": false,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--PCdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--PCdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Wee1_a__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_Cdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_Cdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_Cdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_Cdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_PCdk2_CycE__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_PCdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_PCdk2_CycErem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic_PCdk2_CycErem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xic__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xicrem__down": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycE__up--Xicrem__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycErem__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "PCdk2_CycErem__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Wee1_a__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Wee1_a__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_Cdk2_CycE__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_Cdk2_CycE__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_Cdk2_CycErem__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_Cdk2_CycErem__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_Cdk2_CycErem__up--Xic_PCdk2_CycE__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_PCdk2_CycE__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_PCdk2_CycE__up--Deg_a__up": {
+      "passed": false,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": false
+    },
+    "Xic_PCdk2_CycE__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_PCdk2_CycErem__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic_PCdk2_CycErem__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xic__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xicrem__down--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    },
+    "Xicrem__up--Kin_a__up": {
+      "passed": true,
+      "conditional_paths_agree": true,
+      "primary_matches_original_path": true,
+      "refined_matches_original_path": true,
+      "all_original_and_potential_controls_confirmed": true
+    }
+  },
+  "case_scores_sha256": "5c049fcd1b1d0375c529fb3a1644420cded35e6e1e2a6a36dbe63d019c1eb9f0",
+  "conflicts_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "published_index_sha256": "2889f1808ac421d0a1052b91efd622473e72408743b95dfd7c67640ce5219a5e",
+  "diagnostic_status_sha256": "2d32b27d9e900d0adb3ddf619e01305632cd0c103e436b4225051e717cf4e8cd",
+  "union_sha256": "bafa90b5edeb6b573cedb81a48984787d65cf28fbaca6dddf67d1fe365d8a400",
+  "numerical_integrations_performed": 0,
+  "original_passing_cases_included": false,
+  "whole_model_pass_claimed": false
+}

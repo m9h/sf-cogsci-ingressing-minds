@@ -41,11 +41,69 @@ can have little influence on a window mean. The comparison uses
 We left the full trajectory criterion unchanged. The replay did not
 recompute case classifications or identify which integrator is more accurate.
 
-The 7,334 required histories include 215 previously confirmed histories,
-257 agreements and three disagreements in the diagnostic run, and
-[3,024 confirmed later controls](evidence/ciliberto-112-union-20261212.json).
-That leaves 3,835 histories awaiting audit. Cases share controls, so the
-per-case counts in the report overlap.
+### The 74 Ciliberto cases after all controls arrived
+
+On 16 December we replayed every selected case. **72 of 74 passed the
+original acceptance criteria.** The two remaining cases failed at the
+trajectory level. All 1,770 trial evaluations at each setting had consistent
+controlled classifications across the four trajectories. A label can stay
+the same when the underlying time series disagree.
+
+| Stage | Histories | Histories within tolerance | Passing pairwise comparisons |
+|---|---:|---:|---:|
+| Previously verified | 215 | 215 | 1,290 / 1,290 |
+| First diagnostics | 260 | 257 | 1,553 / 1,560 |
+| [All later controls](evidence/ciliberto-256-union-20261216.json) | 6,859 | 6,858 | 41,153 / 41,154 |
+| **Total** | **7,334** | **7,330** | **43,996 / 44,004** |
+
+The four trajectories per history come from two solvers at two settings,
+giving 29,336 trajectories. The baseline passed. The two searches followed
+the same path for every case. In 72 cases that path also matched the original
+record. The two original records with `Kin_a` and `PCdk2_CycE` increased
+in opposite intervention orders had stopped at the first decision. The new
+evidence allowed each search to complete 24 trials.
+
+The [additional discrepancy in partition 237](evidence/ciliberto-237-windows-20261216.json)
+concerns a possible third trial in the first case above. A refined RoadRunner
+trajectory and standard Radau trajectory for `Wee1_a` differed by 1.0097 times
+the tolerance at model time 2195.75. All 1,560 comparisons of window means
+passed. The search did not visit this sham control. The original criterion
+requires every possible control, so the record remains in the count. The
+three earlier disputed histories were used in both searches.
+
+The [case summary](evidence/ciliberto-replay-20261216.json) and
+[decision paths](evidence/ciliberto-decisions-20261216.json) show which cases
+failed. This replay covers the 74 previously unsuccessful cases. The
+[window comparison with original passing histories](evidence/ciliberto-conflicts-20261216.json.gz)
+flagged no conflicting summaries. It did not repeat every originally passing
+case or compare full trajectories across experimental runs. The model
+therefore remains open.
+
+### Check the 74-case replay
+
+The [saved trial scores](evidence/ciliberto-cases-20261216.json.gz) include
+both searches. From the hub root, use the standard library to verify their
+digests, the original and replayed paths and the links between failed
+trajectories and cases.
+
+```sh
+python3 -B scripts/check_ciliberto_results.py
+```
+
+To recompute scores from the numerical audits, use the pinned checkout below
+and its dependencies. [The replay script](../scripts/replay_ciliberto.py)
+uses the [original input bundle](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-ciliberto-full-controls-20261118),
+the published 215-history audit directory, the original diagnostic collector's
+`status.json` and 256 partition audits named `0.json` through `255.json`.
+Partition 43 retains the recovery wrapper. These large inputs are separate
+from the hub. The script verifies the stored report hashes, matches controls
+to the frozen experiment, and invokes the original conditional search and
+scoring functions on the audited windows. Use a new output directory.
+
+```sh
+../GRN_ODE/python/.venv/bin/python -B scripts/replay_ciliberto.py ../GRN_ODE \
+  "$BUNDLE" "$PUBLISHED" "$DIAGNOSTICS/status.json" "$CONTROLS" case-replay
+```
 
 ### Reproduce the Ciliberto check
 
@@ -599,8 +657,7 @@ queued at that capture. [The first two collected outputs now verify](evidence/ci
 The 65-partition total includes the two earlier results. It covers 7,020
 trajectories, 1,755 agreeing branches and 10,530 passing comparisons.
 The workers performed no new numerical integration.
-Neither this pilot nor its passing branches complete a selected case
-or the full 74-case replay.
+These early checks preceded the [complete selected-case replay](#the-74-ciliberto-cases-after-all-controls-arrived).
 
 The [latest Vilar audit](evidence/vilar-terminal-checkpoint-audit-20261128.json)
 checks every output from two terminal continuation runs. Four newly audited

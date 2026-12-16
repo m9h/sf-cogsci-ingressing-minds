@@ -1,0 +1,2028 @@
+{
+  "checked_at": "2026-12-16T17:19:03.079092+00:00",
+  "run_id": 48948820125,
+  "source_revision": "4e5ebcb2362f969f1006144e102adaee483a1f87",
+  "validation_job_id": 150550915332,
+  "matching_linux_gate_passed": true,
+  "full_scope": {
+    "partitions": 256,
+    "branches": 7334,
+    "cases": 74
+  },
+  "verified_partitions": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    195,
+    196,
+    197,
+    198
+  ],
+  "batch_verified_arrays": 5508,
+  "batch_terminal_diagnostics": 1377,
+  "batch_passing_comparisons": 8262,
+  "all51_job_bindings_verified": true,
+  "remaining_submitted_partitions": [],
+  "local_second_numerical_array_audit_performed": false,
+  "numerical_integrations_performed": 0,
+  "case_recovery_claimed": false,
+  "whole_model_pass_claimed": false,
+  "verifier_sha256": "c5b13bb76e14164e3b4dc41cb47c655e365506f7f5ceee30a5521a146af31255",
+  "results": [
+    {
+      "partition": 196,
+      "job_id": 150553686009,
+      "artifact_id": 16628576696,
+      "archive_bytes": 1418213,
+      "archive_sha256": "sha256:c5ed622031767e955aa9db41f370db2ad858d90b68f61a101e70fcd7b77d7ce7",
+      "payload_sha256": {
+        "audit-summary.json": "b89be90a935979d305ee7e6a9a30e73101c316922073b61e396a06ab39017066",
+        "partition-audit.json": "6601c743355c7bd4e9a257c171059c61a4339b5e7c1fc5bc952ae1f21d5ddef1",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 197,
+      "job_id": 150553685965,
+      "artifact_id": 16628557584,
+      "archive_bytes": 1405674,
+      "archive_sha256": "sha256:4ef57ec59d1b0db13802cec8b3e5c468ebc73b69cdc392f612b8e8e56e099f0a",
+      "payload_sha256": {
+        "audit-summary.json": "c47a8fb8827d44df69b7978d5c906745c181d92861c2a488221b06feb62e44d3",
+        "partition-audit.json": "c211c1c5f51d9e6ec3a5cf5606382aaaf45030009673834320236945b37455c6",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 193,
+      "job_id": 150553685852,
+      "artifact_id": 16628390417,
+      "archive_bytes": 1466772,
+      "archive_sha256": "sha256:f17e709f5fb2d1aa41abebae64a5bca10fe41b2daf82c545d9e6823db40a8026",
+      "payload_sha256": {
+        "audit-summary.json": "29752d346239c00241fa4924959dda9f156fe2970c549b7fd33c7d9254787b6c",
+        "partition-audit.json": "fd37851d06b71f1065464511c8b062bf2d111f85a0de3bf9e87dd4b40d43746a",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 198,
+      "job_id": 150553686024,
+      "artifact_id": 16627874563,
+      "archive_bytes": 1440397,
+      "archive_sha256": "sha256:4d9c8aa5800a5308d21260e648b8c3d585186073e7509064b28a8b8062458e40",
+      "payload_sha256": {
+        "audit-summary.json": "8b799a464f52bcd7622035da574044d7593d3bf4fa14b8354a77f837e32caaea",
+        "partition-audit.json": "44a7ecd60ac67cbae5e0b919957a9da7ee1611b451c8188f52f6bfcfe5e3d136",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 192,
+      "job_id": 150553685794,
+      "artifact_id": 16627787088,
+      "archive_bytes": 1446063,
+      "archive_sha256": "sha256:51cf2c5d1ee393253247e93154ebdda114f06d97b2a749466fae9f563d774b3b",
+      "payload_sha256": {
+        "audit-summary.json": "423cb2d41d9020874e7f0fe368b9c95cff0a5a79fa605df765a25e3dc137733f",
+        "partition-audit.json": "a623918cf37e115636b17c6453811239bd32881e6a576d726ee6d0398f4051f7",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 195,
+      "job_id": 150553685810,
+      "artifact_id": 16627772790,
+      "archive_bytes": 1324815,
+      "archive_sha256": "sha256:48ec3444bf6db1ab0d39bc0dc99c155f9fe509304a1f812dcc53a1bd2271db66",
+      "payload_sha256": {
+        "audit-summary.json": "952576cb6667514792fe91fedd495113e6e709ed89a570d1c1c00384d4bfc779",
+        "partition-audit.json": "e219510d707b541a3b462279432b07f1319e1b9c4232270d25c62d96a41e720c",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 191,
+      "job_id": 150553685715,
+      "artifact_id": 16627109219,
+      "archive_bytes": 1424742,
+      "archive_sha256": "sha256:e200915a83cd29083c259f6abd345a83a7be5f94dd537aa33b8921e2f60de20f",
+      "payload_sha256": {
+        "audit-summary.json": "dc2764d1d79e9c959df04ba78ec66c577beb6584166f71f4cf7cff46e2478850",
+        "partition-audit.json": "921c3b3324b567596563776027c0511b52a905220416824159f3db1c7c363fbb",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 190,
+      "job_id": 150553685711,
+      "artifact_id": 16626648192,
+      "archive_bytes": 1441258,
+      "archive_sha256": "sha256:f6cc94b344de77bc80fa75df867885a916a7f8ae5039ae5e6b47764fe0f36117",
+      "payload_sha256": {
+        "audit-summary.json": "95a628400f5abcdde8f79df2019bf402e7324fb4b813d1a1933ec0874825c0f8",
+        "partition-audit.json": "216b5e8a80643c6a4b4fbbe215c8135905600dddeae78ae3603210f6ef64d5e7",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 189,
+      "job_id": 150553685072,
+      "artifact_id": 16626296566,
+      "archive_bytes": 1415905,
+      "archive_sha256": "sha256:496b6cda083c1512183869154d885d1799641ac21af7a3c6f6ee285aa2cbee63",
+      "payload_sha256": {
+        "audit-summary.json": "0a0582bb66a637111222b42c7eb3cc304952b29a0db2167d9e371388f85f77f1",
+        "partition-audit.json": "35427d9ad0226375d5f22ba87a2ce7170c687cf1a45699d00cc66258910e1961",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 188,
+      "job_id": 150553684980,
+      "artifact_id": 16626127197,
+      "archive_bytes": 1428482,
+      "archive_sha256": "sha256:9c7034692bf0d05fb8aa71d075193133440eb0b718d7267b8377c32c67ce0ec8",
+      "payload_sha256": {
+        "audit-summary.json": "4c4bf2cba2efd8f97eed5b3f147865a552e2c4f64a30355a659f16854ee58caa",
+        "partition-audit.json": "519803b7580b3e05bb95c0fecfd18806ea080579918d5a22fd45b6b49e350a69",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 187,
+      "job_id": 150553684926,
+      "artifact_id": 16624886095,
+      "archive_bytes": 1416899,
+      "archive_sha256": "sha256:09c340664120eb486fc949d717c290ea01b7dd0371953057ed65afbc49fd6795",
+      "payload_sha256": {
+        "audit-summary.json": "b116788901121cb880cc8f36565cdd8d7175c26df8cceb73e8691ae0a7901e25",
+        "partition-audit.json": "d2e1632c16d0da5aaf789fda1eb8e4628b80a65f56897235ba9ff4594bc349b2",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 185,
+      "job_id": 150553684966,
+      "artifact_id": 16623656786,
+      "archive_bytes": 1439154,
+      "archive_sha256": "sha256:477222e2029d0b4d6cb76ea33d3fa33ee69145a7514b0feea6f80cb6852827cd",
+      "payload_sha256": {
+        "audit-summary.json": "3edd217cb6d0271e78ff90afc56d3b0438bac46e03df3bb615718f807e5aa1fd",
+        "partition-audit.json": "f0db4c609602f6785daf6b2c9800f53f8d50cf46dce2c934e4ec6ddc852cff07",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 186,
+      "job_id": 150553684958,
+      "artifact_id": 16623569596,
+      "archive_bytes": 1402601,
+      "archive_sha256": "sha256:f8faeb443c82c819760738196cd882cf5b1477527b8441cc5a2dbed0da6ec600",
+      "payload_sha256": {
+        "audit-summary.json": "da6922e67f0d0bac5d06161d9e568e0874382afd22e29e037faf1efc1d004cef",
+        "partition-audit.json": "5e7ef599ef556ceaf5960d58d6b4deea4b590fa8e5517d074da42bdb96d03f7f",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 183,
+      "job_id": 150553684791,
+      "artifact_id": 16622205719,
+      "archive_bytes": 1399098,
+      "archive_sha256": "sha256:0ee41a684484a009bdf1c31c7ccc17922ee13c079dfb5512f5f9fcc1cbdf48a6",
+      "payload_sha256": {
+        "audit-summary.json": "4be2205e9f0b1a2c9a0e95eb6190e1a473ae8b8ad85014a8ccbf0bc22c557430",
+        "partition-audit.json": "435eec6cadb67152eaa9d21af27280287bb15de157bbb74a01d0baabb9cb2910",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 184,
+      "job_id": 150553684931,
+      "artifact_id": 16622115608,
+      "archive_bytes": 1427397,
+      "archive_sha256": "sha256:8388a6bb82cfdf1db16bcbe25faf8e534ed68fa2cb214ea39317b557cf4d1677",
+      "payload_sha256": {
+        "audit-summary.json": "16a99923911f31351e5853ed7c0c40900725c7a43b08625fb2ac23569b9d5b88",
+        "partition-audit.json": "3bd5b93ee2f28caf06db63142090a7b0c3a4c9f74315602e2a909b2ec7ac3cd9",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 182,
+      "job_id": 150553684801,
+      "artifact_id": 16621517559,
+      "archive_bytes": 1420905,
+      "archive_sha256": "sha256:9ad9a7360b31855cecab1fad2939b41c80afc9f1b8b1018cf7f1bd8eb5214e40",
+      "payload_sha256": {
+        "audit-summary.json": "1d7c2dc23b8b67331b124f7ea6e41ca9dfcfa4c1eb06f5a3a494fb94d8866cf9",
+        "partition-audit.json": "38d715a773090b6d4b8792250be39ee0f1b63fccd1bfeccc180390c0798398ca",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 181,
+      "job_id": 150553684799,
+      "artifact_id": 16619703097,
+      "archive_bytes": 1440860,
+      "archive_sha256": "sha256:433df4f4217ab258f4494a72dc5648c80ae71a055a0ac11585426bb8e073fa12",
+      "payload_sha256": {
+        "audit-summary.json": "e8b3038e024a4abed3a6708eef65311aea6ce64930cb3fd607be543b4d0f1c26",
+        "partition-audit.json": "0b83d58d8ae60e8a625de669513082685e2d19deb43ea001a7cd45a6d7ec1c2c",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 179,
+      "job_id": 150553684191,
+      "artifact_id": 16618815585,
+      "archive_bytes": 1410384,
+      "archive_sha256": "sha256:63d0c09dda8a648f78c03f0a2223a580952e91a0fb492143a01008116be555ae",
+      "payload_sha256": {
+        "audit-summary.json": "c4395ae1fc36560749a8d864de2579b4f9dede818001084b475260f94ede5b18",
+        "partition-audit.json": "8e0b356ed672b184cc5309857819e001efd8ce5e0d8d2911f9688db2eef4c027",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 178,
+      "job_id": 150553684024,
+      "artifact_id": 16618311329,
+      "archive_bytes": 1407146,
+      "archive_sha256": "sha256:7bbb1e76589997a013e82644e7037dc56256d277c80c2b8d0ddef387529fb23a",
+      "payload_sha256": {
+        "audit-summary.json": "570fbb9ff36668375f3e47924d069b0499d25cc371a2494d993a755675dd3b31",
+        "partition-audit.json": "5cf6e58c01ebdb6e2feaeb7cd0c1ce8421317f9b83f9fddda1d435fb6baf377a",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 180,
+      "job_id": 150553684813,
+      "artifact_id": 16618248710,
+      "archive_bytes": 1413558,
+      "archive_sha256": "sha256:e11b3ee1bac44da19c768814831c2ddefc5b91f1ed39dfc80198d11f69e605c9",
+      "payload_sha256": {
+        "audit-summary.json": "8534bbb0be3bd57123e48c1cf8051dda492ede0c949d33bd9f136a01a01f138c",
+        "partition-audit.json": "63b386929e27ef79401b5d39c97ddedc2a65700046ccbcbb124a042755996492",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 176,
+      "job_id": 150553684061,
+      "artifact_id": 16618167342,
+      "archive_bytes": 1381405,
+      "archive_sha256": "sha256:8e7c7159f11460659c9a3a536763f9519828228ba6f8e62e7ce6519e5c238be7",
+      "payload_sha256": {
+        "audit-summary.json": "080757e6ae8beb265e9b6414d8b9c4ecdebbc704cf8755197bb7e947ca284f13",
+        "partition-audit.json": "7d0a94934e23184e79052d3f1eed750f8dc981f49c3427f0233e504ee59c880b",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 175,
+      "job_id": 150553683944,
+      "artifact_id": 16618008140,
+      "archive_bytes": 1422528,
+      "archive_sha256": "sha256:969fd4274cab5397775d6f751e7d8135dd735b439cc0cdb4efcb6dfabef1744f",
+      "payload_sha256": {
+        "audit-summary.json": "da69d041f5b6872b9ae65c97734a4028be407614d78604eaf615974e20944658",
+        "partition-audit.json": "e3e0f6bdded9c6e5a1e3374fde8fef4eb6d93ed1b04d82ae94587375a8e407c6",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 174,
+      "job_id": 150553683894,
+      "artifact_id": 16617662637,
+      "archive_bytes": 1396973,
+      "archive_sha256": "sha256:1e5ecb54893b33c115a9ca5355755720d7ccdf7dbaf066100142909b4f1e2a24",
+      "payload_sha256": {
+        "audit-summary.json": "48b9bb69b3444453b4e9af9a7db5912c41a6fbefc9c21eebde6dd2571fe571a2",
+        "partition-audit.json": "7bb16ccdeea11c8102f6f106c8be38c80745933d5671e9316f34ab4adaf0d0d4",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 173,
+      "job_id": 150553683881,
+      "artifact_id": 16617522013,
+      "archive_bytes": 1462110,
+      "archive_sha256": "sha256:1b7d8f206e78f83455c800ddfc9fb4428b479a65297ef16140a18f9a1824d772",
+      "payload_sha256": {
+        "audit-summary.json": "c2a0010ca6a6c53f460f1cc78bca77e94456b2eece237f4da6e57925bbe3d237",
+        "partition-audit.json": "06b0bef77804e7c2821bca70ac3d6df85c3f8928c9d4787d6ba42e9abbfce8c1",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 177,
+      "job_id": 150553684005,
+      "artifact_id": 16617419261,
+      "archive_bytes": 1388509,
+      "archive_sha256": "sha256:a80db5aba4f976d9b578cef0a6c57c91e9b45d3db47adf290e179b51d024be12",
+      "payload_sha256": {
+        "audit-summary.json": "f8521624541049e090b014d2d6b74ee3f00168b4bc303a415720fad3bbfb1f74",
+        "partition-audit.json": "b585b3f055e7d3c9b3a33f0c6bc65cffc2fcf8b9d3215f67a4f305791d408dcc",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 171,
+      "job_id": 150553683835,
+      "artifact_id": 16616819191,
+      "archive_bytes": 1404622,
+      "archive_sha256": "sha256:ad3e8f7697b485818c8878c6fd82b2b56a64e9e909ca0975b608ff3261175c1c",
+      "payload_sha256": {
+        "audit-summary.json": "d1f980c6dca4dd790077b33a592a6fe18c38ea99a48f8bd664c5301a406bd4af",
+        "partition-audit.json": "2832e93daa558391a25d441d85301085e1c125d0e6112c2449cb30acbbc24a4b",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 172,
+      "job_id": 150553683853,
+      "artifact_id": 16616779913,
+      "archive_bytes": 1449557,
+      "archive_sha256": "sha256:a6c81fbb978e5b4056e5fa310d8dea9f8a825e9d2f5a8a8165be06c2bf987575",
+      "payload_sha256": {
+        "audit-summary.json": "8e4e6734981ea8e46e7a3b32d966e8fb17089f9fa969f549d3f124865e76b458",
+        "partition-audit.json": "dfd020d71ca3106f3056d932c69b680c06c21e9a118b4b8eaa75c08eb6accb9f",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 170,
+      "job_id": 150553682915,
+      "artifact_id": 16616628962,
+      "archive_bytes": 1377783,
+      "archive_sha256": "sha256:b578a542bae0a0d1b4a31e2a71671988ac7f1e8a2a76ecab4b73fc3d6e113caa",
+      "payload_sha256": {
+        "audit-summary.json": "37ab99fef94ec0591fbd1ed476b92b41d5fed3adb1d5d71e6fc356fd3ab04a90",
+        "partition-audit.json": "194dc395043395ffaa7c94ac705b86ca0d0763167ead0a2ba8b05cd9dba02fa4",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 169,
+      "job_id": 150553682873,
+      "artifact_id": 16616532111,
+      "archive_bytes": 1446010,
+      "archive_sha256": "sha256:4b88db78acddf1d796d3a2b82105dad361eb1472b97dd2d83b2462447c48d94b",
+      "payload_sha256": {
+        "audit-summary.json": "2bc21bbcf301ef693b693bc6d77458b937c3f6f528527c68f471bf242defeb34",
+        "partition-audit.json": "1a99774bd92ed018ee3e19b398399b0a1a02b6b9e94067eb2872f029327f27d7",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 168,
+      "job_id": 150553682901,
+      "artifact_id": 16616466505,
+      "archive_bytes": 1379670,
+      "archive_sha256": "sha256:82d8f281f7c43c162cbe89fe15f6632d049765988385a525cb653e9d8afebc8f",
+      "payload_sha256": {
+        "audit-summary.json": "7b66dd598ce52cf229c16675bebe7396bafefdefde17bfcfb87b50dd480645ee",
+        "partition-audit.json": "e25ac38f621d5ae86fb4af526407ef7613b388934651299803ba77171b790038",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 167,
+      "job_id": 150553682965,
+      "artifact_id": 16616245133,
+      "archive_bytes": 1414081,
+      "archive_sha256": "sha256:6d745374351cb8d161a4c8dc7f4f2090d45647b0f33478b2dc620a67dfcf97bb",
+      "payload_sha256": {
+        "audit-summary.json": "7d05760a1488256769430724ebb74ca4c967be24b963ae464b9c5cbf81e3ecc5",
+        "partition-audit.json": "a062cc57acb7f48390f72f193d0441e69029b023c3c481d6fd959c48e606129f",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 165,
+      "job_id": 150553682974,
+      "artifact_id": 16614689459,
+      "archive_bytes": 1440584,
+      "archive_sha256": "sha256:2469a20794a061ea06fac1f2d66cc4259f508ecb45029e0497bf4d021a4fdf80",
+      "payload_sha256": {
+        "audit-summary.json": "0c62e83719219120ed82d2f3076a920ce4afa625e6164bced640d03a7a82d5ee",
+        "partition-audit.json": "56b494d5b24e0c39c0b217033d422557b8491ae900be005751111ea9fb16beb8",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 166,
+      "job_id": 150553682825,
+      "artifact_id": 16614499822,
+      "archive_bytes": 1419392,
+      "archive_sha256": "sha256:b0827ea84a1a41697557ca156691633ef70a65df196b015cab7a1ae8028f50c0",
+      "payload_sha256": {
+        "audit-summary.json": "9ebca0740716b9843bd580b10012c29299c11d19cf2df34b112bd71ff1c8399e",
+        "partition-audit.json": "cbcabb788bd22c4b64194cd3a216065d838296e37b97863ecfc16a470722c41c",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 164,
+      "job_id": 150553682836,
+      "artifact_id": 16613709479,
+      "archive_bytes": 1399898,
+      "archive_sha256": "sha256:a4e8899f041e48f9274e658ce7e207fb6a01aa477a7a64b611000bddca427725",
+      "payload_sha256": {
+        "audit-summary.json": "62b864fd5f1b535e2e71e0d7addda1f43214ce32a56e65a6be39a70b3a767b09",
+        "partition-audit.json": "04b5234cb8105d338d28578c052ba325531053d040fe3111a70e288cc2b2e099",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 163,
+      "job_id": 150553682816,
+      "artifact_id": 16613312757,
+      "archive_bytes": 1442383,
+      "archive_sha256": "sha256:36cceddafe71962cdbcc0dfaeb5f220c1c0179c95a13450a129cc3328849cd53",
+      "payload_sha256": {
+        "audit-summary.json": "75192b0fce93f18962c8d483e06c4621919926bfa432fbcd2d5e205fe06378c6",
+        "partition-audit.json": "cfc9a1003f592932d888c3f10705046bd146fed96c4eb25a14bd81439269e46e",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 162,
+      "job_id": 150553682779,
+      "artifact_id": 16613184334,
+      "archive_bytes": 1425150,
+      "archive_sha256": "sha256:7b46a505c5bbd9c75697dabc48b2288a7288670bdc725e397b38efc30d47a229",
+      "payload_sha256": {
+        "audit-summary.json": "783fa4140f3a9bcd9e387c1f8f37930fb37255c927a779d699d5a7805d0c931c",
+        "partition-audit.json": "6814314412418544ea8a227e4b233a67b5e640889a91b4064fff65fad8638f30",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 160,
+      "job_id": 150553681730,
+      "artifact_id": 16611390604,
+      "archive_bytes": 1412320,
+      "archive_sha256": "sha256:c44201570bb41a1b22f026113c618435d85154f92641a296930dae7e893d9b63",
+      "payload_sha256": {
+        "audit-summary.json": "2445d6465a714ba763e2c462bfc55b4c77882dd5f3ccae7738f789d07d40e7a1",
+        "partition-audit.json": "4f05efef36f4324886169eac9322c3d51734e1b39aabf067812825fd7e04637c",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 161,
+      "job_id": 150553682747,
+      "artifact_id": 16610819249,
+      "archive_bytes": 1443183,
+      "archive_sha256": "sha256:49e7d71f54a0599b347b77c96894ca0a3973ec16751e562d57387578281d1e0a",
+      "payload_sha256": {
+        "audit-summary.json": "01fddfe3d31494596aa997b34dc59323902b9b7e7b6c55aaca4a2f7b59ee1376",
+        "partition-audit.json": "889add603a06ae054f373a4d81f44758be70536f2198a91456f59c79394f2aa7",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 158,
+      "job_id": 150553681657,
+      "artifact_id": 16610288758,
+      "archive_bytes": 1377815,
+      "archive_sha256": "sha256:f13c48443e7601adb5ef5973bfaf79e38476c296ca71ff08e64db4b8403f5437",
+      "payload_sha256": {
+        "audit-summary.json": "08f6966913fe1ce59e4ae21d6f952e1e1a6028eb7e426e6de45a278defe0e017",
+        "partition-audit.json": "f3cfc92d66713dd74ad99a70a1bb5cfb01b82163ddfc0cf9bb68525639afa388",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 159,
+      "job_id": 150553681619,
+      "artifact_id": 16609624571,
+      "archive_bytes": 1467319,
+      "archive_sha256": "sha256:d21931972812e2b296babb9c847b01d8e64ace54bbda905f7978abce9ba332aa",
+      "payload_sha256": {
+        "audit-summary.json": "db2dddca9fbf3d35123116d1715f3a860a7faf0019f933e3b862fe317a491eb7",
+        "partition-audit.json": "f443239b64f97a59d7a9c36c67542be52381eaeb15ef8aaab5c220624e13a47e",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 157,
+      "job_id": 150553681670,
+      "artifact_id": 16609443501,
+      "archive_bytes": 1419478,
+      "archive_sha256": "sha256:dc55ab7bca4af9ea15f34242c8990b78cd1186754f3ac48e7edc867ea72af2a0",
+      "payload_sha256": {
+        "audit-summary.json": "6c024ecda32ec9a1950aca35047dc73dcd3b0e8272f2e1afac376a894d281eea",
+        "partition-audit.json": "e39cb2a9a62b323dfe737041282391faef3d830df666ef3c552a4a966366515c",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 155,
+      "job_id": 150553681648,
+      "artifact_id": 16608502701,
+      "archive_bytes": 1418316,
+      "archive_sha256": "sha256:b059a8ead4d3368e22d6fc791fa84f869efece0784e9210cac9c5a1b0ca0676c",
+      "payload_sha256": {
+        "audit-summary.json": "bd452e702ca844baf4dd1b22e4624f41054d9827c7eb38bef155adc082133fce",
+        "partition-audit.json": "89a16a7f939456d5f3de79981c4d542ac38cbd61f69a28e120e89bef7bf8ef44",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 156,
+      "job_id": 150553681601,
+      "artifact_id": 16608238787,
+      "archive_bytes": 1418400,
+      "archive_sha256": "sha256:d7f52366d98fbcf5b0ed97d69b645203d4010fce87292800f26c32bde38d705e",
+      "payload_sha256": {
+        "audit-summary.json": "a77e5cdd479dab8a467adbb631ac1dd064b56541b54181d864f8280be0b8a83d",
+        "partition-audit.json": "cfc9d6ab335f445f73adb7e077dc265927320839d66c08eb0d9392e52bef156f",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 154,
+      "job_id": 150553681613,
+      "artifact_id": 16607763210,
+      "archive_bytes": 1398904,
+      "archive_sha256": "sha256:dc1685b7d404f5efd43898d4c1374a3a6e3690bab8c13e02f35158de5486d768",
+      "payload_sha256": {
+        "audit-summary.json": "e918e13c116efd38a5b9d33f493fcda80aa04b65a60e36eac88b25707c2b0564",
+        "partition-audit.json": "ae75fcf057e2fc51ac8520a08a1bb808574b5aff046cc06b6f9eca07ceb6a12f",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 151,
+      "job_id": 150553681664,
+      "artifact_id": 16607510416,
+      "archive_bytes": 1428850,
+      "archive_sha256": "sha256:09ec345aa54933a38b923b980399b25e93aded21f6cd5a9e89e16400a602ab13",
+      "payload_sha256": {
+        "audit-summary.json": "fa54eaafb4e727a102dc90da50379b8692d55f3edcb3f87a1b8012f498f254a6",
+        "partition-audit.json": "a98442fb1990a18cc02f49569d5e8ee42cf86288e8d204f7315c7b63586965fb",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 153,
+      "job_id": 150553681626,
+      "artifact_id": 16607362394,
+      "archive_bytes": 1444174,
+      "archive_sha256": "sha256:576d02bdd90de29bc44e4c28d1449be5fe030139c7718c44ea1487c33dfac88a",
+      "payload_sha256": {
+        "audit-summary.json": "4ad66f93e8687b4dcd6a582f9b4d7a68152d2902f142e05ee473ccd8de0b9ba6",
+        "partition-audit.json": "9e3d45642d7f7bce61ca009763d5c2a5a5f1df1e5d4992cf77be938a7916d9bd",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 152,
+      "job_id": 150553681545,
+      "artifact_id": 16607173568,
+      "archive_bytes": 1405572,
+      "archive_sha256": "sha256:f024c416b3ed6b997b98cc4621f49b9966f736fddbffb9de733ea5e81e393d1e",
+      "payload_sha256": {
+        "audit-summary.json": "9bf8bcaa48cd98ff71f4e59c621237ad273056e35c8aea4e545b21756907efdf",
+        "partition-audit.json": "a6b2b97fe4a8a27cba9db868de34f0c901a8000d6465e3bcb46d0f08dcfaee0f",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 150,
+      "job_id": 150553681582,
+      "artifact_id": 16606602347,
+      "archive_bytes": 1447819,
+      "archive_sha256": "sha256:b625b8d2deaac00b66abd2efde5d25957cd6ec532376b6715c28e53b6726657c",
+      "payload_sha256": {
+        "audit-summary.json": "88c27b28c05bf568f36b8614b0f146e3667476c9068aba84c4a2981fae27b2ee",
+        "partition-audit.json": "051c7069bb50f4d109c99da143a43d80e1c4f51d0315f52c3220e21ca9bff170",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 148,
+      "job_id": 150553681630,
+      "artifact_id": 16606263404,
+      "archive_bytes": 1389941,
+      "archive_sha256": "sha256:7ed9cdc81d5287c878828518bf90b58cadc95c8c8bbbf86aad4d38bd86d254f4",
+      "payload_sha256": {
+        "audit-summary.json": "8b9991befb363d69a28814f1ca552c98154356b6b8af5ffcfe9fad6094a758bc",
+        "partition-audit.json": "15c6af53f6f8544026d69b49459a5d02b1d1d01bcfd56563b1a0cc6e538d4b0a",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 149,
+      "job_id": 150553681610,
+      "artifact_id": 16606148824,
+      "archive_bytes": 1419257,
+      "archive_sha256": "sha256:7abe68df6d8e886d05c77a75e0bb1fcc09af59b5c6237a59246a2c1bf4ae5682",
+      "payload_sha256": {
+        "audit-summary.json": "1f2cd328cbec61e31ed0471d778206776e8d2e94c95fc4f8b3cf20dd015d987e",
+        "partition-audit.json": "f8454de846c0cc2fcf33db95b808a054cd302c86533e8549365dfab7317e9c38",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    },
+    {
+      "partition": 147,
+      "job_id": 150553681569,
+      "artifact_id": 16606049008,
+      "archive_bytes": 1426260,
+      "archive_sha256": "sha256:ad5b17240743fc9f7da9ae561dcdf62424d21d925d47843b32e98a4c53ec56f2",
+      "payload_sha256": {
+        "audit-summary.json": "d65220edd243edbe47c96c6e1929d8d8ca9fef79afcc6d16376914783cc9d871",
+        "partition-audit.json": "7eba2347e03cf5ef8ba8798943c2efe459ea99b63c2e1d7f613fdc4daa902c66",
+        "input-validation.json": "690e15f4c64ae6fb5474a2885f04419eb23303671b2d09bf24417cdf492fb656",
+        "scope.json": "7d72912725d985ff0edc51df344135a97ad620f8f0852eb2cfa19315114bb1c9",
+        "source-proof.json": "e4268fecea42b4c76efc5eba7faedf9595c01e55605b7ae52c575209036d0ea6"
+      },
+      "verified_numerical_summary": {
+        "model_id": "BIOMD0000000697",
+        "full_partitions": 256,
+        "required_stage_branches": 6859,
+        "required_full_branches": 7334,
+        "required_cases": 74,
+        "selected_branches": 27,
+        "verified_arrays": 108,
+        "terminal_diagnostics": 27,
+        "terminal_status_counts": {
+          "confirmed": 27
+        },
+        "unfinished_status_counts": {},
+        "terminal_comparisons": 162,
+        "passing_terminal_comparisons": 162,
+        "partial_comparisons": 0,
+        "passing_partial_comparisons": 0,
+        "complete_selected_diagnostics": true,
+        "fresh_release_download_audited": true,
+        "temporary_cache_cleaned": true,
+        "numerical_integrations_performed": 0,
+        "case_recovery_claimed": false,
+        "whole_model_pass_claimed": false
+      }
+    }
+  ],
+  "additional_partitions": 51,
+  "additional_totals": {
+    "verified_arrays": 5508,
+    "terminal_diagnostics": 1377,
+    "terminal_comparisons": 8262,
+    "passing_terminal_comparisons": 8262,
+    "partial_comparisons": 0,
+    "passing_partial_comparisons": 0
+  },
+  "terminal_status_counts": {
+    "confirmed": 1377
+  },
+  "unfinished_status_counts": {}
+}

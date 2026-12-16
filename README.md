@@ -84,8 +84,8 @@ explains the distinction between a useful demonstration, an exhaustive audit,
 and a solver failure. These experiments do not establish consciousness or the
 paper's broader metaphysical interpretation.
 
-**Completion status, 12 December 2026 UTC:** the basic all-35-model simulations
-are finished; the full memory-validation goal remains open.
+**As of 16 December 2026**, baseline simulations are complete for all 35 models.
+Full memory validation remains open.
 
 | Validation stage | Verified result | Remaining work |
 |---|---|---|
@@ -117,7 +117,7 @@ distinguish archived outputs from numerical results. See the
 | Tyson (5) | [All 58 cases are now audited](docs/evidence/tyson-full-inventory-audit-20261126.json): 55 pass and three retain failures, with 2,189 branch records and no unresolved conditional decisions. All sixteen original ZIPs are preserved in the [complete evidence release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-tyson-complete-20261126); a fresh download reproduces the audit. Raw full trajectories are unavailable. The missing-evidence recovery is complete; this is not a whole-model numerical pass. |
 | Fuss (8) | [All 13 shared histories](docs/kinetics-validation.md#which-fuss-controls-come-first) have complete trajectories. The [first trial](docs/kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) illustrates how a zero baseline changes the original decision rule. [All submitted jobs](docs/evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. The [467 histories with two solvers](docs/kinetics-validation.md#what-the-fuss-comparisons-establish) all agree. All 18 cases remain open. |
 | François (25) | [All 16 interrupted COPASI runs already disagreed with RoadRunner](docs/kinetics-validation.md#where-the-françois-calculations-first-disagree). The [15 December Radau check](docs/evidence/francois-radau-20261215.json) confirms agreement on the untreated control and a discrepancy on history 17. Of 118 intervention cases, 80 pass and 38 remain open. |
-| Ciliberto (28) | [112 distinct partitions](docs/evidence/ciliberto-112-union-20261212.json) cover 3,024 agreeing branches. [Three earlier mismatches involve two cases](docs/kinetics-validation.md#where-ciliberto-trajectories-disagree). The complete audit needs all 256 partitions, 7,334 branches and 74 selected cases. |
+| Ciliberto (28) | [All 74 selected cases replayed](docs/kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived). 72 passed. Four histories in two cases exceeded tolerance. The [256 control reports](docs/evidence/ciliberto-256-union-20261216.json) are complete. |
 | Marhl (30) | [Eighteen verified recoveries](docs/evidence/marhl-eighteen-20261212.json) bring the total to 860 of 1,520 trajectories. All 62 complete branches agree, but 12 cases still lack controls. [How the recovery cases were selected](docs/outputs.md#why-a-complete-trajectory-can-leave-a-case-open). |
 | Vilar (32) | The [retained evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-retained-20261126) preserves all 17 selected partitions and 39 complete trajectories: four diagnostics agree, including the baseline, and nine retain native mismatches despite Taylor precision convergence. [All outputs from the two latest continuation runs are now audited](docs/evidence/vilar-terminal-checkpoint-audit-20261128.json). Four newly audited attempts add 2,088 samples after 352 million integration steps and 16.09 hours of integration time, preserving every earlier sample. Partitions 8, 9, 11 and 16 now contain 14,214, 14,843, 14,327 and 13,965 of 30,001 required samples. All four remain incomplete; no new trajectory or case completes. The [checkpoint evidence supplement](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-terminal-20261128) preserves the five output ZIPs and four direct parents with offline reproduction. Breaking validation and three paired cases remain unresolved. |
 | Rohwer (35) | The [combined audit](docs/evidence/rohwer-combined-coverage-20261212.json) verified 16,303 trajectories and 3,746 terminal outcomes. Of 11,674 branches, 7,928 remain missing or incomplete. [Where the solvers disagree](docs/kinetics-validation.md#where-the-rohwer-solvers-disagree). |
@@ -276,8 +276,7 @@ The [full-control input adapter](https://github.com/m9h/GRN_ODE/blob/6dd9bd20b2b
 now preserves all 74 original case records and 7,666 original branch records,
 while marking the 200 unsaved potential controls explicitly. All 58 targeted
 tests pass. A fresh download of the [input release](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-ciliberto-full-controls-20261118)
-reproduces complete input validation. The later control computations and
-full-array case audit remain required.
+reproduces complete input validation. The [later replay](docs/evidence/ciliberto-replay-20261216.json) uses this input bundle.
 The [complete later-control run](https://github.com/m9h/GRN_ODE/actions/runs/44412503884)
 has passed Linux validation: all 6,859 remaining controls, including
 the 200 generated continuations, are assigned to 256 fixed partitions for 27,436
@@ -286,15 +285,12 @@ pass 96 targeted tests and the real input/runtime check. Original numerical code
 thresholds and case scoring are unchanged; whole-case recovery remains unproven.
 The [later-control collector](https://github.com/m9h/GRN_ODE/blob/f34fcc07086734db2d1f193acaea6549784c7211/python/results/catalog-breaking-ciliberto-later-controls-20261118/COLLECTION.md) now verifies fixed job identities, original
 ZIPs and saved arrays across all 256 partitions. Its 39 new checks and 117
-combined targeted tests pass locally; Linux validation has passed. Interrupted
-work and numerical failures remain explicit, and the full 74-case replay is
-still required.
+combined targeted tests pass locally; Linux validation has passed. The subsequent 74-case replay retains the numerical failures.
 The [complete 74-case auditor](https://github.com/m9h/GRN_ODE/blob/9e9b96994278cc50713738c3b43618c5d1f4422c/python/results/catalog-breaking-ciliberto-full-case-audit-20261118/README.md) is now implemented and passes 137 targeted
 tests. It rechecks original artifacts and arrays before replaying the unchanged
 case mathematics across all 7,334 branches. Its real-data check verifies all
 215 published branches and 860 trajectories and reproduces the two existing
-case results exactly. With the new stages pending, it correctly keeps 7,119
-branches outstanding and makes no new recovery claim.
+case results exactly. That early check left 7,119 histories for the subsequent stages.
 Earlier audits pass all 216 Leloup cases, 728 Martins cases and 112 Hoefnagel
 cases. The [De Caluwe clock](https://github.com/m9h/GRN_ODE/releases/tag/kinetics-decaluwe20-20261114)
 passes all 484 cases and 18,579 branches. Downloadable evidence accompanies the
@@ -357,15 +353,14 @@ binds all 864 computation jobs across the Ueda, Ciliberto and Rohwer stages to
 their original plans, attempts and source revisions. The [19 November array audits](docs/evidence/cloud-progress-20261119-evening.json)
 verify 60 Ciliberto diagnostic branches (240 arrays), its first 81 later controls
 (324 arrays), and ten Ueda continuation branches (40 arrays). All 906 pairwise
-comparisons pass over the complete original grids. The remaining 200 Ciliberto
-diagnostics and 6,778 later controls still require verification. The subsequent
+comparisons pass over the complete original grids. At that stage, 200 Ciliberto
+diagnostics and 6,778 later controls still needed verification. The subsequent
 [complete Ueda audit](docs/evidence/ueda-complete-model-20261121.json) now recovers
 all four selected cases and adds one passing whole-model audit. Ciliberto's
 [complete first diagnostic collection](docs/evidence/ciliberto-first-complete-20261121.json)
 now verifies all 32 original archives and all 1,040 trajectories. Of 260 branches,
 257 pass and three retain numerical mismatches; 1,553 of 1,560 pairwise
-comparisons pass. The failures remain in the result. Later controls and the
-full case replay are still required, so this adds no recovered Ciliberto case.
+comparisons pass. The failures remain in the result. The [final selected-case replay](docs/evidence/ciliberto-replay-20261216.json) includes the later controls.
 
 The [complete Fuss continuation checkpoint audit](docs/evidence/fuss-complete-checkpoint-20261119.json)
 now verifies all 32 original ZIPs, totalling 6.61 GB, and 794 complete arrays.

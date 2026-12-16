@@ -1,0 +1,1276 @@
+{
+  "Cdk2_CycE__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Cdk2_CycE__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Cdk2_CycErem__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Cdk2_CycErem__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Deg_a__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Deg_a__down--Xic_Cdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Deg_a__down--Xic_PCdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Deg_a__down--Xic_PCdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Deg_a__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__down--Xic_PCdk2_CycErem__down": {
+    "disputed_potential_histories": [
+      "38f82cc5d8584fb7acdeb65d0674377915c7703b8fada8a1157786df6b750826"
+    ],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [
+        "38f82cc5d8584fb7acdeb65d0674377915c7703b8fada8a1157786df6b750826"
+      ],
+      "passed": false,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [
+        "38f82cc5d8584fb7acdeb65d0674377915c7703b8fada8a1157786df6b750826"
+      ],
+      "passed": false,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Cdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Cdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Cdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Cdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Deg_a__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Deg_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--PCdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--PCdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--PCdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Wee1_a__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Wee1_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_Cdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_Cdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_Cdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_Cdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_PCdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_PCdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_PCdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic_PCdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xic__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xicrem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Kin_a__up--Xicrem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Cdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Cdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Cdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Cdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Deg_a__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Deg_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--PCdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--PCdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Wee1_a__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_Cdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_Cdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_Cdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_Cdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_PCdk2_CycE__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_PCdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_PCdk2_CycErem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic_PCdk2_CycErem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xic__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xicrem__down": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycE__up--Xicrem__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycErem__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "PCdk2_CycErem__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 22
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 22
+    }
+  },
+  "Wee1_a__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Wee1_a__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_Cdk2_CycE__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_Cdk2_CycE__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_Cdk2_CycErem__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 22
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 22
+    }
+  },
+  "Xic_Cdk2_CycErem__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_Cdk2_CycErem__up--Xic_PCdk2_CycE__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_PCdk2_CycE__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_PCdk2_CycE__up--Deg_a__up": {
+    "disputed_potential_histories": [
+      "351c955df5078c3e9dd2ef2298a9bbbd0502bcb881a382f836fd1363c129d997",
+      "967c75073c8208234f659d50770819401e3cac54ffd3b7c01a6733103696e6bf",
+      "f18e9c6e2cd3bc2ceb664eb31466702f5c16a19a326b0e43cf2393aa3a7862f8"
+    ],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [
+        "351c955df5078c3e9dd2ef2298a9bbbd0502bcb881a382f836fd1363c129d997",
+        "f18e9c6e2cd3bc2ceb664eb31466702f5c16a19a326b0e43cf2393aa3a7862f8"
+      ],
+      "passed": false,
+      "raw_disagreements": {},
+      "trials": 22
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [
+        "351c955df5078c3e9dd2ef2298a9bbbd0502bcb881a382f836fd1363c129d997",
+        "f18e9c6e2cd3bc2ceb664eb31466702f5c16a19a326b0e43cf2393aa3a7862f8"
+      ],
+      "passed": false,
+      "raw_disagreements": {},
+      "trials": 22
+    }
+  },
+  "Xic_PCdk2_CycE__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_PCdk2_CycErem__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic_PCdk2_CycErem__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xic__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xicrem__down--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  },
+  "Xicrem__up--Kin_a__up": {
+    "disputed_potential_histories": [],
+    "primary": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    },
+    "refined": {
+      "controlled_disagreements": {},
+      "disputed_histories_used": [],
+      "passed": true,
+      "raw_disagreements": {},
+      "trials": 24
+    }
+  }
+}

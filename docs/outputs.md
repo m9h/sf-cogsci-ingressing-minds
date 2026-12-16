@@ -68,13 +68,14 @@ we want to predict how much the response will change.
 
 ## What the current cloud work produces
 
-**Verified on 12 December 2026 UTC.** No new whole-model pass has been added.
+**Updated 16 December 2026.** No new whole-model pass has been added.
 The most recent work checks the saved trajectories and identifies which controls
 still need computation.
 
 | Model | Verified results | Remaining work |
 |---|---|---|
-| Ciliberto | [112 of 256 archive reports](evidence/ciliberto-112-union-20261212.json) cover 12,096 trajectories. All 18,144 comparisons across those 3,024 branches pass. | 101 results from the [134-job run](https://github.com/m9h/GRN_ODE/actions/runs/48946465287) and [43 of the final 51 checks](https://github.com/m9h/GRN_ODE/actions/runs/48948820125) remain outside this snapshot. All 74 cases need a full replay. |
+| Ciliberto | [All 256 control reports](evidence/ciliberto-256-union-20261216.json) cover 27,436 later trajectories. The [74-case replay](kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived) finds 72 passing cases. | Four histories in two cases exceed tolerance. Both searches agree on the trial paths. |
+| François | The [four-run Radau comparison](kinetics-validation.md#where-the-françois-calculations-first-disagree) reproduced the untreated control. Both precision settings disagreed with RoadRunner on a deliberately selected history. | The original audit still has 38 open cases out of 118. |
 | Marhl | [Eighteen recovery outputs](evidence/marhl-eighteen-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 860 of 1,520. All 372 comparisons across 62 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. [Two more cases](#why-a-complete-trajectory-can-leave-a-case-open) have new recovery requests. All 12 cases still lack controls. |
 | Rohwer | [All 208 additional archives](evidence/rohwer-original208-audit-20261212.json) add 5,740 trajectories. The [combined audit](evidence/rohwer-combined-coverage-20261212.json) verified 16,303 trajectories and 3,746 diagnostic outcomes overall. | 7,928 branches still lack a final outcome. The [solver comparison](kinetics-validation.md#where-the-rohwer-solvers-disagree) explains the remaining mismatches in this batch. |
 | Fuss | [116 audited jobs](evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. [All 3,635 pairs agree](kinetics-validation.md#what-the-fuss-comparisons-establish). The [first trial](kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) shows how a ratio at zero changes the next decision. | Independent solvers cover 467 of 1,309 histories. Two requests timed out and 1,685 are unscheduled. All 18 cases remain open. |
@@ -135,12 +136,11 @@ and [metadata for 255 chunks](evidence/ciliberto-51-release-metadata-20261212.js
 The [archive worker](https://github.com/m9h/GRN_ODE/tree/4e5ebcb2362f969f1006144e102adaee483a1f87/python/results/catalog-breaking-ciliberto-release-audit-20261129)
 downloads the actual chunks, reconstructs each archive and checks the arrays
 in the cloud. To reconcile the results we checked the reports against each
-original branch list and excluded duplicate partitions. The 112 reports
-comprise the pilot, [65 original reports](evidence/ciliberto-complete65-audit-20261212.json),
-[33 subsequent reports](evidence/ciliberto-expanded33-20261212.json),
-[the first eight from the final batch](evidence/ciliberto-final8-20261212.json), separately
-preserved partitions 0, 194, 200 and 201, and recovered partition 43. This
-reconciliation used the saved numerical audits without repeating integrations.
+original branch list and excluded duplicate partitions. The [first 112 reports](evidence/ciliberto-112-union-20261212.json) are all
+preserved. The [134-job batch](evidence/ciliberto-expanded-20261216.json)
+and [final 51 jobs](evidence/ciliberto-last-20261216.json) supplied the
+144 outstanding reports. We used the resulting numerical audits to recompute
+case scores without repeating the integrations.
 
 [Replaying three earlier disagreements](kinetics-validation.md#where-ciliberto-trajectories-disagree)
 shows why means alone can miss a numerical discrepancy. All 4,680 comparisons
