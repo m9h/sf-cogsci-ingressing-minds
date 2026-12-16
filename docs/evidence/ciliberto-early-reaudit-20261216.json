@@ -1,0 +1,18 @@
+{
+  "new_integrations": 0,
+  "original_arrays_rechecked": 1900,
+  "original_histories_rechecked": 475,
+  "original_confirmed": 472,
+  "original_mismatches": 3,
+  "early_replay_windows_and_statuses_identical": true,
+  "branch_index_sha256": "4f096839daaa5441d303a971bb6b8c9b5bfc2fdf8f32f31c22dfa671bae1399c",
+  "report_sha256": "e56669adbc9fb833639942556232cc782c5f0784e2e0324c4456aea84dea15f3",
+  "input_validation_sha256": "5cee21af2434c3ba757de7be7379ee22119d7ff670a439607e32c067ff8adc22",
+  "raw_reaudit_includes_later_controls": false,
+  "source_revision": "4e5ebcb2362f969f1006144e102adaee483a1f87",
+  "audit_script_sha256": "29a34b1c1b59b20dfd2fe29a088980442bff8c27f11ad56c3248b0c8f13646fd",
+  "model_id": "BIOMD0000000697",
+  "scope_sha256": "09c104f87b7ea34ed71b5c175f953bf45e4be58b54a47b07ba810bc6b9b271bf",
+  "case_scores_sha256": "5c049fcd1b1d0375c529fb3a1644420cded35e6e1e2a6a36dbe63d019c1eb9f0",
+  "numerical_errors": []
+}

@@ -56,6 +56,12 @@ the same when the underlying time series disagree.
 | [All later controls](evidence/ciliberto-256-union-20261216.json) | 6,859 | 6,858 | 41,153 / 41,154 |
 | **Total** | **7,334** | **7,330** | **43,996 / 44,004** |
 
+As a separate check, we [reloaded the 1,900 original trajectories](evidence/ciliberto-early-reaudit-20261216.json)
+behind the first 475 histories. All 475 classifications and sets of window
+statistics matched the replay inputs, including the three original
+disagreements. The remaining 6,859 histories use the independently computed
+cloud audits, whose report hashes and partition assignments we checked locally.
+
 The four trajectories per history come from two solvers at two settings,
 giving 29,336 trajectories. The baseline passed. The two searches followed
 the same path for every case. In 72 cases that path also matched the original
@@ -104,6 +110,21 @@ scoring functions on the audited windows. Use a new output directory.
 ../GRN_ODE/python/.venv/bin/python -B scripts/replay_ciliberto.py ../GRN_ODE \
   "$BUNDLE" "$PUBLISHED" "$DIAGNOSTICS/status.json" "$CONTROLS" case-replay
 ```
+
+To check the first 475 histories directly from the original arrays, use
+the pinned checkout's `python/scripts/audit_ciliberto_full_cases.py audit`
+command with the same input bundle. Supply only the published and diagnostic
+sources and set the later controls to `null` in its source descriptor.
+That restricted audit should return 475 complete histories and zero
+verification errors. It leaves the full inventory incomplete by design.
+Compare its output with the decision replay from the hub root.
+
+```sh
+python3 -B scripts/check_ciliberto_early.py early-audit case-replay
+```
+
+The [comparison script](../scripts/check_ciliberto_early.py) requires exact
+agreement on the status and every window statistic for each history.
 
 ### Reproduce the Ciliberto check
 

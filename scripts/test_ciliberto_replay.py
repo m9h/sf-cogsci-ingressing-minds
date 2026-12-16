@@ -29,6 +29,19 @@ class ReplayTest(unittest.TestCase):
                 seen.add(row['partition'])
                 self.assertEqual(hashes[row['partition']], row['payload_sha256']['partition-audit.json'])
 
+    def test_early_reaudit(self):
+        raw = read(EVIDENCE/'ciliberto-early-reaudit-20261216.json')
+        replay = read(EVIDENCE/'ciliberto-replay-20261216.json')
+        self.assertEqual(raw['case_scores_sha256'], replay['case_scores_sha256'])
+        self.assertEqual(raw['source_revision'], replay['revision'])
+        self.assertEqual(raw['original_arrays_rechecked'], 4*raw['original_histories_rechecked'])
+        self.assertEqual(raw['original_histories_rechecked'], 475)
+        self.assertEqual(raw['original_confirmed'] + raw['original_mismatches'], 475)
+        self.assertEqual(raw['original_mismatches'], 3)
+        self.assertTrue(raw['early_replay_windows_and_statuses_identical'])
+        self.assertFalse(raw['raw_reaudit_includes_later_controls'])
+        self.assertEqual(raw['numerical_errors'], [])
+
     def test_partition_237(self):
         d = read(EVIDENCE/'ciliberto-237-windows-20261216.json')
         union = read(EVIDENCE/'ciliberto-256-union-20261216.json')
