@@ -389,6 +389,42 @@ matches the original bytes and reproduces the complete frozen audit, including
 all six unresolved trial outcomes. A successful workflow means the attempt was
 captured and audited, including failures.
 
+### Where the François calculations first disagree
+
+The [replay of all 118 case decisions](https://github.com/m9h/GRN_ODE/tree/daa64bca326da990e1dba4a6a69018253d98a3a0/python/results/catalog-breaking-francois-recovery-20261212)
+reproduced 80 passes and 38 unresolved cases. The latter could require 1,581
+distinct histories, including the untreated control. In the original summary
+checks 1,228 agreed, 249 disagreed and 16 were incomplete. Another 88 are
+alternative histories that an earlier decision could trigger.
+
+**Would simply appending the missing samples fix the results?** All 16 short
+COPASI records had already diverged from RoadRunner. Across 3,002,226 matched
+times, 1,881 observations exceeded tolerance, all for species `A`. We excluded
+the terminal off-grid row from each record and used no interpolation.
+
+For a third opinion, we chose the untreated control and the interrupted history
+with the largest observed discrepancy (17). The [four Radau runs](https://github.com/m9h/GRN_ODE/actions/runs/49042189031)
+used two precision settings with the same implementation. A value above one
+in the table exceeds the original tolerance. The denominator is
+`1e-7 + 2e-5 × max(|x|, |y|)` for each pair of values.
+
+| History and comparison | Times compared | Largest difference relative to tolerance |
+|---|---:|---:|
+| Untreated, worst of six pairwise checks | 221,001 each | 0.000625 |
+| History 17, Radau vs tighter Radau | 221,001 | 0.00142 |
+| History 17, RoadRunner vs tighter Radau | 221,001 | 9.548 |
+| History 17, COPASI vs tighter Radau | 181,011 | 1.024 |
+| History 17, RoadRunner vs COPASI | 181,011 | 10.572 |
+
+The three largest discrepancies for history 17 all involve `A` at model time
+1494.50001. COPASI and tighter Radau exceeded tolerance at just that point
+before COPASI stopped. The two Radau settings agree, but we cannot establish
+which trajectory is correct from this comparison. We selected an extreme
+case after seeing the data, so its result cannot estimate how common the
+problem is. [Full comparisons and archive checksums](evidence/francois-radau-20261215.json)
+preserve the distinction between complete and interrupted runs. No case
+changed status.
+
 ## Progress can be real without completing a case
 
 The [Fuss audit of all requested outputs](evidence/fuss-terminal-output-audit-20261128.json)

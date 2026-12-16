@@ -1,0 +1,329 @@
+{
+  "model_id": "BIOMD0000000539",
+  "audited_on": "2026-12-15 America/Los_Angeles",
+  "acceptance": {
+    "atol": 1e-07,
+    "rtol": 2e-05
+  },
+  "source": "https://github.com/m9h/GRN_ODE/tree/daa64bca326da990e1dba4a6a69018253d98a3a0/python/results/catalog-breaking-francois-recovery-20261212",
+  "inventory_sha256_uncompressed": "a9ffce1d924dfa73b6c3f8192b383ec405d9ece1fe124db53c962f51c2179849",
+  "prefixes_sha256": "a3a3f78c3e107579df045cf055352421c3f6a5cb45c98fab2f1465ec51b6d79d",
+  "case_counts": {
+    "mismatch": 38,
+    "passed": 80
+  },
+  "control_counts": {
+    "mismatch": 249,
+    "confirmed": 1228,
+    "unobserved": 88,
+    "incomplete": 16
+  },
+  "native_outcomes": {
+    "confirmed": 17,
+    "mismatch": 8,
+    "native_integration_failure": 16
+  },
+  "truncated_with_prior_disagreement": 16,
+  "matched_times": 3002226,
+  "failed_values_of_A": 1881,
+  "native_selected": [
+    {
+      "excluded_rows": 0,
+      "failed_observations": 0,
+      "failed_sample_times": 0,
+      "failures_by_observable": {
+        "A": 0,
+        "AB": 0,
+        "AgB": 0,
+        "B": 0,
+        "gB": 0,
+        "rB": 0
+      },
+      "first_failure": null,
+      "index": 0,
+      "last_failure": null,
+      "matched_samples": 221001,
+      "matched_until": 2210.0,
+      "max_scaled_error": 0.00038854937438938627,
+      "record_id": "9984e2a5f861efaa22a28e3c54540601694337d3e19a6100b8d5c70d94e6986c",
+      "status": "confirmed",
+      "terminal_time": 2210.0,
+      "worst_observable": "B",
+      "worst_time": 2167.7200000000003
+    },
+    {
+      "excluded_rows": 1,
+      "failed_observations": 406,
+      "failed_sample_times": 406,
+      "failures_by_observable": {
+        "A": 406,
+        "AB": 0,
+        "AgB": 0,
+        "B": 0,
+        "gB": 0,
+        "rB": 0
+      },
+      "first_failure": 1014.00001,
+      "index": 17,
+      "last_failure": 1500.6000099999999,
+      "matched_samples": 181011,
+      "matched_until": 1810.1000099999999,
+      "max_scaled_error": 10.571684124929893,
+      "record_id": "5aafb091daa5cccf7e4f0ca0cb38ca5b28919272aaea89fa7ad5a46fb8fe5302",
+      "status": "native_integration_failure",
+      "terminal_time": 1810.10782256939,
+      "worst_observable": "A",
+      "worst_time": 1494.50001
+    }
+  ],
+  "selection": "Untreated control and the largest scaled discrepancy among truncated outputs. Selected after inspection.",
+  "run_url": "https://github.com/m9h/GRN_ODE/actions/runs/49042189031",
+  "attempt": 1,
+  "validation_tests_passed": 76,
+  "archives": [
+    {
+      "id": 16648106877,
+      "name": "francois-17-scipy_refined",
+      "size_in_bytes": 8926526,
+      "digest": "sha256:3eb05fee520ac1f15219952eda3a532be532f46f707a569c3f17720908e67667"
+    },
+    {
+      "id": 16646628326,
+      "name": "francois-17-scipy",
+      "size_in_bytes": 8926071,
+      "digest": "sha256:4771d32c8ebe0b7089aa8f4427c102cba6cd9bf282edeb7f224efcd0e5a7537d"
+    },
+    {
+      "id": 16645732679,
+      "name": "francois-0-scipy",
+      "size_in_bytes": 9541125,
+      "digest": "sha256:33a9ad3b1de530cf839994c539054e2b425380a3ea60463d9b1efd38e84bb946"
+    },
+    {
+      "id": 16645273504,
+      "name": "francois-0-scipy_refined",
+      "size_in_bytes": 9541096,
+      "digest": "sha256:83cbac4c66b65de40b7e61de53cbbcc5c8fe6f492f7ed61f78b780a538f94263"
+    }
+  ],
+  "audit_sha256": "039eb3468420fadd79fe4e1a63691eb3a91461c3cfce26b3db1953c0801146fd",
+  "pilot": {
+    "run_id": 49042189031,
+    "revision": "daa64bca326da990e1dba4a6a69018253d98a3a0",
+    "branches": {
+      "0": {
+        "full_comparisons": {
+          "roadrunner_vs_copasi": {
+            "passed": true,
+            "max_scaled_error": 0.00038854937438938627,
+            "max_absolute_error": 2.7743772079702467e-07,
+            "worst_observable": "B",
+            "worst_time": 2167.7200000000003,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 0.0002783806294722332,
+              "AgB": 8.888369813676855e-05,
+              "gB": 1.9536008039793726e-05,
+              "rB": 1.0356086497415674e-05,
+              "B": 0.00038854937438938627,
+              "AB": 1.2882257911907288e-06
+            }
+          },
+          "roadrunner_vs_scipy": {
+            "passed": true,
+            "max_scaled_error": 0.00062464534624499,
+            "max_absolute_error": 2.853585101547651e-07,
+            "worst_observable": "B",
+            "worst_time": 2167.7200000000003,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 0.0004654641643598987,
+              "AgB": 0.0001463350250998176,
+              "gB": 3.198868281286331e-05,
+              "rB": 1.7254925217254974e-05,
+              "B": 0.00062464534624499,
+              "AB": 1.0665458648172807e-06
+            }
+          },
+          "roadrunner_vs_scipy_refined": {
+            "passed": true,
+            "max_scaled_error": 0.0006240652156768613,
+            "max_absolute_error": 2.843235051841475e-07,
+            "worst_observable": "B",
+            "worst_time": 2167.7200000000003,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 0.0004651501234542567,
+              "AgB": 0.00014625832950458062,
+              "gB": 3.1936693267217925e-05,
+              "rB": 1.7245143355002905e-05,
+              "B": 0.0006240652156768613,
+              "AB": 1.0414936624625228e-06
+            }
+          },
+          "copasi_vs_scipy": {
+            "passed": true,
+            "max_scaled_error": 0.00023609597369030253,
+            "max_absolute_error": 1.0536132322158664e-07,
+            "worst_observable": "B",
+            "worst_time": 2167.7200000000003,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 0.00018708353592927416,
+              "AgB": 5.7700565871744536e-05,
+              "gB": 1.2506259603154302e-05,
+              "rB": 6.90233445717681e-06,
+              "B": 0.00023609597369030253,
+              "AB": 7.939361750873083e-07
+            }
+          },
+          "copasi_vs_scipy_refined": {
+            "passed": true,
+            "max_scaled_error": 0.00023551584311766563,
+            "max_absolute_error": 1.0271651262883097e-07,
+            "worst_observable": "B",
+            "worst_time": 2167.7200000000003,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 0.00018676949502188371,
+              "AgB": 5.7623824194447236e-05,
+              "gB": 1.240431400617781e-05,
+              "rB": 6.892619425473198e-06,
+              "B": 0.00023551584311766563,
+              "AB": 7.422499411412249e-07
+            }
+          },
+          "scipy_vs_scipy_refined": {
+            "passed": true,
+            "max_scaled_error": 4.6179517890167865e-06,
+            "max_absolute_error": 4.719822754850611e-09,
+            "worst_observable": "A",
+            "worst_time": 35.410000000000004,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 4.6179517890167865e-06,
+              "AgB": 1.489914377294563e-07,
+              "gB": 2.682568310083612e-07,
+              "rB": 1.306049968111635e-07,
+              "B": 6.178209130018457e-07,
+              "AB": 1.8047531528900162e-07
+            }
+          }
+        },
+        "partial_copasi_comparisons": {},
+        "original_native_pair_complete": true,
+        "all_available_full_pairs_passed": true,
+        "case_recovery_claimed": false
+      },
+      "17": {
+        "full_comparisons": {
+          "roadrunner_vs_scipy": {
+            "passed": false,
+            "max_scaled_error": 9.547886883615002,
+            "max_absolute_error": 0.07297421991825104,
+            "worst_observable": "A",
+            "worst_time": 1494.50001,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 9.547886883615002,
+              "AgB": 0.017893623005909628,
+              "gB": 0.025942104706913712,
+              "rB": 0.00023677678144985045,
+              "B": 0.09162525763354452,
+              "AB": 0.00027058667530476975
+            }
+          },
+          "roadrunner_vs_scipy_refined": {
+            "passed": false,
+            "max_scaled_error": 9.547898880984395,
+            "max_absolute_error": 0.07297765463590622,
+            "worst_observable": "A",
+            "worst_time": 1494.50001,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 9.547898880984395,
+              "AgB": 0.0178956224670988,
+              "gB": 0.026217030962170353,
+              "rB": 0.00023678942364249185,
+              "B": 0.09258898984289735,
+              "AB": 0.0002705880054785718
+            }
+          },
+          "scipy_vs_scipy_refined": {
+            "passed": true,
+            "max_scaled_error": 0.0014202508608224592,
+            "max_absolute_error": 7.274746894836426e-05,
+            "worst_observable": "A",
+            "worst_time": 1503.04,
+            "samples": 221001,
+            "observables": 6,
+            "per_observable_max_scaled_error": {
+              "A": 0.0014202508608224592,
+              "AgB": 9.387004096400707e-05,
+              "gB": 0.00027492639790002444,
+              "rB": 4.082370884397105e-07,
+              "B": 0.0009637339754002991,
+              "AB": 1.8048906613844203e-07
+            }
+          }
+        },
+        "partial_copasi_comparisons": {
+          "scipy": {
+            "matched_samples": 181011,
+            "matched_until": 1810.1000099999999,
+            "terminal_time": 1810.10782256939,
+            "excluded_rows": 1,
+            "failed_sample_times": 1,
+            "first_failure": 1494.50001,
+            "last_failure": 1494.50001,
+            "failed_observations": 1,
+            "failures_by_observable": {
+              "A": 1,
+              "AgB": 0,
+              "gB": 0,
+              "rB": 0,
+              "B": 0,
+              "AB": 0
+            },
+            "max_scaled_error": 1.0239927806596787,
+            "worst_time": 1494.50001,
+            "worst_observable": "A"
+          },
+          "scipy_refined": {
+            "matched_samples": 181011,
+            "matched_until": 1810.1000099999999,
+            "terminal_time": 1810.10782256939,
+            "excluded_rows": 1,
+            "failed_sample_times": 1,
+            "first_failure": 1494.50001,
+            "last_failure": 1494.50001,
+            "failed_observations": 1,
+            "failures_by_observable": {
+              "A": 1,
+              "AgB": 0,
+              "gB": 0,
+              "rB": 0,
+              "B": 0,
+              "AB": 0
+            },
+            "max_scaled_error": 1.0239807812446053,
+            "worst_time": 1494.50001,
+            "worst_observable": "A"
+          }
+        },
+        "original_native_pair_complete": false,
+        "all_available_full_pairs_passed": false,
+        "case_recovery_claimed": false
+      }
+    }
+  },
+  "additional_case_passes": 0
+}
