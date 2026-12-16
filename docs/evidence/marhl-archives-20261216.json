@@ -1,0 +1,41 @@
+{
+  "previous_sha256": "fa4a86d3371690415c1e83c54e681b765388d7f29e979dea8aeba68b1ac7fb67",
+  "selection_sha256": "4750f26eb98e53fdb5abec758e1ef9339c50d2816df50e50715244e0adfe3086",
+  "collection_sha256": "76a000b5ecdc695fe0c2e453509d1b01172c95b79019914796defd7f2084a661",
+  "audit_sha256": "01999a20b3648e602f562a0a9d57bdcb32d79ce2ecd9547a7430d5ea4e25da29",
+  "revision": "b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5",
+  "retained_tasks": 1127,
+  "prior_verified_arrays": 860,
+  "verified_arrays": 972,
+  "complete_branches": 119,
+  "cases_passed": 1,
+  "fresh_payloads": 1320,
+  "parents": {
+    "683": {
+      "parent_artifact": 15625952551,
+      "checkpoint_sha256": "e62a359b4513eafd36299e221e4da2bfb0672b52a078900131ef666a11f892ac",
+      "child_job": 150561865607,
+      "new_status": "completed",
+      "execution_status": null,
+      "restoration_verified": true
+    },
+    "1379": {
+      "parent_artifact": 15391410384,
+      "checkpoint_sha256": "7bba304ffb070bfe1af08e082e0a6ec6553b8b6f9d4fabd5092a15c1abe8df7c",
+      "child_job": 150562525168,
+      "new_status": "preparation_failed",
+      "execution_status": "restore_failed",
+      "restoration_verified": false
+    }
+  },
+  "statuses": {
+    "completed": 972,
+    "checkpointed": 292,
+    "pending": 255,
+    "preparation_failed": 1
+  },
+  "selected_jobs_repeated": 0,
+  "validation_errors": [],
+  "raw_integrations": 0,
+  "source_sha256": "110ed9d40f149fcfc698badbc19488875120abe13611705626e32a63dc71dace"
+}

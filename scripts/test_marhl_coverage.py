@@ -2,10 +2,22 @@ import json
 from pathlib import Path
 import unittest
 
-from marhl_coverage import by_case, counts
+from marhl_coverage import LABELS, by_case, counts
 
 
 class MarhlTest(unittest.TestCase):
+    def test_restore_failure_is_neither_a_checkpoint_nor_a_result(self):
+        failed = dict(status="preparation_failed", complete_array_verified=False,
+                      checkpoint=None, execution_status="restore_failed", job_conclusion="failure",
+                      extracted_file_sha256={"execution.json": "a"*64})
+        self.assertEqual(counts([failed]), dict(required=1, verified=0, pending=0,
+                                                checkpointed=0, preparation_failed=1))
+        for changed in (dict(complete_array_verified=True), dict(checkpoint={}),
+                        dict(execution_status="running"), dict(job_conclusion="success"),
+                        dict(extracted_file_sha256={"evidence/trajectory.npz": "b"*64})):
+            with self.assertRaises(ValueError):
+                counts([failed | changed])
+
     def test_shared_and_incomplete(self):
         rows = {"a": [{"status": "completed"}]*4,
                 "b": [{"status": "checkpointed"}, {"status": "pending"}]*2}
@@ -56,3 +68,37 @@ class MarhlTest(unittest.TestCase):
         self.assertEqual(states["verified"], old["complete_arrays"]+len(new["additional_complete"]))
         self.assertEqual(states["pending"], new["missing_without_prior_checkpoint"]+len(parents))
         self.assertEqual(new["agreeing_histories"]*6, new["checked_comparisons"])
+
+    def test_replayed_cases_and_first_trial(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        old = json.loads((root / "marhl-eighteen-20261212.json").read_bytes())
+        new = json.loads((root / "marhl-coverage-20261216.json").read_bytes())
+        proof = json.loads((root / "marhl-archives-20261216.json").read_bytes())
+        self.assertEqual(proof["previous_sha256"], old["collection_sha256"])
+        for field in ("collection_sha256", "audit_sha256"):
+            self.assertEqual(proof[field], new[field])
+        self.assertEqual(proof["cases_passed"], new["selected_cases_passed"])
+        self.assertEqual(proof["prior_verified_arrays"], old["unique_tasks"]["verified"])
+        self.assertEqual(proof["verified_arrays"], new["unique_tasks"]["verified"])
+        self.assertEqual(new["checked_comparisons"], proof["complete_branches"]*6)
+        self.assertFalse(proof["validation_errors"] or new["historical_discrepancies"])
+        for row in [*new["cases"].values(), new["unique_tasks"]]:
+            self.assertEqual(row["required"], sum(v for k, v in row.items() if k != "required"))
+        self.assertEqual(new["passing_cases"], ["CaM__down--CaPr__down"])
+        case = new["passing_details"][new["passing_cases"][0]]
+        self.assertTrue(case["primary_matches_original"] and case["refined_matches_original"])
+        self.assertEqual(len(case["trial_path"]), 6)
+        self.assertEqual(set(case["first_trial"]["scores"]), set(LABELS))
+        for scores in case["first_trial"]["scores"].values():
+            score = scores["Ca_cyt"]
+            cues = score["cue_effects"]
+            before = cues["history"]["value"] - cues["none"]["value"]
+            after = cues["history_breaker"]["value"] - cues["breaker"]["value"]
+            self.assertAlmostEqual(before, score["history_effect_without_breaker"]["value"])
+            self.assertAlmostEqual(after, score["history_effect_with_breaker"]["value"])
+            self.assertEqual(round(100*(1-abs(after/before)), 1), 99.9)
+            self.assertGreater(after, score["history_effect_with_breaker"]["resolution"])
+            self.assertEqual(score["category"], "history_effect_reduced_by_half")
+            raw = score["matlab"]
+            self.assertGreater(raw["cue_mean"], raw["pre_mean"]/1.5)
+            self.assertEqual((raw["last_code"], raw["break_direction"]), (1, 0))

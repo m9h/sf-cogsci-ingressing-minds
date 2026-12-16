@@ -76,7 +76,7 @@ still need computation.
 |---|---|---|
 | Ciliberto | [All 256 control reports](evidence/ciliberto-256-union-20261216.json) cover 27,436 later trajectories. The [74-case replay](kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived) finds 72 passing cases. | Four histories in two cases exceed tolerance. Both searches agree on the trial paths. |
 | François | The [four-run Radau comparison](kinetics-validation.md#where-the-françois-calculations-first-disagree) reproduced the untreated control. Both precision settings disagreed with RoadRunner on a deliberately selected history. | The original audit still has 38 open cases out of 118. |
-| Marhl | [Eighteen recovery outputs](evidence/marhl-eighteen-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 860 of 1,520. All 372 comparisons across 62 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. [Two more cases](#why-a-complete-trajectory-can-leave-a-case-open) have new recovery requests. All 12 cases still lack controls. |
+| Marhl | [972 of 1,520 trajectories](evidence/marhl-coverage-20261216.json) are verified. All 714 comparisons across 119 complete histories passed. [One case passed](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention). | Eleven of the twelve selected cases remain open. Two lack just one trajectory each. |
 | Rohwer | [Two jobs covering shared controls](evidence/rohwer-shared-results-20261216.json) added 57 trajectories and 13 agreeing histories to the [previous count](evidence/rohwer-combined-coverage-20261212.json). This gives 16,360 trajectories and 3,759 final outcomes. | 7,915 histories still lack a final outcome. The shared sham passed. The longer untreated control remains missing for all 123 cases. |
 | Fuss | [116 audited jobs](evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. [All 3,635 pairs agree](kinetics-validation.md#what-the-fuss-comparisons-establish). The [first trial](kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) shows how a ratio at zero changes the next decision. | Independent solvers cover 467 of 1,309 histories. Two requests timed out and 1,685 are unscheduled. All 18 cases remain open. |
 
@@ -86,6 +86,23 @@ and [two additional submissions](evidence/additional-submissions-20261212.json)
 have separate records.
 
 ### Why a complete trajectory can leave a case open
+
+**16 December update.** For Marhl, the [archive audit](evidence/marhl-archives-20261216.json)
+preserved all 860 prior trajectories and verified another 112. Of the 548 still
+needed, 292 have partial checkpoints, 255 have no output and one failed while
+restoring a checkpoint. We verified the earlier checkpoint separately. A
+failed restoration gives us no new measurement.
+
+| Marhl case | Verified trajectories | Result at the audit |
+|---|---:|---|
+| CaM down, CaPr down | 144 / 144 | All 36 histories agree. Both searches followed the original six trial choices. |
+| CaM down, CaER down | 143 / 144 | [Task 835](https://github.com/m9h/GRN_ODE/actions/runs/49870103866) had 499 of 221,001 samples left. |
+| CaER down, CaM down | 143 / 144 | [Task 1379](https://github.com/m9h/GRN_ODE/actions/runs/49870113965) had 2,992 of 221,001 samples left in its original checkpoint. |
+
+We requested both continuations after the audit. The figures above exclude
+their results. The 26 historical passes outside this selection were not rerun.
+
+#### How the first three cases were selected on 12 December
 
 One Marhl case requires 36 experimental histories, each evaluated four ways.
 Of those 144 trajectories, 111 were complete when the recovery began. Five
@@ -109,20 +126,20 @@ The other 1,458 task assignments are unchanged, including every one of the
 brought the total to 860 and completed a history for the CaM down, Pr down
 case. All six comparisons for that history passed.
 
-The current inventory counts 267 checkpoints and 393 pending results. Two
+The 12 December inventory counted 267 checkpoints and 393 pending results. Two
 pending jobs also have verified parent checkpoints, which are preserved
 separately. This leaves 391 pending results without a checkpoint. Across all twelve cases, 255 missing outputs remain unscheduled,
 in addition to the backlog of interrupted runs.
 
 #### Why the twelve case totals overlap
 
-The [case breakdown](evidence/marhl-eighteen-20261212.json) counts
+The [case breakdown](evidence/marhl-coverage-20261216.json) counts
 379 distinct histories plus a separate untreated control. Of the 379,
 352 belong to just one case and 27 are shared. One appears in all twelve.
 Each history requires four trajectories. Adding the individual case totals
 would count the shared work more than once.
 
-The [coverage checker](../scripts/marhl_coverage.py) verifies all 372
+The [coverage checker](../scripts/marhl_coverage.py) verifies all 714
 comparisons against the retained report and trajectory hashes. The four
 runs per history use two implementations at two precisions. Both use
 Taylor methods. To regenerate the breakdown from the saved audit directory,

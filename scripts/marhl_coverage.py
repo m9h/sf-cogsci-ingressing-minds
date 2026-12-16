@@ -30,9 +30,19 @@ def load(path, expected=None):
 
 def counts(rows):
     states = Counter(t["status"] for t in rows)
-    require(not states.keys() - {"completed", "checkpointed", "pending"}, "Unexpected task state")
-    return dict(required=len(rows), verified=states["completed"],
-                checkpointed=states["checkpointed"], pending=states["pending"])
+    require(not states.keys() - {"completed", "checkpointed", "pending", "preparation_failed"},
+            "Unexpected task state")
+    result = dict(required=len(rows), verified=states["completed"],
+                  checkpointed=states["checkpointed"], pending=states["pending"])
+    for task in rows:
+        if task["status"] == "preparation_failed":
+            require(task["complete_array_verified"] is False and task["checkpoint"] is None
+                    and task["execution_status"] in {"restore_failed", "preparation_failed"}
+                    and task["job_conclusion"] == "failure"
+                    and set(task["extracted_file_sha256"]) == {"execution.json"},
+                    "Inspect failed task before including it in the inventory")
+            result["preparation_failed"] = states["preparation_failed"]
+    return result
 
 
 def by_case(cases, branches):
@@ -64,6 +74,38 @@ def check_complete(report, bid, rows):
         require(pair["passed"] and pair["observables"] == len(errors) == 5 and
                 pair["samples"] == report["samples"] and all(0 <= x <= 1 for x in errors.values()) and
                 max(errors.values()) == pair["max_scaled_error"], "Invalid numerical comparison")
+
+
+def verify_case(name, case, total):
+    complete = total["required"] == total["verified"]
+    require(case["baseline_passed"] and
+            case["all_original_and_potential_controls_confirmed"] == complete,
+            f"Case controls differ for {name}")
+    passes = []
+    paths = []
+    for tag, engines in (("primary", LABELS[::2]), ("refined", LABELS[1::2])):
+        search = case[tag + "_search"]
+        require(tuple(search["engines"]) == engines and
+                search["complete_conditional_search"] == (not search["unresolved_conditional_decisions"]),
+                "Unexpected search settings or decisions")
+        path = {}
+        for key, trial in search["trials"].items():
+            path[key] = {k: trial[k] for k in ("breakers", "responses")}
+            require(set(trial["branches"].values()) <= set(case["required_potential_branches"]),
+                    "Unexpected trial history")
+            if complete:
+                require(set(trial["scores"]) == set(LABELS) and not trial["missing_score_engines"]
+                        and trial["passed"] == (not trial["controlled_classification_disagreements"]),
+                        "Trial status differs from classifications")
+        paths.append(path)
+        ok = search["complete_conditional_search"] and all(t["passed"] for t in search["trials"].values())
+        require(path and search["passed"] == ok and
+                case[tag + "_matches_original_path"] == (path == case["original_path"]),
+                "Search result differs")
+        passes.append(ok)
+    require(case["passed"] == (complete and all(passes)) and
+            case["conditional_paths_agree"] == (paths[0] == paths[1]), "Case status differs")
+    return case["passed"]
 
 
 def summarize(folder):
@@ -107,6 +149,20 @@ def summarize(folder):
     baseline = counts(branches.pop(BASELINE))
     require(baseline["verified"] == 4 and audit["baseline_passed"], "Missing untreated control")
     cases, uses = by_case(audit["cases"], branches)
+    passed = [name for name, case in audit["cases"].items() if verify_case(name, case, cases[name])]
+    require(len(passed) == audit["selected_cases_passed"] and
+            audit["historical_passing_cases_not_rerun"] == 26 and
+            not audit["full_model_coverage_claimed"] and audit["numerical_integrations_performed"] == 0,
+            "Unexpected case count or scope")
+    details = {}
+    for name in passed:
+        case = audit["cases"][name]
+        trials = case["primary_search"]["trials"]
+        details[name] = dict(conditional_paths_agree=case["conditional_paths_agree"],
+                             primary_matches_original=case["primary_matches_original_path"],
+                             refined_matches_original=case["refined_matches_original_path"],
+                             trial_path={k: t["breakers"] for k, t in trials.items()},
+                             first_trial=trials["first"])
     totals = counts(data["tasks"])
     require(totals["verified"] == data["complete_arrays"] and agreed == data["complete_branches"],
             "Wrong totals")
@@ -114,6 +170,8 @@ def summarize(folder):
                 collection_sha256=digest, unique_tasks=totals, agreeing_histories=agreed,
                 checked_comparisons=agreed*len(PAIRS), histories_by_number_of_cases=uses,
                 untreated_control=baseline, cases=cases, selected_cases_passed=audit["selected_cases_passed"],
+                passing_cases=sorted(passed), passing_details=details,
+                historical_discrepancies=len(audit["historical_window_contradictions"]),
                 raw_arrays_reintegrated=False, different_integrator_family_claimed=False)
 
 

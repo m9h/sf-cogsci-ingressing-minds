@@ -11,6 +11,37 @@ have all ended. Their [verified outputs and subsequent runs](outputs.md#what-the
 are summarized in the output guide. The following accounts describe individual
 stages of the work at the dates indicated.
 
+## Two ways to measure the effect of an intervention
+
+In the [Marhl calcium model](https://github.com/m9h/GRN_ODE/blob/4e5ebcb2362f969f1006144e102adaee483a1f87/python/models/BIOMD0000000039.xml),
+we lowered CaM and then lowered CaPr. We measured cytosolic calcium
+(`Ca_cyt`) when the cue was presented again. The [first trial and all four
+scores](evidence/marhl-coverage-20261216.json) illustrate two different questions.
+
+* **Did the response reverse?** The mean went from 0.004341 before the cue
+  to 0.004215 during it. The [MATLAB-style rule](https://github.com/m9h/GRN_ODE/blob/b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5/python/grn_memory/breaking_scores.py)
+  required a fall to two thirds of the earlier value or less. The search continued.
+* **How much did prior stimulation still matter?** For each history we
+  subtracted the matched sham response from the cue response. We then
+  compared previously stimulated and unstimulated systems. That difference
+  was 0.156275 without the CaPr intervention and 0.000162 with it. The
+  intervention reduced the measured history effect by about 99.9%. A small
+  positive effect remained above numerical resolution.
+
+Both results can hold at once. The first question compares two time windows
+in a single trajectory. The second needs eight trajectories to separate
+the cue, earlier stimulation and the intervention. Neither result alone
+establishes that the network learned or forgot something.
+
+The [16 December archive check](evidence/marhl-archives-20261216.json)
+covered 1,320 original and parent archives. The [case replay](https://github.com/m9h/GRN_ODE/blob/b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5/python/grn_memory/marhl_cases.py)
+used heyoka and mpmath at 128 and 192 bits. Both implement Taylor methods.
+Each of the 119 complete histories passed all six comparisons across the
+full time grid. No earlier passing measurement window contradicted those
+results. One of twelve cases met every requirement. The
+[case inventory](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
+shows why eleven are still open.
+
 ## Where Ciliberto trajectories disagree
 
 **All 4,680 comparisons of window means passed. Seven comparisons of the
