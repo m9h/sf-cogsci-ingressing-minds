@@ -298,19 +298,53 @@ each of the 18 cases could require 85 histories, including the untreated
 baseline. Thirteen are common to every case. The remaining 72 in each
 case are unique. That gives 13 + 18 × 72 = 1,309 histories across the model.
 
-Four shared histories already have all four solver trajectories. The other
-nine each have two COPASI trajectories and still need both Radau settings.
-The [new cloud run](https://github.com/m9h/GRN_ODE/actions/runs/48954112907)
-requests those 18 integrations plus two for one additional history in
-`srco__up--srci__up`. That case had the fewest missing trajectories for
-its first trial, with 28 of 36 already verified. Six of the missing eight
-are also in the shared set.
+Four shared histories originally had all four solver trajectories. The other
+nine had two COPASI trajectories each. The [20-job run](https://github.com/m9h/GRN_ODE/actions/runs/48954112907)
+supplied both missing Radau settings for each of those nine and for one extra
+history in `srco__up--srci__up`. The [submission](evidence/fuss-control-submission-20261212.json)
+and [verified results](evidence/fuss-shared-20261215.json) cover distinct jobs
+from the two earlier runs. This snapshot combines the 20 new results with the
+previous 43 verified jobs. It freezes the earlier run at its 12 December
+checkpoint. [All 3,350 comparisons](evidence/fuss-pairs-shared-20261215.json)
+passed, including the 50 new comparisons. All 13 shared histories now have
+four trajectories apiece.
 
-The [submission record](evidence/fuss-control-submission-20261212.json)
-counts each request once. Its 20 jobs are separate from the preceding 96
-and leave 1,685 in the schedule. The counts above include no results from
-the new run. Even if all first-trial trajectories agree, later trials and
-the original scoring rules still apply.
+#### Why equal measurements can send the search down different paths
+
+The [first trial](evidence/fuss-first-trial-20261215.json) asks whether raising
+`srci` changes the effect of prior `srco` stimulation on a later cue. We checked
+the untreated baseline and eight combinations of history, intervention and
+cue or sham. All six pairwise comparisons passed for each of the nine
+histories. The four calculations use two solvers, COPASI and SciPy Radau,
+each at two precision settings.
+
+For each intervention condition we subtract the sham from the cue response,
+then compare previously stimulated and naive systems. The controlled
+classification agrees across all four calculations.
+
+| Readout | What the first trial supports |
+|---|---|
+| PTP | The history effect fell from about 0.279 to 9.72 × 10⁻¹⁰, below the estimated numerical resolution of 4.14 × 10⁻⁷ after intervention. This meets the criterion for at least a halving. |
+| srca, srcc and Cbp | No history effect was resolved at rechallenge. |
+
+The literal MATLAB decision rule can make a different distinction. For
+`Cbp`, the pre-cue and cue means were **equal within each run**. The relevant
+test is `cue ≤ pre / 1.5`. Both COPASI runs returned zero, so the test passed.
+The first Radau run returned about −2.56 × 10⁻³⁰⁹, which also passed. Tighter
+Radau returned about +2.22 × 10⁻³⁰⁸, which failed. The standard solver pair
+therefore sends `srca` and `srcc` to trial two. The tighter pair also sends
+`Cbp`. All four estimates of the change in Cbp are zero. A change in search
+path here provides no evidence of biological reversal.
+
+This result is limited to trial one. The two continuation paths remain
+distinct and the full case is open. To replay the trial with the pinned
+checkout and the 63-job collection, use the same inputs as for the numerical
+replay above.
+
+```sh
+python scripts/fuss_first_trial.py /path/to/GRN_ODE /path/to/collection/collection.json \
+  docs/evidence/fuss-shared-20261215.json --originals /path/to/partitions
+```
 
 To reproduce the selection from the pre-submission snapshot, use the
 same pinned checkout as for the array replay. This [script](../scripts/fuss_case_coverage.py)

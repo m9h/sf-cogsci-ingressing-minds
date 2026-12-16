@@ -1,0 +1,1224 @@
+{
+  "acceptance": {
+    "atol": 1e-07,
+    "rtol": 2e-05
+  },
+  "baseline_and_controls": {
+    "baseline": {
+      "branch_id": "9984e2a5f861efaa22a28e3c54540601694337d3e19a6100b8d5c70d94e6986c",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 8.931509436322097e-07,
+        "copasi_refined_vs_scipy_refined": 1.3850801792397072e-07,
+        "copasi_vs_copasi_refined": 1.0844068329264222e-07,
+        "copasi_vs_scipy": 9.584557798441863e-07,
+        "copasi_vs_scipy_refined": 2.2152555618621405e-07,
+        "scipy_vs_scipy_refined": 7.956382527529292e-07
+      },
+      "traces": {
+        "copasi": "e5a08819f242f093481722a1b9d75ccd289143158e6ce63cb60efa58f90b9a6c",
+        "copasi_refined": "2e6e7976fc42b457628352061f1858e901cb15953f17482bad3d639ff151ccc5",
+        "scipy": "abbb22a7f8c1156ff7b87cdb397a054f80245ea0d7ce2339d6ae55243beec946",
+        "scipy_refined": "99efbda32d9a18b1810b4c9f37e319e841d5191340f70e997cf788e40c70c489"
+      }
+    },
+    "breaker_cue": {
+      "branch_id": "4f0e4b95dd7c0e7133180f221f3d46726d52bf8f525512619ea60c50fe1f5f5b",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 0.007883091045791131,
+        "copasi_refined_vs_scipy_refined": 0.007883092019221712,
+        "copasi_vs_copasi_refined": 0.011242987732408928,
+        "copasi_vs_scipy": 0.006446351372198284,
+        "copasi_vs_scipy_refined": 0.006446360362430057,
+        "scipy_vs_scipy_refined": 7.964124063277466e-07
+      },
+      "traces": {
+        "copasi": "3b190486f26d3fa1bbc9c92f037be8c2c4afcada2d54e315493abc088281ac65",
+        "copasi_refined": "cced308fa3f6ea73b9ba06a20e98b7f2a1b9f9c23be6281721adbce0cc2730b2",
+        "scipy": "61ae26ba15ee214591699929243cdef421628e0b36097b41b8af745a3a417773",
+        "scipy_refined": "e8d396142544dce3037911b8d4a6ff261e9b0451a9a9cfe22c3c935af4cc0866"
+      }
+    },
+    "breaker_sham": {
+      "branch_id": "3b0692453667e04514bff59be72982745c5f4f9cb993608c17eac7e8a83bb7ae",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 3.6245274875006922e-06,
+        "copasi_refined_vs_scipy_refined": 3.6248900156786654e-06,
+        "copasi_vs_copasi_refined": 2.3594014060090616e-06,
+        "copasi_vs_scipy": 4.668072541489167e-06,
+        "copasi_vs_scipy_refined": 4.668877081317978e-06,
+        "scipy_vs_scipy_refined": 7.957532260561094e-07
+      },
+      "traces": {
+        "copasi": "e99932e5d56a40cab5ff7fc1c6b95a2344664b98e76a95cec4c13e97a01484b1",
+        "copasi_refined": "50e8ffbe9ba6cd1376a9d1cc992f988bb3bf6ced901808872724a9582e975e6d",
+        "scipy": "432c02744f23bc1ffcb51fd8da273c451babf4738c15367be442147d2ad7805a",
+        "scipy_refined": "6e3b45999b094298732a0f3cd4c9ab563d95737e83dda7b128b9fd4beb10775a"
+      }
+    },
+    "history_breaker_cue": {
+      "branch_id": "37f91d692ff6a03c20875f061e98f6da54be40698b1bd3669b5adc8537e7c8a2",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 0.03528026716281304,
+        "copasi_refined_vs_scipy_refined": 0.03527999942751591,
+        "copasi_vs_copasi_refined": 0.04991632844134358,
+        "copasi_vs_scipy": 0.03300557588049399,
+        "copasi_vs_scipy_refined": 0.033005575034569246,
+        "scipy_vs_scipy_refined": 1.151263354529051e-06
+      },
+      "traces": {
+        "copasi": "2ee6aa4bf32ed821d840621de7855ae345949a5dc790e2e47fd82da9432b59f6",
+        "copasi_refined": "b90b0b6340251855a57b522ace59a61e48dde0b21adff8f0194bf6860ada850e",
+        "scipy": "814f831281be139d8e385861aa737af8e67d5efe6f07543818091c86c63046e6",
+        "scipy_refined": "dd149374189449f59731bed327bc38d83b3dea693fde5d9f4dd87879311a7a29"
+      }
+    },
+    "history_breaker_sham": {
+      "branch_id": "c26ddfc878c89146dd536a60fcfe3f7a365ad3bc0f25120c5c66aec551032329",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 0.03528026716281304,
+        "copasi_refined_vs_scipy_refined": 0.03527999942751591,
+        "copasi_vs_copasi_refined": 0.04991632844134358,
+        "copasi_vs_scipy": 0.03300557588049399,
+        "copasi_vs_scipy_refined": 0.033005575034569246,
+        "scipy_vs_scipy_refined": 1.151263354529051e-06
+      },
+      "traces": {
+        "copasi": "2fe2f44b619225ce25ffade5107a95a5d99b4fa49d94ab803254457a820c353e",
+        "copasi_refined": "baf28251db727b1d1ed1a230ce1fc38ab3062f39a0713404376ed4ed7b234f63",
+        "scipy": "90ce06b91a631997f3e8ea2972d6c018ccb941648f815a1722ad8b9eafee21c6",
+        "scipy_refined": "99def8ac2dcdbeb8d465caccf5065394b7f690e6baa2f68a14cd7ca7f7755910"
+      }
+    },
+    "history_cue": {
+      "branch_id": "963e7087313f3fad647292e60bd9bc36bcd6ac6f7df522f356049eafb791c05d",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 0.10967982682748899,
+        "copasi_refined_vs_scipy_refined": 0.10967992218090564,
+        "copasi_vs_copasi_refined": 0.140965072339195,
+        "copasi_vs_scipy": 0.09667307468270528,
+        "copasi_vs_scipy_refined": 0.09667309556243867,
+        "scipy_vs_scipy_refined": 7.956382527529292e-07
+      },
+      "traces": {
+        "copasi": "061692a16c9663ee479ad43488cb7c68197b7897766cb445144496354be04b01",
+        "copasi_refined": "dc4cf02b1c4503cbb44a7bb9fb9ce8209fde52fff0f2d85eebcc379f9bb421fb",
+        "scipy": "3c63863cb07739ef6b8154daa93253256cc21cadec94667ca7709845bd3fe051",
+        "scipy_refined": "6680d044f016776ec1f0867a386bc117e508c0963abd4d01b854891a768f417f"
+      }
+    },
+    "history_sham": {
+      "branch_id": "b7bea475023c17f39dcc3a5b26d167e07a0d89a6b0cc77b0dc9770726b682b98",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 0.03528026716281304,
+        "copasi_refined_vs_scipy_refined": 0.03527999942751591,
+        "copasi_vs_copasi_refined": 0.04991632844134358,
+        "copasi_vs_scipy": 0.03300557588049399,
+        "copasi_vs_scipy_refined": 0.033005575034569246,
+        "scipy_vs_scipy_refined": 7.956382527529292e-07
+      },
+      "traces": {
+        "copasi": "055bb08c904b8228f82bede62b0d87c1d89d927c55929625cad5e4befa899fb4",
+        "copasi_refined": "6298cf6552a21ff2fcde611f9336babf39fe3668d55e34fec7bbf83f898bb61a",
+        "scipy": "7faabdd9fcb5f6bc22141fef3318f92061933cd4293e7c20635bdaaf2ef003f9",
+        "scipy_refined": "1fcc3d826c28b48cc5542f8415807e101d0d578a5463f29e0117015998e9f450"
+      }
+    },
+    "none_cue": {
+      "branch_id": "53c49415d7122850c2b511cf37a7538c5a6463e59e10cf536462f9a5901e5614",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 0.008775657781652096,
+        "copasi_refined_vs_scipy_refined": 0.008775527750332959,
+        "copasi_vs_copasi_refined": 0.012468887496855919,
+        "copasi_vs_scipy": 0.007542764543337128,
+        "copasi_vs_scipy_refined": 0.007542792079972195,
+        "scipy_vs_scipy_refined": 7.956382527529292e-07
+      },
+      "traces": {
+        "copasi": "56ee1772e5984041a1bf34a35aa4a21419cbdb5da9f2cef1732542b8f42abd65",
+        "copasi_refined": "cf6b09157d9e963e2629bf4ae911ea5bb895c18be2d95baa58c6e0dc37af98a6",
+        "scipy": "434eb4560bc5e6d221f1992a04fb003b64b5048db735daac828b09b6433a1ff5",
+        "scipy_refined": "69332a8b31256cd12ae57368e629b6f816dbe666e8381fe8040c3f2e3ef90f19"
+      }
+    },
+    "none_sham": {
+      "branch_id": "a57536be40b41d9abead8a617abe6e2616886f1649430be1b87b1a65ed645cf8",
+      "max_scaled_error": {
+        "copasi_refined_vs_scipy": 8.931509436322097e-07,
+        "copasi_refined_vs_scipy_refined": 1.3850801792397072e-07,
+        "copasi_vs_copasi_refined": 1.0844068329264222e-07,
+        "copasi_vs_scipy": 9.584557798441863e-07,
+        "copasi_vs_scipy_refined": 2.2152555618621405e-07,
+        "scipy_vs_scipy_refined": 7.956382527529292e-07
+      },
+      "traces": {
+        "copasi": "677913ff7912220f1bd3140bfe097b05b453ad78a90662870b08908e9fa7dd19",
+        "copasi_refined": "be289fab064fd5698f1d902fbc9d28d56e05557da6f5db42995c5176eb3aaadf",
+        "scipy": "c7c35d9043716512d5b2f78c89368eab13bfc0309d3127d6fca87147888aa3ba",
+        "scipy_refined": "4e1448245fc55fabd4a4ead67fca3cbae8a6fe02b622b923ca6b0099ed3b57ec"
+      }
+    }
+  },
+  "case": "srco__up--srci__up",
+  "classifications": {
+    "copasi": {
+      "Cbp": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 0,
+          "history": 0,
+          "history_breaker": 0,
+          "none": 0
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "PTP": {
+        "category": "history_effect_reduced_by_half",
+        "cue_directions": {
+          "breaker": -1,
+          "history": 0,
+          "history_breaker": -1,
+          "none": -1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 1,
+        "interaction_direction": -1
+      },
+      "srca": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "srcc": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      }
+    },
+    "copasi_refined": {
+      "Cbp": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 0,
+          "history": 0,
+          "history_breaker": 0,
+          "none": 0
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "PTP": {
+        "category": "history_effect_reduced_by_half",
+        "cue_directions": {
+          "breaker": -1,
+          "history": 0,
+          "history_breaker": -1,
+          "none": -1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 1,
+        "interaction_direction": -1
+      },
+      "srca": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "srcc": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      }
+    },
+    "scipy": {
+      "Cbp": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 0,
+          "history": 0,
+          "history_breaker": 0,
+          "none": 0
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "PTP": {
+        "category": "history_effect_reduced_by_half",
+        "cue_directions": {
+          "breaker": -1,
+          "history": 0,
+          "history_breaker": -1,
+          "none": -1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 1,
+        "interaction_direction": -1
+      },
+      "srca": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "srcc": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      }
+    },
+    "scipy_refined": {
+      "Cbp": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 0,
+          "history": 0,
+          "history_breaker": 0,
+          "none": 0
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "PTP": {
+        "category": "history_effect_reduced_by_half",
+        "cue_directions": {
+          "breaker": -1,
+          "history": 0,
+          "history_breaker": -1,
+          "none": -1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 1,
+        "interaction_direction": -1
+      },
+      "srca": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      },
+      "srcc": {
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_directions": {
+          "breaker": 1,
+          "history": 1,
+          "history_breaker": 1,
+          "none": 1
+        },
+        "history_direction_after": 0,
+        "history_direction_before": 0,
+        "interaction_direction": 0
+      }
+    }
+  },
+  "collection_sha256": "833fdfa15c3bdf3f9484f8915adc6444c213415c7b6633c50361c6b8f36b2064",
+  "controlled_disagreements": [],
+  "model_id": "BIOMD0000000069",
+  "remaining_responses": {
+    "copasi_refined_vs_scipy_refined": [
+      "srca",
+      "srcc",
+      "Cbp"
+    ],
+    "copasi_vs_scipy": [
+      "srca",
+      "srcc"
+    ]
+  },
+  "revision": "57cf4c983fb60d46cda18d4e3d2c9b2a49304e64",
+  "scores": {
+    "copasi": {
+      "Cbp": {
+        "breaker_history_interaction": {
+          "resolution": 8e-07,
+          "resolved_direction": 0,
+          "value": 2.210831214694114e-53
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history_breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "none": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 2.210831214694114e-53
+          }
+        },
+        "half_restoration_margin": 1.105415607347057e-53,
+        "half_restoration_resolution": 6e-07,
+        "history_effect_with_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": 0.0
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": -2.210831214694114e-53
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": 0.0,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 0.0,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "PTP": {
+        "breaker_history_interaction": {
+          "resolution": 6.414544193299623e-06,
+          "resolved_direction": -1,
+          "value": -0.2790049701912587
+        },
+        "category": "history_effect_reduced_by_half",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2.0698801127044244e-07,
+            "resolved_direction": -1,
+            "value": -0.00032611040436306057
+          },
+          "history": {
+            "resolution": 2.0002037331103483e-07,
+            "resolved_direction": 0,
+            "value": -5.212296684577381e-08
+          },
+          "history_breaker": {
+            "resolution": 2.0698799156022462e-07,
+            "resolved_direction": -1,
+            "value": -0.0003261094323069198
+          },
+          "none": {
+            "resolution": 5.800547817157921e-06,
+            "resolved_direction": -1,
+            "value": -0.2790050232862817
+          }
+        },
+        "half_restoration_margin": 0.13950248460960127,
+        "half_restoration_resolution": 3.4142600980651453e-06,
+        "history_effect_with_breaker": {
+          "resolution": 4.1397600283066706e-07,
+          "resolved_direction": 0,
+          "value": 9.720561407395353e-10
+        },
+        "history_effect_without_breaker": {
+          "resolution": 6.000568190468956e-06,
+          "resolved_direction": 1,
+          "value": 0.2790049711633148
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": 1.1645072852156341e-05,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 0.0003377545034156136,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "srca": {
+        "breaker_history_interaction": {
+          "resolution": 8.810212296402542,
+          "resolved_direction": 0,
+          "value": -3.902345274665338
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.41393712771709,
+            "resolved_direction": 1,
+            "value": 20128.273596415034
+          },
+          "history": {
+            "resolution": 7.579827707202243,
+            "resolved_direction": 1,
+            "value": 20128.988396867615
+          },
+          "history_breaker": {
+            "resolution": 0.41393716065238095,
+            "resolved_direction": 1,
+            "value": 20128.27359469435
+          },
+          "none": {
+            "resolution": 0.4025103008308271,
+            "resolved_direction": 1,
+            "value": 20125.086053313633
+          }
+        },
+        "half_restoration_margin": 1.9511700563088903,
+        "half_restoration_resolution": 4.819043292386006,
+        "history_effect_with_breaker": {
+          "resolution": 0.827874288369471,
+          "resolved_direction": 0,
+          "value": -1.7206825191351527e-06
+        },
+        "history_effect_without_breaker": {
+          "resolution": 7.982338008033071,
+          "resolved_direction": 0,
+          "value": 3.902343553982819
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 20412.5608136567,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 284.2872196811276,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      },
+      "srcc": {
+        "breaker_history_interaction": {
+          "resolution": 4.93251351226324,
+          "resolved_direction": 0,
+          "value": 0.7473726624238147
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.22898117179784,
+            "resolved_direction": 1,
+            "value": 11129.775060984752
+          },
+          "history": {
+            "resolution": 4.25198503126103,
+            "resolved_direction": 1,
+            "value": 11127.264477378194
+          },
+          "history_breaker": {
+            "resolution": 0.22898119028788555,
+            "resolved_direction": 1,
+            "value": 11129.775059997468
+          },
+          "none": {
+            "resolution": 0.22256611891648484,
+            "resolved_direction": 1,
+            "value": 11128.011851027903
+          }
+        },
+        "half_restoration_margin": 0.37368583756946133,
+        "half_restoration_resolution": 2.695237937174483,
+        "history_effect_with_breaker": {
+          "resolution": 0.45796236208572555,
+          "resolved_direction": 0,
+          "value": -9.872848920622346e-07
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4.474551150177515,
+          "resolved_direction": 0,
+          "value": -0.7473736497087068
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 11289.412287195872,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 159.637228766191,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      }
+    },
+    "copasi_refined": {
+      "Cbp": {
+        "breaker_history_interaction": {
+          "resolution": 8e-07,
+          "resolved_direction": 0,
+          "value": -9.20621788782442e-56
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history_breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "none": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": -9.20621788782442e-56
+          }
+        },
+        "half_restoration_margin": 4.60310894391221e-56,
+        "half_restoration_resolution": 6e-07,
+        "history_effect_with_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": 0.0
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": 9.20621788782442e-56
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": 0.0,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 0.0,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "PTP": {
+        "breaker_history_interaction": {
+          "resolution": 6.414544193299503e-06,
+          "resolved_direction": -1,
+          "value": -0.2790049701912663
+        },
+        "category": "history_effect_reduced_by_half",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2.0698801127044241e-07,
+            "resolved_direction": -1,
+            "value": -0.0003261104043630573
+          },
+          "history": {
+            "resolution": 2.0002037331103483e-07,
+            "resolved_direction": 0,
+            "value": -5.212296684571484e-08
+          },
+          "history_breaker": {
+            "resolution": 2.0698799156022383e-07,
+            "resolved_direction": -1,
+            "value": -0.00032610943230686965
+          },
+          "none": {
+            "resolution": 5.800547817157802e-06,
+            "resolved_direction": -1,
+            "value": -0.2790050232862893
+          }
+        },
+        "half_restoration_margin": 0.13950248460960504,
+        "half_restoration_resolution": 3.4142600980650847e-06,
+        "history_effect_with_breaker": {
+          "resolution": 4.139760028306662e-07,
+          "resolved_direction": 0,
+          "value": 9.72056187651608e-10
+        },
+        "history_effect_without_breaker": {
+          "resolution": 6.000568190468837e-06,
+          "resolved_direction": 1,
+          "value": 0.27900497116332246
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": 1.1645072852161044e-05,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 0.0003377545034155687,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "srca": {
+        "breaker_history_interaction": {
+          "resolution": 8.810212296401147,
+          "resolved_direction": 0,
+          "value": -3.9023451907928157
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.4139371277169854,
+            "resolved_direction": 1,
+            "value": 20128.273596409792
+          },
+          "history": {
+            "resolution": 7.579827707200952,
+            "resolved_direction": 1,
+            "value": 20128.988396789005
+          },
+          "history_breaker": {
+            "resolution": 0.4139371606522335,
+            "resolved_direction": 1,
+            "value": 20128.27359468691
+          },
+          "none": {
+            "resolution": 0.4025103008309764,
+            "resolved_direction": 1,
+            "value": 20125.086053321094
+          }
+        },
+        "half_restoration_margin": 1.9511700110750003,
+        "half_restoration_resolution": 4.819043292385183,
+        "history_effect_with_breaker": {
+          "resolution": 0.827874288369219,
+          "resolved_direction": 0,
+          "value": -1.7228809383595944e-06
+        },
+        "history_effect_without_breaker": {
+          "resolution": 7.982338008031928,
+          "resolved_direction": 0,
+          "value": 3.9023434679118774
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 20412.560813649292,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 284.28721968116304,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      },
+      "srcc": {
+        "breaker_history_interaction": {
+          "resolution": 4.93251351226459,
+          "resolved_direction": 0,
+          "value": 0.7473725988715085
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.22898117179791685,
+            "resolved_direction": 1,
+            "value": 11129.77506098859
+          },
+          "history": {
+            "resolution": 4.251985031262144,
+            "resolved_direction": 1,
+            "value": 11127.264477445773
+          },
+          "history_breaker": {
+            "resolution": 0.22898119028794897,
+            "resolved_direction": 1,
+            "value": 11129.775060000626
+          },
+          "none": {
+            "resolution": 0.22256611891657896,
+            "resolved_direction": 1,
+            "value": 11128.011851032608
+          }
+        },
+        "half_restoration_margin": 0.37368580545383934,
+        "half_restoration_resolution": 2.6952379371752277,
+        "history_effect_with_breaker": {
+          "resolution": 0.4579623620858658,
+          "resolved_direction": 0,
+          "value": -9.87963829857108e-07
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4.474551150178724,
+          "resolved_direction": 0,
+          "value": -0.7473735868353384
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 11289.412287199037,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 159.63722876619732,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      }
+    },
+    "scipy": {
+      "Cbp": {
+        "breaker_history_interaction": {
+          "resolution": 8e-07,
+          "resolved_direction": 0,
+          "value": 3.807887779407761e-45
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": -2.6693036950715e-311
+          },
+          "history": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history_breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "none": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 3.807887779407761e-45
+          }
+        },
+        "half_restoration_margin": 1.9039438897038805e-45,
+        "half_restoration_resolution": 6e-07,
+        "history_effect_with_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": 2.6693036950715e-311
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": -3.807887779407761e-45
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": -2.562959905830496e-309,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": -2.562959905830496e-309,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "PTP": {
+        "breaker_history_interaction": {
+          "resolution": 6.414544193299706e-06,
+          "resolved_direction": -1,
+          "value": -0.2790049701912534
+        },
+        "category": "history_effect_reduced_by_half",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2.0698801127044416e-07,
+            "resolved_direction": -1,
+            "value": -0.00032611040436314665
+          },
+          "history": {
+            "resolution": 2.0002037331103483e-07,
+            "resolved_direction": 0,
+            "value": -5.212296684571007e-08
+          },
+          "history_breaker": {
+            "resolution": 2.0698799156022129e-07,
+            "resolved_direction": -1,
+            "value": -0.00032610943230674936
+          },
+          "none": {
+            "resolution": 5.8005478171580054e-06,
+            "resolved_direction": -1,
+            "value": -0.2790050232862767
+          }
+        },
+        "half_restoration_margin": 0.1395024846095985,
+        "half_restoration_resolution": 3.414260098065186e-06,
+        "history_effect_with_breaker": {
+          "resolution": 4.139760028306654e-07,
+          "resolved_direction": 0,
+          "value": 9.720563973024269e-10
+        },
+        "history_effect_without_breaker": {
+          "resolution": 6.000568190469041e-06,
+          "resolved_direction": 1,
+          "value": 0.2790049711633098
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": 1.1645072852157163e-05,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 0.00033775450341544524,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "srca": {
+        "breaker_history_interaction": {
+          "resolution": 8.810212296403838,
+          "resolved_direction": 0,
+          "value": -3.9023451848334667
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.41393712771691216,
+            "resolved_direction": 1,
+            "value": 20128.273596406285
+          },
+          "history": {
+            "resolution": 7.579827707203561,
+            "resolved_direction": 1,
+            "value": 20128.988396793866
+          },
+          "history_breaker": {
+            "resolution": 0.4139371606525173,
+            "resolved_direction": 1,
+            "value": 20128.273594700655
+          },
+          "none": {
+            "resolution": 0.4025103008308477,
+            "resolved_direction": 1,
+            "value": 20125.086053314662
+          }
+        },
+        "half_restoration_margin": 1.9511700339727807,
+        "half_restoration_resolution": 4.819043292386634,
+        "history_effect_with_breaker": {
+          "resolution": 0.8278742883694294,
+          "resolved_direction": 0,
+          "value": -1.7056293017958524e-06
+        },
+        "history_effect_without_breaker": {
+          "resolution": 7.982338008034409,
+          "resolved_direction": 0,
+          "value": 3.902343479204165
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 20412.560813663258,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 284.28721968138217,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      },
+      "srcc": {
+        "breaker_history_interaction": {
+          "resolution": 4.932513512262412,
+          "resolved_direction": 0,
+          "value": 0.7473725850332049
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.2289811717979004,
+            "resolved_direction": 1,
+            "value": 11129.775060987853
+          },
+          "history": {
+            "resolution": 4.251985031260145,
+            "resolved_direction": 1,
+            "value": 11127.264477452307
+          },
+          "history_breaker": {
+            "resolution": 0.22898119028782207,
+            "resolved_direction": 1,
+            "value": 11129.775059994317
+          },
+          "none": {
+            "resolution": 0.22256611891654426,
+            "resolved_direction": 1,
+            "value": 11128.011851030875
+          }
+        },
+        "half_restoration_margin": 0.3736857957491895,
+        "half_restoration_resolution": 2.6952379371740673,
+        "history_effect_with_breaker": {
+          "resolution": 0.4579623620857225,
+          "resolved_direction": 0,
+          "value": -9.935348259659804e-07
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4.47455115017669,
+          "resolved_direction": 0,
+          "value": -0.7473735785680309
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 11289.41228719271,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 159.6372287661791,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      }
+    },
+    "scipy_refined": {
+      "Cbp": {
+        "breaker_history_interaction": {
+          "resolution": 8e-07,
+          "resolved_direction": 0,
+          "value": -2.2055874392572662e-32
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "history_breaker": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": 0.0
+          },
+          "none": {
+            "resolution": 2e-07,
+            "resolved_direction": 0,
+            "value": -2.2055874392572662e-32
+          }
+        },
+        "half_restoration_margin": 1.1027937196286331e-32,
+        "half_restoration_resolution": 6e-07,
+        "history_effect_with_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": 0.0
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4e-07,
+          "resolved_direction": 0,
+          "value": 2.2055874392572662e-32
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 2.2242086329267924e-308,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 2.2242086329267924e-308,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "PTP": {
+        "breaker_history_interaction": {
+          "resolution": 6.414544193299703e-06,
+          "resolved_direction": -1,
+          "value": -0.2790049701912533
+        },
+        "category": "history_effect_reduced_by_half",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 2.0698801127044413e-07,
+            "resolved_direction": -1,
+            "value": -0.0003261104043631455
+          },
+          "history": {
+            "resolution": 2.0002037331103483e-07,
+            "resolved_direction": 0,
+            "value": -5.2122966845621134e-08
+          },
+          "history_breaker": {
+            "resolution": 2.0698799156019257e-07,
+            "resolved_direction": -1,
+            "value": -0.0003261094323053434
+          },
+          "none": {
+            "resolution": 5.800547817158031e-06,
+            "resolved_direction": -1,
+            "value": -0.27900502328627796
+          }
+        },
+        "half_restoration_margin": 0.13950248460959774,
+        "half_restoration_resolution": 3.41426009806517e-06,
+        "history_effect_with_breaker": {
+          "resolution": 4.139760028306367e-07,
+          "resolved_direction": 0,
+          "value": 9.720578021218165e-10
+        },
+        "history_effect_without_breaker": {
+          "resolution": 6.000568190469066e-06,
+          "resolved_direction": 1,
+          "value": 0.2790049711633111
+        },
+        "matlab": {
+          "break_direction": 2,
+          "cue_mean": 1.164507285214269e-05,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 0.0003377545034140249,
+          "resistance": true,
+          "sensitization": false
+        },
+        "negative_response_values": false
+      },
+      "srca": {
+        "breaker_history_interaction": {
+          "resolution": 8.810212296428318,
+          "resolved_direction": 0,
+          "value": -3.9023452035467727
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.4139371277168441,
+            "resolved_direction": 1,
+            "value": 20128.27359640287
+          },
+          "history": {
+            "resolution": 7.579827707226896,
+            "resolved_direction": 1,
+            "value": 20128.988396872854
+          },
+          "history_breaker": {
+            "resolution": 0.41393716065378644,
+            "resolved_direction": 1,
+            "value": 20128.2735947603
+          },
+          "none": {
+            "resolution": 0.4025103008307921,
+            "resolved_direction": 1,
+            "value": 20125.08605331188
+          }
+        },
+        "half_restoration_margin": 1.9511701379157458,
+        "half_restoration_resolution": 4.819043292399474,
+        "history_effect_with_breaker": {
+          "resolution": 0.8278742883706306,
+          "resolved_direction": 0,
+          "value": -1.6425717603851808e-06
+        },
+        "history_effect_without_breaker": {
+          "resolution": 7.982338008057687,
+          "resolved_direction": 0,
+          "value": 3.9023435609750123
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 20412.56081372481,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 284.28721968328983,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      },
+      "srcc": {
+        "breaker_history_interaction": {
+          "resolution": 4.932513512246995,
+          "resolved_direction": 0,
+          "value": 0.7473725859899658
+        },
+        "category": "no_resolved_history_effect_at_rechallenge",
+        "cue_effects": {
+          "breaker": {
+            "resolution": 0.2289811717979753,
+            "resolved_direction": 1,
+            "value": 11129.775060991597
+          },
+          "history": {
+            "resolution": 4.251985031245264,
+            "resolved_direction": 1,
+            "value": 11127.264477417033
+          },
+          "history_breaker": {
+            "resolution": 0.2289811902871381,
+            "resolved_direction": 1,
+            "value": 11129.775059960064
+          },
+          "none": {
+            "resolution": 0.22256611891661787,
+            "resolved_direction": 1,
+            "value": 11128.011851034555
+          }
+        },
+        "half_restoration_margin": 0.3736857772291209,
+        "half_restoration_resolution": 2.6952379371660546,
+        "history_effect_with_breaker": {
+          "resolution": 0.45796236208511343,
+          "resolved_direction": 0,
+          "value": -1.0315317240383592e-06
+        },
+        "history_effect_without_breaker": {
+          "resolution": 4.474551150161882,
+          "resolved_direction": 0,
+          "value": -0.7473736175216898
+        },
+        "matlab": {
+          "break_direction": 0,
+          "cue_mean": 11289.412287158484,
+          "eligible": true,
+          "last_code": 1,
+          "pre_mean": 159.6372287662064,
+          "resistance": false,
+          "sensitization": true
+        },
+        "negative_response_values": false
+      }
+    }
+  },
+  "trial": "first",
+  "whole_case_pass_claimed": false,
+  "whole_model_pass_claimed": false
+}

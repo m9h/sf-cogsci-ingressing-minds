@@ -47,7 +47,7 @@ def new_paths(c, ctx, collection, summary):
             'Unverified collection')
     jobs = {j['job_index']: j for j in summary['verified_jobs']}
     require(len(jobs) == len(data['jobs']) == len(summary['verified_jobs']), 'Duplicate job')
-    tasks = {}
+    tasks, interrupted = {}, set()
     for job in data['jobs']:
         index = job['job_index']
         require(all(job[k] == v for k, v in jobs.pop(index).items()), 'Job differs')
@@ -55,11 +55,21 @@ def new_paths(c, ctx, collection, summary):
         require(sorted(t['index'] for t in job['tasks']) == sorted(planned), 'Job scope differs')
         for row in job['tasks']:
             i = row['index']
-            require(i not in tasks and ctx['plan']['tasks'][i]['state'] != 'completed'
-                    and row['status'] == 'completed', 'Duplicate or incomplete task')
+            require(i not in tasks and i not in interrupted and ctx['plan']['tasks'][i]['state'] != 'completed',
+                    'Duplicate or already completed task')
+            if row['status'] == 'interrupted':
+                require(job['job_conclusion'] == 'failure' and 'trace' not in row
+                        and 'unclaimed_array_sha256' not in row, 'Unexpected interrupted output')
+                interrupted.add(i)
+                continue
+            require(row['status'] == 'completed', 'Incomplete task')
             folder = collection.parent / 'evidence' / f"artifact-{job['artifact_id']}" / 'tasks' / str(i)
             tasks[i] = row, folder
-    require(len(tasks) == data['new_task_states']['completed'], 'Missing collected task')
+    counts = dict(completed=len(tasks))
+    if interrupted:
+        counts['interrupted'] = len(interrupted)
+    require(counts == data['new_task_states'] == summary['new_task_states'], 'Task status totals differ')
+    require(len(tasks) == summary['combined_complete_arrays'] - 1785, 'Missing collected task')
     return tasks
 
 

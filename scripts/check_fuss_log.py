@@ -83,6 +83,27 @@ def apply_additions(raw, additions):
     return b"".join(result)
 
 
+def check_trial(trial, report, raw):
+    """Match the nine histories and all 54 comparisons to the saved numerical replay."""
+    rows = {r["branch_id"]: r for r in map(json.loads, raw.splitlines())}
+    histories = trial["baseline_and_controls"]
+    roles = {"baseline"} | {h+"_"+cue for h in ("none", "history", "breaker", "history_breaker")
+                            for cue in ("cue", "sham")}
+    require(set(histories) == roles and len({h["branch_id"] for h in histories.values()}) == 9,
+            "Incomplete trial history inventory")
+    require(trial["collection_sha256"] == report["collection_sha256"] and
+            trial["revision"] == report["revision"] and trial["acceptance"] == report["acceptance"]
+            and trial["trial"] == "first" and trial["case"] == "srco__up--srci__up"
+            and not trial["whole_case_pass_claimed"] and not trial["whole_model_pass_claimed"],
+            "Wrong trial or claim")
+    for history in histories.values():
+        row = rows[history["branch_id"]]
+        require(not row["missing"] and row["traces"] == history["traces"]
+                and len(row["comparisons"]) == 6 and all(c["passed"] for c in row["comparisons"].values())
+                and {k: v["max_scaled_error"] for k, v in row["comparisons"].items()}
+                == history["max_scaled_error"], "Unverified trial trace or comparison")
+
+
 if __name__ == "__main__":
     report = json.loads((ROOT / "fuss-pairs-20261212.json").read_bytes())
     source = json.loads((ROOT / "fuss-followup34-20261212.json").read_bytes())
@@ -93,15 +114,20 @@ if __name__ == "__main__":
     # The numerical replay always compares against the first retained log.
     # Archive checks and compact changes to the log use the immediate parent.
     base = {r["branch_id"]: r for r in map(json.loads, raw.splitlines())}
-    for jobs, name, delta in [(39, "current", "additions"), (41, "41", "additions41")]:
-        updated = json.loads((ROOT / f"fuss-pairs-{name}-20261212.json").read_bytes())
-        followup = json.loads((ROOT / f"fuss-followup{jobs}-20261212.json").read_bytes())
-        additions = gzip.decompress((ROOT / f"fuss-pairs-{delta}-20261212.jsonl.gz").read_bytes())
+    updates = [
+        (41, "current", "followup39", "additions", "20261212"),
+        (43, "41", "followup41", "additions41", "20261212"),
+        (63, "shared", "shared", "shared", "20261215"),
+    ]
+    for jobs, name, batch, delta, date in updates:
+        updated = json.loads((ROOT / f"fuss-pairs-{name}-{date}.json").read_bytes())
+        followup = json.loads((ROOT / f"fuss-{batch}-{date}.json").read_bytes())
+        additions = gzip.decompress((ROOT / f"fuss-pairs-{delta}-{date}.jsonl.gz").read_bytes())
         require(updated["collection_sha256"] == followup["collection_sha256"] and
                 updated["verified_arrays"] == followup["combined_complete_arrays"] and
                 followup["prior_collection_sha256"] == source["collection_sha256"] and
                 followup["verified_reused_payloads"] == len(source["verified_jobs"]) and
-                len(followup["verified_jobs"]) == jobs + 2 and
+                len(followup["verified_jobs"]) == jobs and
                 all(j in followup["verified_jobs"] for j in source["verified_jobs"]) and
                 all(updated[k] == report[k] for k in ("acceptance", "revision", "binding_sha256", "requests")),
                 "Invalid update provenance")
@@ -113,5 +139,8 @@ if __name__ == "__main__":
         require(len(changed) == updated["recomputed_histories"] and
                 replayed == updated["recomputed_pairs"] and
                 total - replayed == updated["carried_forward_pairs"], "Wrong replay counts")
+        if name == "shared":
+            trial = json.loads((ROOT / "fuss-first-trial-20261215.json").read_bytes())
+            check_trial(trial, updated, raw)
         source = followup
     print(f"Checked {n} branch records and {total} saved comparisons.")
