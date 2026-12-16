@@ -53,8 +53,10 @@ def check(report, raw):
     require(worst == report["worst_scaled_error_by_pair"] and not report["disagreements"] and
             {k: {"pass": v} for k, v in pairs.items()} == report["comparisons"] and
             sum(pairs.values()) == report["total_pairs"], "Wrong pair totals or maxima")
-    require(report["branch_status"] == dict(full_agreement=counts["4"], no_pair=counts["0"]+counts["1"],
-            partial_agreement=counts["2"]+counts["3"]), "Wrong coverage by branch")
+    statuses = dict(full_agreement=counts["4"], no_pair=counts["0"]+counts["1"],
+                    partial_agreement=counts["2"]+counts["3"])
+    require(report["branch_status"] == {k: v for k, v in statuses.items() if v},
+            "Wrong coverage by branch")
     return len(seen), sum(pairs.values())
 
 
@@ -118,6 +120,7 @@ if __name__ == "__main__":
         (41, "current", "followup39", "additions", "20261212"),
         (43, "41", "followup41", "additions41", "20261212"),
         (63, "shared", "shared", "shared", "20261215"),
+        (116, "full", "full", "full", "20261216"),
     ]
     for jobs, name, batch, delta, date in updates:
         updated = json.loads((ROOT / f"fuss-pairs-{name}-{date}.json").read_bytes())
