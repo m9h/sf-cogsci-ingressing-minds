@@ -77,7 +77,7 @@ still need computation.
 | Ciliberto | [All 256 control reports](evidence/ciliberto-256-union-20261216.json) cover 27,436 later trajectories. The [74-case replay](kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived) finds 72 passing cases. | Four histories in two cases exceed tolerance. Both searches agree on the trial paths. |
 | François | The [four-run Radau comparison](kinetics-validation.md#where-the-françois-calculations-first-disagree) reproduced the untreated control. Both precision settings disagreed with RoadRunner on a deliberately selected history. | The original audit still has 38 open cases out of 118. |
 | Marhl | [Eighteen recovery outputs](evidence/marhl-eighteen-20261212.json) add to [842 previously verified trajectories](evidence/marhl-original695-audit-20261212.json). That makes 860 of 1,520. All 372 comparisons across 62 complete branches pass. | [Two continuations](https://github.com/m9h/GRN_ODE/actions/runs/48946666052), [64 recovery tasks](https://github.com/m9h/GRN_ODE/actions/runs/48947548480) and [28 more for one case](https://github.com/m9h/GRN_ODE/actions/runs/48948992149) were submitted. [Two more cases](#why-a-complete-trajectory-can-leave-a-case-open) have new recovery requests. All 12 cases still lack controls. |
-| Rohwer | [All 208 additional archives](evidence/rohwer-original208-audit-20261212.json) add 5,740 trajectories. The [combined audit](evidence/rohwer-combined-coverage-20261212.json) verified 16,303 trajectories and 3,746 diagnostic outcomes overall. | 7,928 branches still lack a final outcome. The [solver comparison](kinetics-validation.md#where-the-rohwer-solvers-disagree) explains the remaining mismatches in this batch. |
+| Rohwer | [Two jobs covering shared controls](evidence/rohwer-shared-results-20261216.json) added 57 trajectories and 13 agreeing histories to the [previous count](evidence/rohwer-combined-coverage-20261212.json). This gives 16,360 trajectories and 3,759 final outcomes. | 7,915 histories still lack a final outcome. The shared sham passed. The longer untreated control remains missing for all 123 cases. |
 | Fuss | [116 audited jobs](evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. [All 3,635 pairs agree](kinetics-validation.md#what-the-fuss-comparisons-establish). The [first trial](kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) shows how a ratio at zero changes the next decision. | Independent solvers cover 467 of 1,309 histories. Two requests timed out and 1,685 are unscheduled. All 18 cases remain open. |
 
 These counts include only results verified at each linked snapshot. They
@@ -148,6 +148,25 @@ of window means passed even though seven trajectory comparisons failed.
 
 ### Which Rohwer partitions resume next?
 
+**16 December update.** The [new comparison](evidence/rohwer-shared-results-20261216.json)
+explains why both jobs ended with work left, yet one delivered a usable control.
+The short sham was first in its job. RoadRunner and SciPy each ran it at two
+settings. All six pairs agreed over 141,001 samples. The longer untreated
+control was ninth in a different job that reached only five histories.
+We cannot extend the sham by assuming what happens during the last 800 time
+units. All 123 open cases still need that longer calculation.
+
+The [coverage script](../scripts/rohwer_progress.py) checks the previous index,
+the two archived jobs and their audited comparisons. It counts each history
+once even when every case uses it. To reproduce the update from the saved
+audit directories, run
+
+```sh
+python3 -B scripts/rohwer_progress.py /path/to/rohwer/full-case-audit /path/to/dec15/rohwer
+```
+
+#### How the jobs were selected on 12 December
+
 The [first four jobs in this update](https://github.com/m9h/GRN_ODE/actions/runs/48949724180)
 cover partitions 20, 64, 271 and 359. They have the fewest remaining solver
 requests among 227 eligible partitions with no earlier continuation. Rechecking
@@ -170,8 +189,8 @@ Two finished all their histories and 277 have work left, including partition 129
 We [verified the 30 saved trajectories](evidence/rohwer-shared-sham-20261212.json)
 in partition 129 and [submitted its continuation](https://github.com/m9h/GRN_ODE/actions/runs/48953130812).
 The shared sham comes first among the 58 remaining solver requests.
-Both submissions await verified results. Even if both controls pass,
-each case still needs other histories.
+Both submissions were awaiting verification on 12 December. Each case also
+needs other histories.
 
 The [evidence directory](evidence/) contains the published machine-readable
 records. The [validation guide](kinetics-validation.md) explains the outstanding
