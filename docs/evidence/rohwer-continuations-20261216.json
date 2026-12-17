@@ -1,0 +1,584 @@
+{
+  "after": {
+    "arrays": 16402,
+    "histories": 11674,
+    "states": {
+      "confirmed": 3449,
+      "incomplete": 160,
+      "interrupted": 592,
+      "mismatch": 163,
+      "no_checkpoint": 1,
+      "not_started": 7309
+    },
+    "terminal": 3772
+  },
+  "before": {
+    "arrays": 16303,
+    "histories": 11674,
+    "states": {
+      "confirmed": 3424,
+      "incomplete": 160,
+      "interrupted": 594,
+      "mismatch": 162,
+      "no_checkpoint": 1,
+      "not_started": 7333
+    },
+    "terminal": 3746
+  },
+  "case_replay_performed": false,
+  "common_to_cases": 123,
+  "partitions": {
+    "20": {
+      "archive_sha256": "sha256:019e57a3c528ac8cd8c219fb05fd64442bdfbfd26c28faff652f8905417d7bc4",
+      "artifact_id": 16610448519,
+      "audit_sha256": "4930a19e019b97318236af9da66bc96ecddbed324a72501fdf1900010756aa00",
+      "conclusion": "failure",
+      "current": {
+        "arrays": 88,
+        "histories": 22,
+        "states": {
+          "confirmed": 21,
+          "mismatch": 1
+        },
+        "terminal": 22
+      },
+      "job_id": 150555134036,
+      "parent_id": 14642612068,
+      "prior": {
+        "arrays": 82,
+        "histories": 22,
+        "states": {
+          "confirmed": 19,
+          "interrupted": 1,
+          "mismatch": 1,
+          "not_started": 1
+        },
+        "terminal": 20
+      },
+      "run_id": 48949724180
+    },
+    "64": {
+      "archive_sha256": "sha256:aa9cf5b8552befa44c82283d33acdbac430c8787e77ae8e22b60567859112ad9",
+      "artifact_id": 16612483733,
+      "audit_sha256": "1fafbfc2ffc20e599a9660950818c1d534b2bd441130b2c53eeb8f7b43bc3657",
+      "conclusion": "failure",
+      "current": {
+        "arrays": 88,
+        "histories": 22,
+        "states": {
+          "confirmed": 20,
+          "mismatch": 2
+        },
+        "terminal": 22
+      },
+      "job_id": 150555134061,
+      "new_mismatches": {
+        "ce232fcf1b0ade1be3b5c3c51369a20f082d7e2aecc03a94cdeed2e22b1fc1ac": {
+          "roadrunner_refined_vs_scipy": {
+            "max_absolute_error": 0.0016343146951101062,
+            "max_scaled_error": 0.5965641632399208,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 0.000538255131435774,
+              "EIIA": 0.05408166814130856,
+              "EIIAP": 0.006469467713620067,
+              "EIIAPIICB": 0.14204117921804624,
+              "EIICB": 0.11903676996262234,
+              "EIICBP": 0.5965641632399208,
+              "EIICBPGlc": 0.17290898695122361,
+              "EIP": 0.0008305336800986078,
+              "EIPHPr": 0.007361008577309468,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 0.12207302585998392,
+              "HPrP": 0.0041841642125578175,
+              "HPrPIIA": 0.07925748474704787,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 0.0007486225631212225
+            },
+            "samples": 221001,
+            "worst_observable": "EIICBP",
+            "worst_time": 2086.70001
+          },
+          "roadrunner_refined_vs_scipy_refined": {
+            "max_absolute_error": 0.0016343136893794963,
+            "max_scaled_error": 0.596563796124064,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 0.0005382056850614923,
+              "EIIA": 0.05408174918008134,
+              "EIIAP": 0.006469505515624092,
+              "EIIAPIICB": 0.14204202657172435,
+              "EIICB": 0.11903631622660481,
+              "EIICBP": 0.596563796124064,
+              "EIICBPGlc": 0.1729089748118332,
+              "EIP": 0.0008307618634718089,
+              "EIPHPr": 0.007360168143605775,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 0.12207330269404,
+              "HPrP": 0.004184159661222226,
+              "HPrPIIA": 0.07925750375934854,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 0.0007485828462427746
+            },
+            "samples": 221001,
+            "worst_observable": "EIICBP",
+            "worst_time": 2086.70001
+          },
+          "roadrunner_vs_roadrunner_refined": {
+            "max_absolute_error": 0.0029522140970357214,
+            "max_scaled_error": 1.077579722466666,
+            "observables": 17,
+            "passed": false,
+            "per_observable_max_scaled_error": {
+              "EI": 0.0005620037218129678,
+              "EIIA": 0.06870956978646027,
+              "EIIAP": 0.011190936842548418,
+              "EIIAPIICB": 0.24570411706490813,
+              "EIICB": 0.20590912879791504,
+              "EIICBP": 1.077579722466666,
+              "EIICBPGlc": 0.30809443338874,
+              "EIP": 0.000865838835906598,
+              "EIPHPr": 0.007678306781255231,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 0.12988543042394024,
+              "HPrP": 0.005316956256875667,
+              "HPrPIIA": 0.14313293977713246,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 0.0007811137975591764
+            },
+            "samples": 221001,
+            "worst_observable": "EIICBP",
+            "worst_time": 2096.60001
+          },
+          "roadrunner_vs_scipy": {
+            "max_absolute_error": 0.0018547466369511767,
+            "max_scaled_error": 0.6769960784004914,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 0.000453358755610105,
+              "EIIA": 0.0527132280524584,
+              "EIIAP": 0.005697294488544099,
+              "EIIAPIICB": 0.15373479828601647,
+              "EIICB": 0.08687256565588498,
+              "EIICBP": 0.6769960784004914,
+              "EIICBPGlc": 0.19356261976801672,
+              "EIP": 0.0006902504034253811,
+              "EIPHPr": 0.00729810400450756,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 0.1188014930007699,
+              "HPrP": 0.004080949460998249,
+              "HPrPIIA": 0.08992430070039574,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 0.0006266089419571455
+            },
+            "samples": 221001,
+            "worst_observable": "EIICBP",
+            "worst_time": 2096.60001
+          },
+          "roadrunner_vs_scipy_refined": {
+            "max_absolute_error": 0.0018547472731427206,
+            "max_scaled_error": 0.6769963106150546,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 0.00045343630193670257,
+              "EIIA": 0.05271328001921274,
+              "EIIAP": 0.0056972952272520815,
+              "EIIAPIICB": 0.15373480952889879,
+              "EIICB": 0.0868730193921944,
+              "EIICBP": 0.6769963106150546,
+              "EIICBPGlc": 0.193562694759086,
+              "EIP": 0.0006899712993907976,
+              "EIPHPr": 0.007297684661445982,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 0.11880110156216026,
+              "HPrP": 0.004080946002747756,
+              "HPrPIIA": 0.08992427916033884,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 0.0006266740083276157
+            },
+            "samples": 221001,
+            "worst_observable": "EIICBP",
+            "worst_time": 2096.60001
+          },
+          "scipy_vs_scipy_refined": {
+            "max_absolute_error": 3.46451997756958e-07,
+            "max_scaled_error": 0.00011608033391663536,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 1.7331712655642062e-07,
+              "EIIA": 6.127820891463691e-05,
+              "EIIAP": 2.0789699455042104e-07,
+              "EIIAPIICB": 1.8150740876208094e-06,
+              "EIICB": 3.2598023255977494e-06,
+              "EIICBP": 0.00011608033391663536,
+              "EIICBPGlc": 1.8776022498818673e-05,
+              "EIP": 7.27718966881352e-07,
+              "EIPHPr": 2.6254655757404904e-06,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 1.3250118777518648e-06,
+              "HPrP": 1.1644321444989157e-07,
+              "HPrPIIA": 9.429307992168332e-06,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 1.4034355093935338e-07
+            },
+            "samples": 221001,
+            "worst_observable": "EIICBP",
+            "worst_time": 1012.70001
+          }
+        }
+      },
+      "parent_id": 14825177122,
+      "prior": {
+        "arrays": 70,
+        "histories": 22,
+        "states": {
+          "confirmed": 16,
+          "interrupted": 1,
+          "mismatch": 1,
+          "not_started": 4
+        },
+        "terminal": 17
+      },
+      "run_id": 48949724180
+    },
+    "129": {
+      "archive_sha256": "sha256:d43e814ed10be695f29e1dc17c8c76cab85c630e558a06d800a1027bb40811e3",
+      "artifact_id": 16620944052,
+      "audit_sha256": "c40cd9a9a517042c879c3ed43df4748618a749cd91ad6889043d2fd115270acd",
+      "conclusion": "failure",
+      "control": {
+        "attempted_histories": 10,
+        "comparisons": {
+          "roadrunner_refined_vs_scipy": {
+            "max_absolute_error": 4.5357495537245995e-11,
+            "max_scaled_error": 2.0943958507610827e-07,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 6.172983549927759e-10,
+              "EIIA": 1.7817321765336388e-07,
+              "EIIAP": 1.3066689087644996e-07,
+              "EIIAPIICB": 1.637615466435476e-08,
+              "EIICB": 1.212480106383209e-07,
+              "EIICBP": 1.7556739306011036e-08,
+              "EIICBPGlc": 2.72762278797634e-08,
+              "EIP": 1.4381038138278364e-08,
+              "EIPHPr": 4.445065568000539e-08,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 2.0943958507610827e-07,
+              "HPrP": 7.613646160812363e-08,
+              "HPrPIIA": 1.0705310227824141e-07,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 2.028664949627643e-09
+            },
+            "samples": 141001,
+            "worst_observable": "HPr",
+            "worst_time": 0.01
+          },
+          "roadrunner_refined_vs_scipy_refined": {
+            "max_absolute_error": 6.671996288787341e-12,
+            "max_scaled_error": 3.0556271804779314e-08,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 1.214357419657917e-10,
+              "EIIA": 2.646408948469286e-08,
+              "EIIAP": 1.8614107187766205e-08,
+              "EIIAPIICB": 1.994323785857718e-09,
+              "EIICB": 1.7618704723335437e-08,
+              "EIICBP": 2.1897170889447035e-09,
+              "EIICBPGlc": 3.5751473720306404e-09,
+              "EIP": 2.0531068659951113e-09,
+              "EIPHPr": 6.490533035958728e-09,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 3.0556271804779314e-08,
+              "HPrP": 1.1199520239701879e-08,
+              "HPrPIIA": 1.6016576352358987e-08,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 2.472208182342031e-10
+            },
+            "samples": 141001,
+            "worst_observable": "HPr",
+            "worst_time": 0.01
+          },
+          "roadrunner_vs_roadrunner_refined": {
+            "max_absolute_error": 1.5241141682054149e-12,
+            "max_scaled_error": 6.733472473874434e-09,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 2.8335006462306123e-10,
+              "EIIA": 5.94196963585032e-09,
+              "EIIAP": 4.1588378343683765e-09,
+              "EIIAPIICB": 3.8102934027259327e-10,
+              "EIICB": 3.970081536885172e-09,
+              "EIICBP": 4.3460033712708085e-10,
+              "EIICBPGlc": 7.475981016580747e-10,
+              "EIP": 2.694122126090978e-10,
+              "EIPHPr": 1.6310117549506976e-09,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 6.733472473874434e-09,
+              "HPrP": 2.558356830367427e-09,
+              "HPrPIIA": 3.542127520051173e-09,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 2.3994961763311056e-10
+            },
+            "samples": 141001,
+            "worst_observable": "HPr",
+            "worst_time": 0.02
+          },
+          "roadrunner_vs_scipy": {
+            "max_absolute_error": 4.6568970901716966e-11,
+            "max_scaled_error": 2.1472583743029054e-07,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 8.804091292519872e-10,
+              "EIIA": 1.8285294794833875e-07,
+              "EIIAP": 1.3391112958283832e-07,
+              "EIIAPIICB": 1.66680069256997e-08,
+              "EIICB": 1.243880553467842e-07,
+              "EIICBP": 1.7885475459313052e-08,
+              "EIICBPGlc": 2.7846178910086815e-08,
+              "EIP": 1.4473938901445536e-08,
+              "EIPHPr": 4.578562762113526e-08,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 2.1472583743029054e-07,
+              "HPrP": 7.817002731724638e-08,
+              "HPrPIIA": 1.098348273778947e-07,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 1.817800134074949e-09
+            },
+            "samples": 141001,
+            "worst_observable": "HPr",
+            "worst_time": 0.01
+          },
+          "roadrunner_vs_scipy_refined": {
+            "max_absolute_error": 5.46052092431637e-12,
+            "max_scaled_error": 2.5270019450577562e-08,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 2.529911291277333e-10,
+              "EIIA": 2.178435918970337e-08,
+              "EIIAP": 1.536986848137037e-08,
+              "EIIAPIICB": 1.7024715245126962e-09,
+              "EIICB": 1.4478660014865432e-08,
+              "EIICBP": 1.8609809356425848e-09,
+              "EIICBPGlc": 3.0051963417069494e-09,
+              "EIP": 1.9602061028279152e-09,
+              "EIPHPr": 5.1555610948278024e-09,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 2.5270019450577562e-08,
+              "HPrP": 9.165954530576405e-09,
+              "HPrPIIA": 1.3234851252700485e-08,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 4.5808563378690376e-10
+            },
+            "samples": 141001,
+            "worst_observable": "HPr",
+            "worst_time": 0.01
+          },
+          "scipy_vs_scipy_refined": {
+            "max_absolute_error": 5.2029491826033336e-11,
+            "max_scaled_error": 2.399958568807596e-07,
+            "observables": 17,
+            "passed": true,
+            "per_observable_max_scaled_error": {
+              "EI": 7.387340969585661e-10,
+              "EIIA": 2.0463730713796243e-07,
+              "EIIAP": 1.4928099806416753e-07,
+              "EIIAPIICB": 1.8370478450211827e-08,
+              "EIICB": 1.388667153616136e-07,
+              "EIICBP": 1.9746456394954973e-08,
+              "EIICBPGlc": 3.085137525179209e-08,
+              "EIP": 1.6434145004272884e-08,
+              "EIPHPr": 5.094118871595835e-08,
+              "Glc": 0.0,
+              "GlcP": 0.0,
+              "HPr": 2.399958568807596e-07,
+              "HPrP": 8.733598184780845e-08,
+              "HPrPIIA": 1.230696786305661e-07,
+              "PEP": 0.0,
+              "Pyr": 0.0,
+              "PyrPI": 2.275885767861836e-09
+            },
+            "samples": 141001,
+            "worst_observable": "HPr",
+            "worst_time": 0.01
+          }
+        },
+        "complete_diagnostic": true,
+        "history": "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95",
+        "position": 1,
+        "samples": 141001,
+        "status": "confirmed",
+        "traces": {
+          "roadrunner": {
+            "file": "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95-roadrunner.npz",
+            "sha256": "59fc06eaaf071f72df858f0e2579f545e2d57fcbfed47a500eae2acdcd976950"
+          },
+          "roadrunner_refined": {
+            "file": "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95-roadrunner_refined.npz",
+            "sha256": "74aa5dbdba574bf92256b68f254d5675870b101ebb734e0ada6b3feece6f5c23"
+          },
+          "scipy": {
+            "file": "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95-scipy.npz",
+            "sha256": "8c019f53530da1d8e06f599a367cb0cf9ab020a71577add1aafffbdc62555517"
+          },
+          "scipy_refined": {
+            "file": "e6f3b1f1abf6931cfc28d96dc93a35de44816d183640a52defb6c9bf8dbb2d95-scipy_refined.npz",
+            "sha256": "fac41238a3602df6d227d9033215dd9687c35281d67111b62a46ed9380a67475"
+          }
+        },
+        "verified_arrays": 4
+      },
+      "current": {
+        "arrays": 69,
+        "histories": 22,
+        "states": {
+          "confirmed": 16,
+          "interrupted": 2,
+          "not_started": 4
+        },
+        "terminal": 16
+      },
+      "job_id": 150572159882,
+      "parent_id": 15245261794,
+      "prior": {
+        "arrays": 30,
+        "histories": 22,
+        "states": {
+          "confirmed": 7,
+          "interrupted": 1,
+          "not_started": 14
+        },
+        "terminal": 7
+      },
+      "run_id": 48953130812
+    },
+    "271": {
+      "archive_sha256": "sha256:aa86e73433dcaf9c66877de1ec3b5d0dab61dffb7c612ba1ccb5ad350bec3f3c",
+      "artifact_id": 16611480751,
+      "audit_sha256": "8032e633ae73ed040d9ffeeac0187a65a9dff1fb11b94e9fb6edb83c0ae823fd",
+      "conclusion": "failure",
+      "current": {
+        "arrays": 84,
+        "histories": 21,
+        "states": {
+          "confirmed": 20,
+          "mismatch": 1
+        },
+        "terminal": 21
+      },
+      "job_id": 150555134230,
+      "parent_id": 14625041181,
+      "prior": {
+        "arrays": 83,
+        "histories": 21,
+        "states": {
+          "confirmed": 19,
+          "interrupted": 1,
+          "mismatch": 1
+        },
+        "terminal": 20
+      },
+      "run_id": 48949724180
+    },
+    "359": {
+      "archive_sha256": "sha256:f910ae294a0788617b4e6e89061fd027bf42bbe2e123625e17a01f0f7ea0644b",
+      "artifact_id": 16615047011,
+      "audit_sha256": "8fb22d9598578d591864c03b51786bc9818f5b823a560feb7a7f984c47d5ff46",
+      "conclusion": "failure",
+      "current": {
+        "arrays": 83,
+        "histories": 21,
+        "states": {
+          "confirmed": 20,
+          "incomplete": 1
+        },
+        "terminal": 21
+      },
+      "job_id": 150555134047,
+      "parent_id": 15080102841,
+      "prior": {
+        "arrays": 66,
+        "histories": 21,
+        "states": {
+          "confirmed": 15,
+          "incomplete": 1,
+          "interrupted": 1,
+          "not_started": 4
+        },
+        "terminal": 16
+      },
+      "run_id": 48949724180
+    },
+    "362": {
+      "archive_sha256": "sha256:0554ab0b2c5ff7b0f5fd6d4d750ef65282c5dc811d013e3deadae98433eae5a7",
+      "artifact_id": 16621347451,
+      "audit_sha256": "65168525701ff111f8bd3e6d6e35ad659008c45db3b040e2fa15f4010bbbb256",
+      "conclusion": "failure",
+      "control": {
+        "attempted_histories": 5,
+        "complete_diagnostic": false,
+        "history": "bd99c37459b698e7e02459b13cc0634b589c77198e570b76215248368d663b50",
+        "position": 9,
+        "status": "not_started",
+        "verified_arrays": 0
+      },
+      "current": {
+        "arrays": 45,
+        "histories": 21,
+        "states": {
+          "confirmed": 10,
+          "interrupted": 2,
+          "not_started": 9
+        },
+        "terminal": 10
+      },
+      "job_id": 150566937994,
+      "parent_id": 15119881419,
+      "prior": {
+        "arrays": 27,
+        "histories": 21,
+        "states": {
+          "confirmed": 6,
+          "interrupted": 1,
+          "not_started": 14
+        },
+        "terminal": 6
+      },
+      "run_id": 48952353894
+    }
+  },
+  "prior_index_sha256": "441833feea4b36a3130e05082ef0f86195f3ad1a0087090a24e880766fbc097a",
+  "whole_model_pass_claimed": false
+}

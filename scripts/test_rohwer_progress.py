@@ -39,3 +39,18 @@ class RohwerProgressTest(unittest.TestCase):
             self.assertEqual(control["position"] <= control["attempted_histories"],
                              control["status"] != "not_started")
         self.assertFalse(current["case_replay_performed"] or current["whole_model_pass_claimed"])
+
+    def test_all_six_continuations(self):
+        report = json.loads((EVIDENCE / "rohwer-continuations-20261216.json").read_bytes())
+        shared = json.loads((EVIDENCE / "rohwer-shared-results-20261216.json").read_bytes())
+        parts = report["partitions"]
+        self.assertEqual(set(parts), {"20", "64", "129", "271", "359", "362"})
+        for i in shared["partitions"]:
+            self.assertEqual(parts[i], shared["partitions"][i])
+        for field in ("arrays", "terminal", "histories"):
+            self.assertEqual(report["after"][field] - report["before"][field],
+                             sum(p["current"][field] - p["prior"][field] for p in parts.values()))
+        mismatch, = parts["64"]["new_mismatches"].values()
+        failed, = [v for v in mismatch.values() if not v["passed"]]
+        self.assertEqual(failed["worst_observable"], "EIICBP")
+        self.assertAlmostEqual(failed["max_scaled_error"], 1.077579722466666)

@@ -76,8 +76,8 @@ still need computation.
 |---|---|---|
 | Ciliberto | [All 256 control reports](evidence/ciliberto-256-union-20261216.json) cover 27,436 later trajectories. The [74-case replay](kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived) finds 72 passing cases. | Four histories in two cases exceed tolerance. Both searches agree on the trial paths. |
 | François | The [four-run Radau comparison](kinetics-validation.md#where-the-françois-calculations-first-disagree) reproduced the untreated control. Both precision settings disagreed with RoadRunner on a deliberately selected history. | The original audit still has 38 open cases out of 118. |
-| Marhl | [972 of 1,520 trajectories](evidence/marhl-coverage-20261216.json) are verified. All 714 comparisons across 119 complete histories passed. [One case passed](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention). | Eleven of the twelve selected cases remain open. Two lack just one trajectory each. |
-| Rohwer | [Two jobs covering shared controls](evidence/rohwer-shared-results-20261216.json) added 57 trajectories and 13 agreeing histories to the [previous count](evidence/rohwer-combined-coverage-20261212.json). This gives 16,360 trajectories and 3,759 final outcomes. | 7,915 histories still lack a final outcome. The shared sham passed. The longer untreated control remains missing for all 123 cases. |
+| Marhl | [973 of 1,520 trajectories](evidence/marhl-continuations-20261216.json) are verified. All 720 comparisons across 120 complete histories passed. Two cases passed, including [this calcium example](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention). | Ten of the twelve selected cases remain open. One lacks just one trajectory. |
+| Rohwer | [Six continuations](evidence/rohwer-continuations-20261216.json) added 99 trajectories and 26 final outcomes to the [previous count](evidence/rohwer-combined-coverage-20261212.json). This gives 16,402 trajectories and 3,772 final outcomes. | 7,902 histories lack a final outcome. The shared sham passed. The longer untreated control remains missing for all 123 cases. |
 | Fuss | [116 audited jobs](evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. [All 3,635 pairs agree](kinetics-validation.md#what-the-fuss-comparisons-establish). The [first trial](kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) shows how a ratio at zero changes the next decision. | Independent solvers cover 467 of 1,309 histories. Two requests timed out and 1,685 are unscheduled. All 18 cases remain open. |
 
 These counts include only results verified at each linked snapshot. They
@@ -88,19 +88,20 @@ have separate records.
 ### Why a complete trajectory can leave a case open
 
 **16 December update.** For Marhl, the [archive audit](evidence/marhl-archives-20261216.json)
-preserved all 860 prior trajectories and verified another 112. Of the 548 still
-needed, 292 have partial checkpoints, 255 have no output and one failed while
-restoring a checkpoint. We verified the earlier checkpoint separately. A
-failed restoration gives us no new measurement.
+preserved all 860 prior trajectories and verified another 112. The
+[two subsequent jobs](evidence/marhl-continuations-20261216.json) added one
+more. Of the 547 still needed, 291 have partial checkpoints, 255 have no
+output and one failed while restoring a checkpoint. We verified its earlier
+checkpoint separately.
 
 | Marhl case | Verified trajectories | Result at the audit |
 |---|---:|---|
 | CaM down, CaPr down | 144 / 144 | All 36 histories agree. Both searches followed the original six trial choices. |
-| CaM down, CaER down | 143 / 144 | [Task 835](https://github.com/m9h/GRN_ODE/actions/runs/49870103866) had 499 of 221,001 samples left. |
-| CaER down, CaM down | 143 / 144 | [Task 1379](https://github.com/m9h/GRN_ODE/actions/runs/49870113965) had 2,992 of 221,001 samples left in its original checkpoint. |
+| CaM down, CaER down | 144 / 144 | [Task 835](https://github.com/m9h/GRN_ODE/actions/runs/49870103866) finished the last 499 samples. All 36 histories agree and both searches followed the original six trial choices. |
+| CaER down, CaM down | 143 / 144 | [Task 1379](https://github.com/m9h/GRN_ODE/actions/runs/49870113965) failed while fetching the parent job list. Its original checkpoint still has 2,992 samples left. |
 
-We requested both continuations after the audit. The figures above exclude
-their results. The 26 historical passes outside this selection were not rerun.
+We did not rerun the 26 historical passes outside this selection. The
+failed restoration supplies no evidence about solver agreement.
 
 #### How the first three cases were selected on 12 December
 
@@ -133,13 +134,13 @@ in addition to the backlog of interrupted runs.
 
 #### Why the twelve case totals overlap
 
-The [case breakdown](evidence/marhl-coverage-20261216.json) counts
+The [case breakdown](evidence/marhl-continuations-20261216.json) counts
 379 distinct histories plus a separate untreated control. Of the 379,
 352 belong to just one case and 27 are shared. One appears in all twelve.
 Each history requires four trajectories. Adding the individual case totals
 would count the shared work more than once.
 
-The [coverage checker](../scripts/marhl_coverage.py) verifies all 714
+The [coverage checker](../scripts/marhl_coverage.py) verifies all 720
 comparisons against the retained report and trajectory hashes. The four
 runs per history use two implementations at two precisions. Both use
 Taylor methods. To regenerate the breakdown from the saved audit directory,
@@ -165,7 +166,14 @@ of window means passed even though seven trajectory comparisons failed.
 
 ### Which Rohwer partitions resume next?
 
-**16 December update.** The [new comparison](evidence/rohwer-shared-results-20261216.json)
+**16 December update.** Of the [26 new outcomes](evidence/rohwer-continuations-20261216.json),
+25 agreed. For one history in partition 64 the two RoadRunner settings
+disagreed on EIICBP at time 2096.60001. The largest error reached 1.078 times
+the tolerance. The other five comparisons passed for that history. Across
+the 3,772 final outcomes, 3,449 agree, 163 disagree and 160 ended in an
+integration failure. We kept those failures separate from unfinished work.
+
+The [shared-control comparison](evidence/rohwer-shared-results-20261216.json)
 explains why both jobs ended with work left, yet one delivered a usable control.
 The short sham was first in its job. RoadRunner and SciPy each ran it at two
 settings. All six pairs agreed over 141,001 samples. The longer untreated
@@ -174,12 +182,12 @@ We cannot extend the sham by assuming what happens during the last 800 time
 units. All 123 open cases still need that longer calculation.
 
 The [coverage script](../scripts/rohwer_progress.py) checks the previous index,
-the two archived jobs and their audited comparisons. It counts each history
+the six archived jobs and their audited comparisons. It counts each history
 once even when every case uses it. To reproduce the update from the saved
 audit directories, run
 
 ```sh
-python3 -B scripts/rohwer_progress.py /path/to/rohwer/full-case-audit /path/to/dec15/rohwer
+python3 -B scripts/rohwer_progress.py /path/to/rohwer/full-case-audit /path/to/dec15/rohwer --include-rest
 ```
 
 #### How the jobs were selected on 12 December
@@ -188,8 +196,8 @@ The [first four jobs in this update](https://github.com/m9h/GRN_ODE/actions/runs
 cover partitions 20, 64, 271 and 359. They have the fewest remaining solver
 requests among 227 eligible partitions with no earlier continuation. Rechecking
 the [parent archives](evidence/rohwer-next-four-20261212.json) verified all
-301 existing trajectories. Only 42 computations remain in those four
-partitions. None of their new results is included in the counts above.
+301 existing trajectories. The four partitions needed another 42 computations.
+All 42 are included in the updated totals above.
 
 The [case inventory](evidence/rohwer-combined-coverage-20261212.json)
 identifies two missing controls required by **every one of the 123 cases**.

@@ -38,9 +38,12 @@ covered 1,320 original and parent archives. The [case replay](https://github.com
 used heyoka and mpmath at 128 and 192 bits. Both implement Taylor methods.
 Each of the 119 complete histories passed all six comparisons across the
 full time grid. No earlier passing measurement window contradicted those
-results. One of twelve cases met every requirement. The
+results. One of twelve cases met every requirement in that first audit.
+The [follow-up](evidence/marhl-continuations-20261216.json) added a second
+passing case, bringing the total to 120 complete histories and 720 passing
+comparisons. The
 [case inventory](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
-shows why eleven are still open.
+shows why ten are still open.
 
 ## Where Ciliberto trajectories disagree
 

@@ -6,6 +6,26 @@ from marhl_coverage import LABELS, by_case, counts
 
 
 class MarhlTest(unittest.TestCase):
+    def test_two_followups(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        before = json.loads((root / "marhl-coverage-20261216.json").read_bytes())
+        after = json.loads((root / "marhl-continuations-20261216.json").read_bytes())
+        chain = after["continuations"]
+        self.assertEqual(chain["prior"], before["collection_sha256"])
+        self.assertEqual(chain["other_tasks"] + len(chain["jobs"]), 1520)
+        self.assertEqual(after["unique_tasks"]["verified"], before["unique_tasks"]["verified"]+1)
+        self.assertEqual(after["checked_comparisons"], 6*after["agreeing_histories"])
+        self.assertEqual(after["selected_cases_passed"], len(after["passing_details"]))
+        self.assertEqual(after["passing_cases"], ["CaM__down--CaER__down", "CaM__down--CaPr__down"])
+        for detail in after["passing_details"].values():
+            self.assertTrue(detail["primary_matches_original"] and detail["refined_matches_original"])
+            self.assertEqual(len(detail["trial_path"]), 6)
+        success, failure = (chain["jobs"][key] for key in ("835", "1379"))
+        self.assertTrue(success["verified"] and success["parent_archive_verified"])
+        self.assertEqual(failure["execution_status"], "restore_failed")
+        self.assertFalse(failure["verified"] or failure["parent_archive_verified"])
+        self.assertTrue(failure["parent_payload_verified_separately"])
+
     def test_restore_failure_is_neither_a_checkpoint_nor_a_result(self):
         failed = dict(status="preparation_failed", complete_array_verified=False,
                       checkpoint=None, execution_status="restore_failed", job_conclusion="failure",

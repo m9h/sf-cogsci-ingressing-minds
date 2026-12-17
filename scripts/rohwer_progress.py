@@ -98,6 +98,17 @@ def summarize(previous, folder, include_rest):
                     archive_sha256=artifact["digest"], artifact_id=artifact["id"],
                     parent_id=job_data["parent_artifact_id"], audit_sha256=digest(path),
                     prior=prior, current=totals(current))
+        for row in audited["branches"]:
+            bid = row["record_id"]
+            if row["status"] == "mismatch" and not index[bid]["complete_diagnostic"]:
+                proof = row["independent_audit"]
+                require(proof["record_id"] == bid and proof["status"] == "mismatch" and
+                        len(proof["comparisons"]) == 6 and all(
+                            v["passed"] == (v["max_scaled_error"] <= 1)
+                            for v in proof["comparisons"].values()) and any(
+                            not v["passed"] for v in proof["comparisons"].values()),
+                        "Invalid mismatch evidence")
+                part.setdefault("new_mismatches", {})[bid] = proof["comparisons"]
         if i in common:
             bid = common[i]
             order = job_data["work_order"]
