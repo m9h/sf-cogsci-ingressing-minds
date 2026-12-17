@@ -118,9 +118,9 @@ distinguish archived outputs from numerical results. See the
 | Fuss (8) | [All 13 shared histories](docs/kinetics-validation.md#which-fuss-controls-come-first) have complete trajectories. The [first trial](docs/kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) illustrates how a zero baseline changes the original decision rule. [All submitted jobs](docs/evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. The [467 histories with two solvers](docs/kinetics-validation.md#what-the-fuss-comparisons-establish) all agree. All 18 cases remain open. |
 | François (25) | [All 16 interrupted COPASI runs already disagreed with RoadRunner](docs/kinetics-validation.md#where-the-françois-calculations-first-disagree). The [15 December Radau check](docs/evidence/francois-radau-20261215.json) confirms agreement on the untreated control and a discrepancy on history 17. Of 118 intervention cases, 80 pass and 38 remain open. |
 | Ciliberto (28) | [All 74 selected cases replayed](docs/kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived). 72 passed. Four histories in two cases exceeded tolerance. The [256 control reports](docs/evidence/ciliberto-256-union-20261216.json) are complete. |
-| Marhl (30) | [Eighteen verified recoveries](docs/evidence/marhl-eighteen-20261212.json) bring the total to 860 of 1,520 trajectories. All 62 complete branches agree, but 12 cases still lack controls. [How the recovery cases were selected](docs/outputs.md#why-a-complete-trajectory-can-leave-a-case-open). |
+| Marhl (30) | [973 of 1,520 trajectories](docs/evidence/marhl-continuations-20261216.json) are verified. All 120 complete histories agree. Two of the twelve selected cases pass. [See the cases and their controls](docs/outputs.md#why-a-complete-trajectory-can-leave-a-case-open). |
 | Vilar (32) | The [retained evidence release](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-retained-20261126) preserves all 17 selected partitions and 39 complete trajectories: four diagnostics agree, including the baseline, and nine retain native mismatches despite Taylor precision convergence. [All outputs from the two latest continuation runs are now audited](docs/evidence/vilar-terminal-checkpoint-audit-20261128.json). Four newly audited attempts add 2,088 samples after 352 million integration steps and 16.09 hours of integration time, preserving every earlier sample. Partitions 8, 9, 11 and 16 now contain 14,214, 14,843, 14,327 and 13,965 of 30,001 required samples. All four remain incomplete; no new trajectory or case completes. The [checkpoint evidence supplement](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-terminal-20261128) preserves the five output ZIPs and four direct parents with offline reproduction. Breaking validation and three paired cases remain unresolved. |
-| Rohwer (35) | The [combined audit](docs/evidence/rohwer-combined-coverage-20261212.json) verified 16,303 trajectories and 3,746 terminal outcomes. Of 11,674 branches, 7,928 remain missing or incomplete. [Where the solvers disagree](docs/kinetics-validation.md#where-the-rohwer-solvers-disagree). |
+| Rohwer (35) | [16,402 trajectories and 3,772 final outcomes](docs/evidence/rohwer-continuations-20261216.json) are verified. Of 11,674 histories, 7,902 remain unfinished. The [shorter sham passed](docs/outputs.md#which-rohwer-partitions-resume-next), but all 123 open cases still require the longer untreated control. |
 
 Fuss's [complete request inventory](docs/evidence/fuss-remaining-request-inventory-20261129.json)
 identifies 29 interrupted integrations and 3,422 unstarted requests among the
@@ -326,9 +326,9 @@ preparation audit, import restoration proof and continuation plan byte for byte.
 Its [uv reproduction guide](https://github.com/m9h/GRN_ODE/blob/07568199b113fee32f99d3feefed38e6d845b01c/python/results/catalog-breaking-ueda-continuation-20261118/RELEASE.md)
 requires no new ODE integrations; the complete recovery above builds on these
 preserved inputs.
-The [current execution table](FORKS.md#current-execution) records the latest
-verified evidence and cloud continuations. Tyson's initial inventory is restored
-and published. The [latest Vilar checkpoint audit](docs/evidence/vilar-checkpoint-progress-20261126.json)
+The [execution guide](FORKS.md#current-execution) links the verified evidence
+and cloud workflows. Tyson's initial inventory is restored
+and published. The [26 November Vilar checkpoint audit](docs/evidence/vilar-checkpoint-progress-20261126.json)
 adds 510–516 samples per unfinished partition with every earlier sample preserved
 bit-for-bit. The [retained Vilar release](https://github.com/m9h/GRN_ODE/releases/tag/precision-vilar-retained-20261126)
 now preserves the full seventeen-partition selection and its ancestors; fresh

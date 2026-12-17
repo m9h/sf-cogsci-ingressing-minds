@@ -1,8 +1,24 @@
 # Forks, contributions and reproducible revisions
 
-Kinetics evidence updated **2026-11-29 UTC**; other fork and review snapshots are
-retained from **2026-11-09**. Branch links follow ongoing work; revision links
-preserve the code examined. Review status can change after these dates.
+## Current execution
+
+The [output guide](docs/outputs.md#what-the-current-cloud-work-produces)
+tracks verified results. The [35-model table](docs/model-coverage.md)
+separates completed inventories, simulator agreement and effects of previous
+stimulation. The [figure guide](docs/figure-guide.md#where-the-35-model-kinetics-project-fits)
+explains what those distinctions mean for the reading group.
+
+For the Marhl calcium model, the [original checkpoint lookup](https://github.com/m9h/GRN_ODE/tree/63b97601c2c4b1deb031da277f770481651b8479/python/results/marhl-direct-20261216)
+binds 266 previously saved states to individual job IDs and archive hashes.
+The [missing-output workflow](https://github.com/m9h/GRN_ODE/tree/b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5/python/results/catalog-breaking-marhl-terminal-output-20261212)
+handles tasks with no usable archive. Only completed, verified trajectories
+can enter the numerical comparisons.
+
+## November milestones
+
+The following kinetics notes cover work through 29 November 2026. Other
+fork and review snapshots date from 9 November. Branch links follow ongoing
+work and revision links preserve the code examined.
 
 The earlier [35-model coverage report](https://github.com/m9h/GRN_ODE/blob/f45fed315f63c19f66690dffe676caf1681fe011/python/results/catalog-breaking-celliere29-20261116/README.md)
 records **34 complete initial-case inventories and 26 passing whole-model audits**.
@@ -23,9 +39,6 @@ now auditable, while **27/35 whole-model audits** pass. François's
 [separate Linux inventory](docs/evidence/francois-linux-inventory-20261120.json)
 now covers all 118 cases across sixteen partitions: eighty pass and thirty-eight
 retain failures. Six conditional decisions remain unresolved.
-No local numerical worker has been resumed; the user's instruction to leave
-them stopped remains in force. The dated results below retain the earlier
-evidence history.
 
 ## Execution snapshot: 29 November 2026
 
