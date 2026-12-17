@@ -41,9 +41,35 @@ full time grid. No earlier passing measurement window contradicted those
 results. One of twelve cases met every requirement in that first audit.
 The [follow-up](evidence/marhl-continuations-20261216.json) added a second
 passing case, bringing the total to 120 complete histories and 720 passing
-comparisons. The
-[case inventory](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
-shows why ten are still open.
+comparisons. The subsequent replay below completed a third case.
+
+## Checking a control that the search did not use
+
+For **CaER down, CaM down**, both precision settings stopped after the
+first trial. One required control was still missing. It was the sham
+for a possible third trial with CaPr raised, in the arm with the
+intervention alone. This does not mean that the network reached that
+trial. The [case inventory](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
+counts all possible paths, including the ones the search did not take.
+
+Two restart attempts stopped while requesting the original job list.
+The [revised lookup](https://github.com/m9h/GRN_ODE/tree/63b97601c2c4b1deb031da277f770481651b8479/python/results/marhl-direct-20261216)
+retrieved the exact job and archive by ID. The original Linux worker
+validated the saved state before computing the remaining 2,992 samples.
+We [checked the arrays independently](evidence/marhl-direct-20261217.json).
+All 218,009 earlier samples were preserved byte for byte. All four stored
+trajectories matched at every one of the 221,001 times for five variables.
+The comparison concerns the saved floating-point values. Internal
+high-precision solver states can differ.
+
+To repeat the [raw check](../scripts/check_marhl_restart.py), use the full
+collection produced by the linked procedure, including its parent archives.
+From the hub root with NumPy installed, run
+
+```sh
+hash=$(python3 -c 'import json; print(json.load(open("docs/evidence/marhl-direct-20261217.json"))["collection_sha256"])')
+python3 -B scripts/check_marhl_restart.py /path/to/full-audit/collection "$hash"
+```
 
 ## Where Ciliberto trajectories disagree
 

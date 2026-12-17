@@ -68,7 +68,7 @@ we want to predict how much the response will change.
 
 ## What the current cloud work produces
 
-**Updated 16 December 2026.** No new whole-model pass has been added.
+**Updated 17 December 2026 UTC.** No new whole-model pass has been added.
 The most recent work checks the saved trajectories and identifies which controls
 still need computation.
 
@@ -76,7 +76,7 @@ still need computation.
 |---|---|---|
 | Ciliberto | [All 256 control reports](evidence/ciliberto-256-union-20261216.json) cover 27,436 later trajectories. The [74-case replay](kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived) finds 72 passing cases. | Four histories in two cases exceed tolerance. Both searches agree on the trial paths. |
 | François | The [four-run Radau comparison](kinetics-validation.md#where-the-françois-calculations-first-disagree) reproduced the untreated control. Both precision settings disagreed with RoadRunner on a deliberately selected history. | The original audit still has 38 open cases out of 118. |
-| Marhl | [973 of 1,520 trajectories](evidence/marhl-continuations-20261216.json) are verified. All 720 comparisons across 120 complete histories passed. Two cases passed, including [this calcium example](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention). | Ten of the twelve selected cases remain open. One lacks just one trajectory. |
+| Marhl | [974 of 1,520 trajectories](evidence/marhl-direct-20261217.json) are verified. All 726 comparisons across 121 complete histories passed. Three cases passed, including [this calcium example](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention). | Nine of twelve selected cases remain open. We still need 546 complete trajectories. |
 | Rohwer | [Six continuations](evidence/rohwer-continuations-20261216.json) added 99 trajectories and 26 final outcomes to the [previous count](evidence/rohwer-combined-coverage-20261212.json). This gives 16,402 trajectories and 3,772 final outcomes. | 7,902 histories lack a final outcome. The shared sham passed. The longer untreated control remains missing for all 123 cases. |
 | Fuss | [116 audited jobs](evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. [All 3,635 pairs agree](kinetics-validation.md#what-the-fuss-comparisons-establish). The [first trial](kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) shows how a ratio at zero changes the next decision. | Independent solvers cover 467 of 1,309 histories. Two requests timed out and 1,685 are unscheduled. All 18 cases remain open. |
 
@@ -87,21 +87,30 @@ have separate records.
 
 ### Why a complete trajectory can leave a case open
 
-**16 December update.** For Marhl, the [archive audit](evidence/marhl-archives-20261216.json)
+**17 December UTC.** For Marhl, the [archive audit](evidence/marhl-archives-20261216.json)
 preserved all 860 prior trajectories and verified another 112. The
 [two subsequent jobs](evidence/marhl-continuations-20261216.json) added one
-more. Of the 547 still needed, 291 have partial checkpoints, 255 have no
-output and one failed while restoring a checkpoint. We verified its earlier
-checkpoint separately.
+more. A [new restart](evidence/marhl-direct-20261217.json) finished the
+third case below. Both search settings followed the original trial choices
+for all three cases. The 26 historical passes outside this selection were
+not rerun.
 
 | Marhl case | Verified trajectories | Result at the audit |
 |---|---:|---|
 | CaM down, CaPr down | 144 / 144 | All 36 histories agree. Both searches followed the original six trial choices. |
 | CaM down, CaER down | 144 / 144 | [Task 835](https://github.com/m9h/GRN_ODE/actions/runs/49870103866) finished the last 499 samples. All 36 histories agree and both searches followed the original six trial choices. |
-| CaER down, CaM down | 143 / 144 | [Task 1379](https://github.com/m9h/GRN_ODE/actions/runs/49870113965) failed while fetching the parent job list. Its original checkpoint still has 2,992 samples left. |
+| CaER down, CaM down | 144 / 144 | [Task 1379](https://github.com/m9h/GRN_ODE/actions/runs/49986044829) finished the last 2,992 samples. Both searches stopped after the first trial. |
 
-We did not rerun the 26 historical passes outside this selection. The
-failed restoration supplies no evidence about solver agreement.
+Why compute a third-trial sham when the search stopped after one trial?
+We required every potential control to be available before accepting a case.
+This lets us check whether a different solver would have sent the search
+down another path. The [restart comparison](kinetics-validation.md#checking-a-control-that-the-search-did-not-use)
+shows how the last control was verified.
+
+The next two cases lower CaM and then either lower or raise Pr. They have
+126 and 116 verified trajectories respectively, out of 144 each. They need
+36 new calculations and 10 continuations. The totals above exclude those
+requests until their results have been checked.
 
 #### How the first three cases were selected on 12 December
 
@@ -134,13 +143,13 @@ in addition to the backlog of interrupted runs.
 
 #### Why the twelve case totals overlap
 
-The [case breakdown](evidence/marhl-continuations-20261216.json) counts
+The [case breakdown](evidence/marhl-direct-20261217.json) counts
 379 distinct histories plus a separate untreated control. Of the 379,
 352 belong to just one case and 27 are shared. One appears in all twelve.
 Each history requires four trajectories. Adding the individual case totals
 would count the shared work more than once.
 
-The [coverage checker](../scripts/marhl_coverage.py) verifies all 720
+The [coverage checker](../scripts/marhl_coverage.py) verifies all 726
 comparisons against the retained report and trajectory hashes. The four
 runs per history use two implementations at two precisions. Both use
 Taylor methods. To regenerate the breakdown from the saved audit directory,
