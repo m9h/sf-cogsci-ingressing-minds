@@ -1,0 +1,143 @@
+{
+  "runs": {
+    "50326940887": {
+      "indices": [
+        379,
+        919,
+        991,
+        1435
+      ],
+      "job_ids": {
+        "379": 155248611623,
+        "919": 155248611667,
+        "991": 155248611538,
+        "1435": 155248611595
+      },
+      "gate": 155244268348,
+      "tests": 365,
+      "revision": "b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5",
+      "request_sha256": "861539868b8c6cff0e5fc24abe739d750524e4a4b75d875b88666e2696836832",
+      "gate_log_sha256": "32aed8b4ea26553e48e64d7504a7341c3d449227d265d6492a8303cefe69c161"
+    },
+    "50327157625": {
+      "indices": [
+        324,
+        325,
+        1374,
+        1512,
+        1513,
+        1515
+      ],
+      "job_ids": {
+        "324": 155248274851,
+        "325": 155248274723,
+        "1374": 155248274714,
+        "1512": 155248274874,
+        "1513": 155248274731,
+        "1515": 155248274969
+      },
+      "gate": 155245012200,
+      "tests": 365,
+      "revision": "b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5",
+      "request_sha256": "349afd9f9589f3f99b21133c90ff80da3e04df9e09be46ebe6b09623abd2437b",
+      "gate_log_sha256": "ab67a4e4346a805ccfd4be2e6cb01d176afdac27fa2f409348539ff611d78437"
+    },
+    "50327218167": {
+      "indices": [
+        202,
+        203
+      ],
+      "job_ids": {
+        "202": 155248959025,
+        "203": 155248959250
+      },
+      "gate": 155245214056,
+      "tests": 390,
+      "revision": "63b97601c2c4b1deb031da277f770481651b8479",
+      "request_sha256": "849451f4cf4b2d5341df21fb7db4df9d34a1313f7c1d74f7665524c2b3cb2ed1",
+      "gate_log_sha256": "190e406884855c0aff959907c31d75295e8de89e76a5fcf69a0821453c03a69c"
+    },
+    "50327360210": {
+      "indices": [
+        270,
+        271,
+        326,
+        327
+      ],
+      "job_ids": {
+        "270": 155248647487,
+        "271": 155248647503,
+        "326": 155248647541,
+        "327": 155248647540
+      },
+      "gate": 155245691930,
+      "tests": 390,
+      "revision": "63b97601c2c4b1deb031da277f770481651b8479",
+      "request_sha256": "311bc24185dab30a4df279496d79efd5be3ebd2353b9e47e470d1b73b472237b",
+      "gate_log_sha256": "65d67f9082d799f839197573c07305d2d3f7dbe5156e3c023e4976f7bbf2a318"
+    },
+    "50327410850": {
+      "indices": [
+        930,
+        931,
+        942,
+        943,
+        1022,
+        1023
+      ],
+      "job_ids": {
+        "930": 155249060102,
+        "931": 155249060081,
+        "942": 155249060125,
+        "943": 155249060202,
+        "1022": 155249060201,
+        "1023": 155249060112
+      },
+      "gate": 155245862170,
+      "tests": 390,
+      "revision": "63b97601c2c4b1deb031da277f770481651b8479",
+      "request_sha256": "0088f4e1bb1c8f6dd0a60c19245e1534b66af748b90125cd9388bb741947b717",
+      "gate_log_sha256": "3f680d7e99931469e6a5e63562deacbfde6d068c1351f4c8539d9ae4cde117e1"
+    },
+    "50327428534": {
+      "indices": [
+        1359,
+        1375,
+        1395,
+        1438,
+        1439
+      ],
+      "job_ids": {
+        "1359": 155249583274,
+        "1375": 155249583521,
+        "1395": 155249583324,
+        "1438": 155249583225,
+        "1439": 155249583150
+      },
+      "gate": 155245924014,
+      "tests": 390,
+      "revision": "63b97601c2c4b1deb031da277f770481651b8479",
+      "request_sha256": "34eb11b4c1cd1bbdb210d9641c62540a369441a4c9f41d766612b11ebde40dfc",
+      "gate_log_sha256": "1f5f50d41fe7625ae71209f4ef4f845e7d66d6b30c209bb30d07d4293040bd6e"
+    }
+  },
+  "original_collection": "3704c16588443705ffe5b684630c551d255c51574abb770117f61a6b535e4cab",
+  "previous_selection": "912670acabfe75aff3d2fbac5005e8d2dc1b48007c180e80612d23a2bb09ddd6",
+  "new_selection": "7492b3f705183dca56634f6112b11819ca678d2ad34d671a0c48d8d405d5aa5a",
+  "assigned": 27,
+  "unchanged": 1493,
+  "unassigned": 213,
+  "prior_complete_arrays": 1016,
+  "common_cases": [
+    "CaM__up--CaPr__down",
+    "CaM__up--CaPr__up",
+    "CaM__up--Ca_cyt__down",
+    "CaM__up--Pr__down",
+    "CaM__up--Pr__up"
+  ],
+  "new_trajectories": 6,
+  "continuations": 21,
+  "shared_requests": 23,
+  "scientific_results_included": false,
+  "model_pass_claimed": false
+}

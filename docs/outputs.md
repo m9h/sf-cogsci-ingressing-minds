@@ -102,6 +102,16 @@ have saved states. We count a result only after checking the full trajectory.
 The [reproduction instructions](kinetics-validation.md#checking-the-next-46-outputs)
 explain how we compared the saved samples.
 
+#### Work scheduled after this audit
+
+The [27 job assignments](evidence/marhl-27-assignments-20261218.json) include
+the four restarts above. The other 23 calculations are shared by five cases
+that all begin by raising CaM. We scheduled each calculation once. Seventeen
+can resume from checkpoints and [six start from the beginning](https://github.com/m9h/GRN_ODE/actions/runs/50327157625).
+This leaves 213 trajectories with no output or assignment and 264 more
+partial trajectories outside these jobs. None of the new jobs contributes
+to the 1,016 verified trajectories reported above.
+
 #### Three cases with all controls
 
 For Marhl, the [archive audit](evidence/marhl-archives-20261216.json)

@@ -8,6 +8,23 @@ from check_marhl_batch import verify_prefix
 
 
 class MarhlBatchTest(unittest.TestCase):
+    def test_followup_excludes_existing_results(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        data = json.loads((root / "marhl-46-20261218.json").read_bytes())
+        next_jobs = json.loads((root / "marhl-27-assignments-20261218.json").read_bytes())
+        self.assertEqual(next_jobs["original_collection"], data["collection_sha256"])
+        self.assertFalse(next_jobs["scientific_results_included"] or next_jobs["model_pass_claimed"])
+        tasks = [i for row in next_jobs["runs"].values() for i in row["indices"]]
+        self.assertEqual(len(tasks), len(set(tasks)))
+        self.assertEqual(len(tasks), next_jobs["assigned"])
+        self.assertEqual(next_jobs["unchanged"] + len(tasks), data["unique_tasks"]["required"])
+        prior = data["update"]["new_outputs"]
+        self.assertEqual(set(tasks) & set(map(int, prior)),
+                         {int(i) for i, v in prior.items() if v["status"] == "checkpointed"})
+        self.assertEqual(next_jobs["shared_requests"], len(tasks) - 4)
+        self.assertEqual(next_jobs["unassigned"] + next_jobs["new_trajectories"],
+                         data["unique_tasks"]["pending"])
+
     def test_rejects_changed_prefix_and_truncation(self):
         a = np.arange(15, dtype=np.float64).reshape(3, 5)
         self.assertEqual(verify_prefix(a[:2], a), 2)
