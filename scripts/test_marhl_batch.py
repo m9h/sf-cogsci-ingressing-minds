@@ -1,4 +1,6 @@
 import json
+from collections import Counter
+from hashlib import sha256
 from pathlib import Path
 import unittest
 
@@ -8,6 +10,91 @@ from check_marhl_batch import verify_prefix
 
 
 class MarhlBatchTest(unittest.TestCase):
+    def test_remaining_requests_are_accounted_for_once(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        raw = (root / "marhl-unassigned-20261218.json").read_bytes()
+        cases = json.loads(raw)
+        check = json.loads((root / "marhl-unassigned-check-20261218.json").read_bytes())
+        prior = json.loads((root / "marhl-27-assignments-20261218.json").read_bytes())
+        added = json.loads((root / "marhl-96-assignments-20261218.json").read_bytes())
+        self.assertEqual(sha256(raw).hexdigest(), check["unsubmitted_sha256"])
+        self.assertEqual(check["previous_collection"], added["collection_sha256"])
+        self.assertEqual(set(cases), set(added["requested_by_case"]))
+        jobs = {i for r in prior["runs"].values() for i in r["indices"]} | set(map(int, added["job_ids"]))
+        rows = [row for group in cases.values() for row in group]
+        ids = {i for i, _, _, _ in rows}
+        self.assertTrue(ids.isdisjoint(jobs))
+        self.assertEqual(len(ids), len(rows))
+        self.assertEqual(len(rows), check["distinct_unassigned"])
+        self.assertEqual(sum(n for _, _, _, n in rows), check["verified_samples"])
+        self.assertEqual(Counter(k for _, k, _, _ in rows), check["requests_by_source"])
+        self.assertEqual(sum(n == 0 for _, _, _, n in rows), added["other_pending"])
+        self.assertEqual(sum(n > 0 for _, _, _, n in rows), added["unaffected_checkpoints"])
+        groups = [(i, batch["kind"], batch["source_run"]) for batch in check["batches"]
+                  for i in batch["indices"]]
+        self.assertCountEqual(groups, [(i, k, run) for i, k, run, _ in rows])
+        self.assertFalse(check["submitted"] or check["case_recovery_claimed"])
+
+    def test_unassigned_histories_are_disjoint_from_prior_jobs(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        prior = json.loads((root / "marhl-27-assignments-20261218.json").read_bytes())
+        verified = json.loads((root / "marhl-four-20261218.json").read_bytes())
+        added = json.loads((root / "marhl-96-assignments-20261218.json").read_bytes())
+        self.assertEqual(added["selection_sha256"], prior["new_selection"])
+        self.assertEqual(added["collection_sha256"], verified["collection_sha256"])
+        existing = {i for run in prior["runs"].values() for i in run["indices"]}
+        indices = [i for row in added["histories"].values() for i in row["tasks"]]
+        self.assertFalse(set(indices) & existing)
+        self.assertEqual(len(indices), len(set(indices)))
+        self.assertEqual(set(indices), set(map(int, added["job_ids"])))
+        self.assertEqual(len(indices), len(set(added["job_ids"].values())))
+        self.assertEqual(len(indices), added["requested"])
+        self.assertEqual(added["unchanged"] + len(indices), verified["unique_tasks"]["required"])
+        self.assertEqual(added["other_pending"] + len(indices) + prior["new_trajectories"],
+                         verified["unique_tasks"]["pending"])
+        self.assertEqual(set(added["requested_by_case"]),
+                         set(verified["cases"]) - set(verified["passing_cases"]))
+        self.assertFalse(added["scientific_results_included"] or added["model_pass_claimed"])
+        history_ids = set()
+        for history in added["histories"].values():
+            self.assertEqual(history["previous_verified"] + len(history["tasks"]), 4)
+            number, = {i // 4 for i in history["tasks"]}
+            self.assertNotIn(number, history_ids)
+            history_ids.add(number)
+        self.assertEqual(4 * len(history_ids), added["previous_verified"] + len(indices))
+        for case, count in added["requested_by_case"].items():
+            rows = [h for h in added["histories"].values() if h["case"] == case]
+            self.assertEqual(len(rows), added["histories_by_case"][case])
+            self.assertEqual(sum(len(h["tasks"]) for h in rows), count)
+
+    def test_verified_shared_checkpoints_and_restarts(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        prior = json.loads((root / "marhl-27-assignments-20261218.json").read_bytes())
+        checked = json.loads((root / "marhl-shared-18-20261218.json").read_bytes())
+        restart = json.loads((root / "marhl-two-restarts-20261218.json").read_bytes())
+        rows = checked["rows"]
+        self.assertFalse(checked["case_scoring_performed"] or checked["whole_model_pass_claimed"])
+        self.assertEqual(len(rows), checked["total"])
+        self.assertEqual(checked["complete"], sum(r["complete"] for r in rows.values()))
+        self.assertEqual(checked["checkpointed"], sum(r["status"] == "checkpointed" for r in rows.values()))
+        self.assertEqual(checked["prior"], sum(r["prior_samples"] for r in rows.values()))
+        self.assertEqual(checked["current"], sum(r["saved_samples"] for r in rows.values()))
+        for i, row in rows.items():
+            self.assertEqual(row["job"], prior["runs"][str(row["run"])]["job_ids"][i])
+            self.assertGreater(row["saved_samples"], row["prior_samples"])
+        self.assertEqual(restart["original_selection"], prior["new_selection"])
+        self.assertEqual(set(restart["parents"]), set(restart["job_ids"]))
+        self.assertEqual(set(restart["parents"]), {i for i, row in rows.items()
+                         if not row["complete"] and row["run"] == restart["parent_run"]})
+        self.assertEqual(restart["previous_samples"], sum(p["samples"] for p in restart["parents"].values()))
+        self.assertEqual(restart["previous_samples"] + restart["remaining_samples"], restart["required_samples"])
+        for i, parent in restart["parents"].items():
+            self.assertEqual(rows[i]["saved_samples"], parent["samples"])
+            for field in ("job", "archive", "checkpoint_sha256"):
+                self.assertEqual(rows[i][field], parent[field])
+            self.assertEqual(rows[i]["sha256"], parent["checksum"])
+            self.assertEqual(rows[i]["precision"], parent["request"])
+
     def test_four_restarts_preserve_each_saved_observation(self):
         root = Path(__file__).resolve().parents[1] / "docs/evidence"
         old = json.loads((root / "marhl-46-20261218.json").read_bytes())

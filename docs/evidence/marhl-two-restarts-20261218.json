@@ -1,0 +1,44 @@
+{
+  "run": 50376143059,
+  "source": "b1d75528fc4eb5b8a1fee2e6c57ea4323d8a8be5",
+  "gate": 155415492153,
+  "linux_tests": 365,
+  "gate_log_sha256": "bf1fb96318e2f591e7aedfd9f4d19390fefaea3c043b69fe5c39a3c62b33c28e",
+  "parent_run": 50327157625,
+  "parents": {
+    "1374": {
+      "job": 155248274714,
+      "archive": 17260803284,
+      "checksum": "sha256:a9bb6f0830de07e7775393ba6f00c1a0d13764584a69b02147142dc5144e883b",
+      "request": "mpmath128",
+      "history": "e1800c5fa0cc6b3957b47d0f2189682e12530dafa6811e3808ddb56060f7c24b",
+      "checkpoint_sha256": "56acabb85c8cc2d721a9b179001c6489ca420684f0225e19ac3caa4cb1f78d3c",
+      "samples": 198118,
+      "required": 221001,
+      "remaining": 22883
+    },
+    "1515": {
+      "job": 155248274969,
+      "archive": 17260848931,
+      "checksum": "sha256:ab349825fe7a402de6edf56485100e8d3d90aa18748af6943bb59b2a98cec4e7",
+      "request": "mpmath192",
+      "history": "fd7d00c95b8112f1e1fcc0d1fdaa6fb9998473676aec7b3897a594ada32f2175",
+      "checkpoint_sha256": "d24e995f7e510ff8965ef24289a003720a04f7dbd5c4122db50587553a62c01f",
+      "samples": 130070,
+      "required": 181001,
+      "remaining": 50931
+    }
+  },
+  "job_ids": {
+    "1374": 155418177786,
+    "1515": 155418177834
+  },
+  "original_selection": "7492b3f705183dca56634f6112b11819ca678d2ad34d671a0c48d8d405d5aa5a",
+  "new_selection": "702e47460ddbcd07f9a598a71e203e7f465fc1ccbd3e94216f54fac19c775f55",
+  "previous_samples": 328188,
+  "required_samples": 402002,
+  "remaining_samples": 73814,
+  "unchanged": 1518,
+  "scientific_results_included": false,
+  "model_pass_claimed": false
+}

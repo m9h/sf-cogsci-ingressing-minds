@@ -130,9 +130,32 @@ The [27 job assignments](evidence/marhl-27-assignments-20261218.json) include
 the four restarts above. The other 23 calculations are shared by five cases
 that all begin by raising CaM. We scheduled each calculation once. Seventeen
 can resume from checkpoints and [six start from the beginning](https://github.com/m9h/GRN_ODE/actions/runs/50327157625).
-This leaves 213 trajectories with no output or assignment and 264 more
-partial trajectories outside these jobs. The count of 1,020 includes only
-the first four verified restarts from this batch.
+The [first 18 shared outputs](evidence/marhl-shared-18-20261218.json)
+contain four complete trajectories and fourteen checkpoints. The workers
+preserved 579,060 earlier samples and added 1,401,998. GitHub displays a
+failure when a calculation reaches the time limit, even when the saved
+state can be resumed. We check the archive before deciding what to count.
+
+The [next two restarts](https://github.com/m9h/GRN_ODE/actions/runs/50376143059)
+use the [saved states for tasks 1374 and 1515](evidence/marhl-two-restarts-20261218.json).
+Together they require another 73,814 samples. The full case audit at the
+top of this page includes the four Pr restarts. The shared outputs will
+enter the count after the next audit.
+
+#### Which histories can we finish without resuming a checkpoint?
+
+Across the seven remaining cases, 37 histories have 52 verified trajectories
+between them. The other 96 had no archived output. We [requested these 96
+calculations](https://github.com/m9h/GRN_ODE/actions/runs/50375817838) in
+one batch, limited to eight concurrent workers. The [assignment list](evidence/marhl-96-assignments-20261218.json)
+maps each history to its case and each request to a unique job.
+
+The [18 December inventory](evidence/marhl-unassigned-20261218.json)
+lists 381 requests outside these batches. Each row gives the task number,
+source type, GitHub run and saved sample count. At submission, 117 had no
+archived output. The [checkpoint audit](evidence/marhl-unassigned-check-20261218.json)
+verified 26,581,044 saved samples across the other 264. Those partial
+trajectories still need to reach their original endpoints.
 
 #### The first three cases with all controls
 
@@ -236,9 +259,12 @@ units. All 123 open cases still need that longer calculation.
 
 On 18 December we rechecked the [latest archive for partition 362](evidence/rohwer-continuations-20261216.json).
 It holds 45 of 84 trajectories. Ten histories have all four runs, two have
-partial results and nine have yet to start. The proposed next run puts the
-long control first among the eleven unfinished histories. This check added
-no new trajectories.
+partial results and nine have yet to start. The [second continuation](https://github.com/m9h/GRN_ODE/actions/runs/50373805646)
+[restored all 45 trajectories](evidence/rohwer-untreated-restart-20261218.json)
+and puts the long control first among the eleven unfinished histories.
+The [replay instructions](https://github.com/m9h/GRN_ODE/tree/2654c3c8afd1e8a5e76ca1650a9729a5b71c78e5/python/results/rohwer-untreated-20261218)
+explain how to verify both earlier archives. The counts above exclude new
+calculations until their numerical checks pass.
 
 The [coverage script](../scripts/rohwer_progress.py) checks the previous index,
 the six archived jobs and their audited comparisons. It counts each history
