@@ -1,0 +1,1519 @@
+{
+  "agreeing_histories": 151,
+  "audit_sha256": "30b268c6aa1febd02fd89ab70e1a39ef6ffcca4492bbd64a023ddb22417d2ba8",
+  "cases": {
+    "CaER__down--CaM__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaER__up--CaM__down": {
+      "checkpointed": 33,
+      "pending": 30,
+      "required": 144,
+      "verified": 81
+    },
+    "CaM__down--CaER__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaM__down--CaPr__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaM__down--Pr__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaM__down--Pr__up": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaM__up--CaPr__down": {
+      "checkpointed": 57,
+      "pending": 32,
+      "required": 176,
+      "verified": 87
+    },
+    "CaM__up--CaPr__up": {
+      "checkpointed": 61,
+      "pending": 34,
+      "required": 176,
+      "verified": 81
+    },
+    "CaM__up--Ca_cyt__down": {
+      "checkpointed": 60,
+      "pending": 34,
+      "required": 176,
+      "verified": 82
+    },
+    "CaM__up--Pr__down": {
+      "checkpointed": 55,
+      "pending": 38,
+      "required": 176,
+      "verified": 83
+    },
+    "CaM__up--Pr__up": {
+      "checkpointed": 53,
+      "pending": 40,
+      "required": 176,
+      "verified": 83
+    },
+    "Ca_cyt__up--CaM__down": {
+      "checkpointed": 30,
+      "pending": 35,
+      "required": 144,
+      "verified": 79
+    }
+  },
+  "checked_at": "2026-12-18T19:34:42.438722+00:00",
+  "checked_comparisons": 906,
+  "collection_sha256": "d57ccc8a43a20c48131d2779db6aff8cfc56ba8fc386747e5e35f6dca479c337",
+  "different_integrator_family_claimed": false,
+  "historical_discrepancies": 0,
+  "histories_by_number_of_cases": {
+    "1": 352,
+    "2": 3,
+    "3": 1,
+    "4": 11,
+    "5": 11,
+    "12": 1
+  },
+  "model_id": "BIOMD0000000039",
+  "passing_cases": [
+    "CaER__down--CaM__down",
+    "CaM__down--CaER__down",
+    "CaM__down--CaPr__down",
+    "CaM__down--Pr__down",
+    "CaM__down--Pr__up"
+  ],
+  "passing_details": {
+    "CaER__down--CaM__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "d4c4c7d294e126fb9618bbd21eca3ad68af4bb1eeb88251d8d2c6d97ea572561",
+          "breaker_sham": "52c4262d15793b942c2161f29cd82d6a4d4ffc61ec63e4175ff79f1e28ef3f8d",
+          "history_breaker_cue": "9f47ac9f8f3294586689def0dce2887a452d64e27820d5b3687bcce139b34aeb",
+          "history_breaker_sham": "8a12dc69bf541e09c79db10c76f21045a7ba177b4979ec7332f0c3c10d2feee7",
+          "history_cue": "1e8ff99e183584a685e576144efbb72eb2cc85998c9c59b0d60a74667a2c4d69",
+          "history_sham": "d95764e717b96e91701dbe15a1fe0488ce69609620cbeabc766a182586a28d88",
+          "none_cue": "64563f725f00aa44caef169e1c6b4af68c2e7857eb0903b490886f9554d1aa90",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "CaM__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "CaM__down"
+        ]
+      }
+    },
+    "CaM__down--CaER__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "10f4704bc934f3732fd3fb127e2a80059f3b392098bc50c35a8fad001626088d",
+          "breaker_sham": "56ec46e620758dbc83021d86e932f181b8892348b86290c48c1d66b0e6c2e6c9",
+          "history_breaker_cue": "3634a20f17efa7239a137a58976154cb76beb478fd997567cce39f00a3d99e79",
+          "history_breaker_sham": "7d2039d3a6b3d866c17da6a0bb5983af3390510e8b0cfaf459560a1287fca3fb",
+          "history_cue": "7375c7a5697c9917599ebed70da0e1395be392b94ec430dc07772e207552055f",
+          "history_sham": "cbf5cc21c3b109b58109937ca62273a8c7d5e4d0e0f8b0fe2b23c88765c0671c",
+          "none_cue": "b401ee515e772de44828ddcd3e01902ceffca9d3007638cf554361a4432a290d",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "CaER__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [
+          "Ca_cyt"
+        ],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "CaER__down"
+        ],
+        "second": [
+          "CaER__down",
+          "CaER__down"
+        ],
+        "third__CaPr__down": [
+          "CaER__down",
+          "CaER__down",
+          "CaPr__down"
+        ],
+        "third__CaPr__up": [
+          "CaER__down",
+          "CaER__down",
+          "CaPr__up"
+        ],
+        "third__Pr__down": [
+          "CaER__down",
+          "CaER__down",
+          "Pr__down"
+        ],
+        "third__Pr__up": [
+          "CaER__down",
+          "CaER__down",
+          "Pr__up"
+        ]
+      }
+    },
+    "CaM__down--CaPr__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "3f2c20a5eb21529e8b1cb6a8149e1a451d27067569e224924da8f0727cede54f",
+          "breaker_sham": "362e5c9b04ca2e5934c58c50c05530f0a59d35b7ed408033eedc0d8f5df293e8",
+          "history_breaker_cue": "d4dd87660697325658abab82c7e7cbb715474918eb9dda15ac2403f4c36a16bc",
+          "history_breaker_sham": "7358a6440399d56fe0eaa6ab695cacb00d8ffdd12192bf970b786b15fae93312",
+          "history_cue": "7375c7a5697c9917599ebed70da0e1395be392b94ec430dc07772e207552055f",
+          "history_sham": "cbf5cc21c3b109b58109937ca62273a8c7d5e4d0e0f8b0fe2b23c88765c0671c",
+          "none_cue": "b401ee515e772de44828ddcd3e01902ceffca9d3007638cf554361a4432a290d",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "CaPr__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [
+          "Ca_cyt"
+        ],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "CaPr__down"
+        ],
+        "second": [
+          "CaPr__down",
+          "CaPr__down"
+        ],
+        "third__CaER__down": [
+          "CaPr__down",
+          "CaPr__down",
+          "CaER__down"
+        ],
+        "third__CaER__up": [
+          "CaPr__down",
+          "CaPr__down",
+          "CaER__up"
+        ],
+        "third__Pr__down": [
+          "CaPr__down",
+          "CaPr__down",
+          "Pr__down"
+        ],
+        "third__Pr__up": [
+          "CaPr__down",
+          "CaPr__down",
+          "Pr__up"
+        ]
+      }
+    },
+    "CaM__down--Pr__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "bd447090a4a91a066b290fd6af6fd186c20ced254fb882e40458da3b72bb671e",
+          "breaker_sham": "255c63a24abab889793686a9aec10510a858fcff0517e8923546e316325d0694",
+          "history_breaker_cue": "ad0e16b1ac2dca0dad06ac59b7d04fa142eb3ad8c35d082315ab6e3b617221cd",
+          "history_breaker_sham": "2e48cb4ba5c612beae809fd324a956787446f2a8c4d04df37c1274e388578aa6",
+          "history_cue": "7375c7a5697c9917599ebed70da0e1395be392b94ec430dc07772e207552055f",
+          "history_sham": "cbf5cc21c3b109b58109937ca62273a8c7d5e4d0e0f8b0fe2b23c88765c0671c",
+          "none_cue": "b401ee515e772de44828ddcd3e01902ceffca9d3007638cf554361a4432a290d",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "Pr__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 3.288615596600745e-05,
+                "resolved_direction": -1,
+                "value": -0.17623269528553623
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.4426006618735994e-05,
+                  "resolved_direction": -1,
+                  "value": -0.4766499955780738
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 1.0570131234063462e-05,
+                  "resolved_direction": -1,
+                  "value": -0.49660743549464514
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.0581801877679111,
+              "half_restoration_resolution": 2.8941146909403455e-05,
+              "history_effect_with_breaker": {
+                "resolution": 2.4996137852799457e-05,
+                "resolved_direction": -1,
+                "value": -0.019957439916571347
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.010949563104263987,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.5069872499502371,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 3.288615596600745e-05,
+                "resolved_direction": -1,
+                "value": -0.17623269528553623
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.4426006618735994e-05,
+                  "resolved_direction": -1,
+                  "value": -0.4766499955780738
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 1.0570131234063462e-05,
+                  "resolved_direction": -1,
+                  "value": -0.49660743549464514
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.0581801877679111,
+              "half_restoration_resolution": 2.8941146909403455e-05,
+              "history_effect_with_breaker": {
+                "resolution": 2.4996137852799457e-05,
+                "resolved_direction": -1,
+                "value": -0.019957439916571347
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.010949563104263987,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.5069872499502371,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 3.288615596600745e-05,
+                "resolved_direction": -1,
+                "value": -0.17623269528553623
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.4426006618735994e-05,
+                  "resolved_direction": -1,
+                  "value": -0.4766499955780738
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 1.0570131234063462e-05,
+                  "resolved_direction": -1,
+                  "value": -0.49660743549464514
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.0581801877679111,
+              "half_restoration_resolution": 2.8941146909403455e-05,
+              "history_effect_with_breaker": {
+                "resolution": 2.4996137852799457e-05,
+                "resolved_direction": -1,
+                "value": -0.019957439916571347
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.010949563104263987,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.5069872499502371,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 3.288615596600745e-05,
+                "resolved_direction": -1,
+                "value": -0.17623269528553623
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.4426006618735994e-05,
+                  "resolved_direction": -1,
+                  "value": -0.4766499955780738
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 1.0570131234063462e-05,
+                  "resolved_direction": -1,
+                  "value": -0.49660743549464514
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.0581801877679111,
+              "half_restoration_resolution": 2.8941146909403455e-05,
+              "history_effect_with_breaker": {
+                "resolution": 2.4996137852799457e-05,
+                "resolved_direction": -1,
+                "value": -0.019957439916571347
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.010949563104263987,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.5069872499502371,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "Pr__down"
+        ]
+      }
+    },
+    "CaM__down--Pr__up": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "10718a4e2ae2a9935a116d53de48a435ad8088c43c576640a266ae905c894aa2",
+          "breaker_sham": "b2e8bf3262f58d7cb8c475ab24997f93c40d5e660ce3de2f9c6f76e2ef25a3db",
+          "history_breaker_cue": "d6c805697213146ec3983838be59dd7630a18053521c5f50cfa6c6c822a5f60c",
+          "history_breaker_sham": "29884ce979469e6b375bbd6135b55817f2a36c36a4e36147cecb77c073bb07c8",
+          "history_cue": "7375c7a5697c9917599ebed70da0e1395be392b94ec430dc07772e207552055f",
+          "history_sham": "cbf5cc21c3b109b58109937ca62273a8c7d5e4d0e0f8b0fe2b23c88765c0671c",
+          "none_cue": "b401ee515e772de44828ddcd3e01902ceffca9d3007638cf554361a4432a290d",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "Pr__up"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [
+          "Ca_cyt"
+        ],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.422134611758026e-06,
+                "resolved_direction": -1,
+                "value": -0.15626603487541507
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.943693897673525e-07,
+                  "resolved_direction": -1,
+                  "value": -9.18720656346416e-06
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 2.377471087826774e-07,
+                  "resolved_direction": 0,
+                  "value": 3.328698634503906e-08
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07812840719093264,
+              "half_restoration_resolution": 4.477125555154028e-06,
+              "history_effect_with_breaker": {
+                "resolution": 5.321164985500299e-07,
+                "resolved_direction": 1,
+                "value": 9.2204935498092e-06
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.0009436943630601077,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0009528990474978492,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.422134611758026e-06,
+                "resolved_direction": -1,
+                "value": -0.15626603487541507
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.943693897673525e-07,
+                  "resolved_direction": -1,
+                  "value": -9.18720656346416e-06
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 2.377471087826774e-07,
+                  "resolved_direction": 0,
+                  "value": 3.328698634503906e-08
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07812840719093264,
+              "half_restoration_resolution": 4.477125555154028e-06,
+              "history_effect_with_breaker": {
+                "resolution": 5.321164985500299e-07,
+                "resolved_direction": 1,
+                "value": 9.2204935498092e-06
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.0009436943630601077,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0009528990474978492,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.422134611758026e-06,
+                "resolved_direction": -1,
+                "value": -0.15626603487541507
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.943693897673525e-07,
+                  "resolved_direction": -1,
+                  "value": -9.18720656346416e-06
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 2.377471087826774e-07,
+                  "resolved_direction": 0,
+                  "value": 3.328698634503906e-08
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07812840719093264,
+              "half_restoration_resolution": 4.477125555154028e-06,
+              "history_effect_with_breaker": {
+                "resolution": 5.321164985500299e-07,
+                "resolved_direction": 1,
+                "value": 9.2204935498092e-06
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.0009436943630601077,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0009528990474978492,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.422134611758026e-06,
+                "resolved_direction": -1,
+                "value": -0.15626603487541507
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.943693897673525e-07,
+                  "resolved_direction": -1,
+                  "value": -9.18720656346416e-06
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 2.377471087826774e-07,
+                  "resolved_direction": 0,
+                  "value": 3.328698634503906e-08
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07812840719093264,
+              "half_restoration_resolution": 4.477125555154028e-06,
+              "history_effect_with_breaker": {
+                "resolution": 5.321164985500299e-07,
+                "resolved_direction": 1,
+                "value": 9.2204935498092e-06
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.0009436943630601077,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0009528990474978492,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "Pr__up"
+        ],
+        "second": [
+          "Pr__up",
+          "Pr__up"
+        ],
+        "third__CaER__down": [
+          "Pr__up",
+          "Pr__up",
+          "CaER__down"
+        ],
+        "third__CaER__up": [
+          "Pr__up",
+          "Pr__up",
+          "CaER__up"
+        ],
+        "third__CaPr__down": [
+          "Pr__up",
+          "Pr__up",
+          "CaPr__down"
+        ],
+        "third__CaPr__up": [
+          "Pr__up",
+          "Pr__up",
+          "CaPr__up"
+        ]
+      }
+    }
+  },
+  "raw_arrays_reintegrated": false,
+  "selected_cases_passed": 5,
+  "trial_context": {
+    "cases": {},
+    "inventory_sha256": "a17f4c58c46e11aa890521874dd2dfb821f40dfacc3446bf0ba695e20afeaa42"
+  },
+  "unique_tasks": {
+    "checkpointed": 281,
+    "pending": 219,
+    "required": 1520,
+    "verified": 1020
+  },
+  "untreated_control": {
+    "checkpointed": 0,
+    "pending": 0,
+    "required": 4,
+    "verified": 4
+  },
+  "update": {
+    "new_outputs": {
+      "1435": {
+        "archive": 17244755105,
+        "archive_sha256": "sha256:65d94ccf103b79a469314a75b415503f61090b3648b7f4f45729b456ae2caa41",
+        "branch": "e763fe14a64d7d717c58b128310eb891982bec117b79e07f417129d516bdf643",
+        "checkpoint_sha256": "e1b8f3fe45bd314e96daf616c1da4f3998b68de0308430d8a7cb77c147f0479b",
+        "job": 155248611595,
+        "label": "mpmath192",
+        "prefix": 189580,
+        "previous_job": 154081463743,
+        "run": 50326940887,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "379": {
+        "archive": 17248883708,
+        "archive_sha256": "sha256:e6803ed391fe067f684600acfb6ea78f03a5c52ac9276dfae4a24ff1e63aed06",
+        "branch": "33a4cf194046c3c45f4b623f0cf0314756df2500e50ff500cbaa91140fdf1613",
+        "checkpoint_sha256": "0d3b7507ad97d66d9139027639f6b2ad75e306e9680fe928a7bd45a2225cec83",
+        "job": 155248611623,
+        "label": "mpmath192",
+        "prefix": 198667,
+        "previous_job": 154081459140,
+        "run": 50326940887,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "919": {
+        "archive": 17242140454,
+        "archive_sha256": "sha256:6f3bc44629b9fefa094bed34e1e3015ebd88c018f19ab34c176043950b737d81",
+        "branch": "941c1fc677cd4dad59d4be00ec585cd37badf1348b1ca950fd02af1bb9d2b23b",
+        "checkpoint_sha256": "90af90412e72f1e533fb77ea7b520d54a3dea9129d1b7cf8e67e6d5a648ed2ca",
+        "job": 155248611667,
+        "label": "mpmath192",
+        "prefix": 190870,
+        "previous_job": 154081461453,
+        "run": 50326940887,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "991": {
+        "archive": 17248629489,
+        "archive_sha256": "sha256:92e5e506fe47ce367c82c59b2cd74fbf2af6251d8a203b494deb6f6b73bbf029",
+        "branch": "9d78d165d351f12a791d6ba38c4dee0a4f941a56da33df4f47615d322c5e7b23",
+        "checkpoint_sha256": "a2754ba0e6c6342d372fbd2e4dacac14e2ebacc69adbc9a926cf50e6d74b0fd2",
+        "job": 155248611538,
+        "label": "mpmath192",
+        "prefix": 193383,
+        "previous_job": 154081461602,
+        "run": 50326940887,
+        "samples": 221001,
+        "status": "completed"
+      }
+    },
+    "outcomes": {
+      "completed": 4
+    },
+    "preserved_arrays": 1016,
+    "preserved_samples": 772500,
+    "previous_collection": "3704c16588443705ffe5b684630c551d255c51574abb770117f61a6b535e4cab"
+  }
+}

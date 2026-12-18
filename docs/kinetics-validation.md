@@ -82,12 +82,12 @@ histories. Each history requires two Taylor implementations at two precisions.
 All 156 additional pairwise comparisons passed. Three of the twelve selected
 cases have passed so far.
 
-The [two pending cases](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
+The [two cases still open at that point](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
 show why reporting a percentage of completed trajectories can be misleading.
 In one case, an unavailable sham belongs to an alternative path through the
 protocol. In the other, unavailable controls prevent the calculation of two
 third-trial scores on the actual path. We keep both cases open under the same
-rule.
+rule. The four restarts below supplied those missing controls.
 
 To reproduce the comparison, use the archived full audits from 17 and 18
 December, each with its collection of payloads. The [inventory](https://github.com/m9h/GRN_ODE/blob/63b97601c2c4b1deb031da277f770481651b8479/python/results/catalog-breaking-marhl-full-controls-20261118/inventory.json)
@@ -98,6 +98,31 @@ run the [checker](../scripts/check_marhl_batch.py) and compare its output.
 python3 -B scripts/check_marhl_batch.py "$PREVIOUS_AUDIT" "$CURRENT_AUDIT" \
   docs/evidence/marhl-direct-20261217.json "$INVENTORY" > /tmp/marhl-replay.json
 cmp /tmp/marhl-replay.json docs/evidence/marhl-46-20261218.json
+```
+
+## Checking the four restarts
+
+The [four completed jobs](https://github.com/m9h/GRN_ODE/actions/runs/50326940887)
+preserved all 772,500 previously saved samples byte for byte and supplied
+111,504 more. Each sample records five variables. Each completed trajectory
+finished a different history, adding 24 pairwise comparisons. All passed.
+The [new audit](evidence/marhl-four-20261218.json) covers all 1,520 task
+assignments and preserves the earlier 1,016 complete trajectories.
+
+The [two Pr interventions](outputs.md#does-the-calcium-response-reset) now
+pass both searches. Lowering Pr ended the search at the first trial.
+Raising Pr led to a second trial and four alternatives for the third.
+The search path follows the original reversal rule. The comparison with
+sham controls answers a separate question about prior stimulation.
+
+Use the same inventory as above. Set `PREVIOUS_AUDIT` to the full audit
+with 1,016 verified trajectories and `CURRENT_AUDIT` to the one with 1,020.
+The JSON summaries alone do not contain the archived arrays.
+
+```sh
+python3 -B scripts/check_marhl_batch.py "$PREVIOUS_AUDIT" "$CURRENT_AUDIT" \
+  docs/evidence/marhl-46-20261218.json "$INVENTORY" > /tmp/marhl-four.json
+cmp /tmp/marhl-four.json docs/evidence/marhl-four-20261218.json
 ```
 
 ## Where Ciliberto trajectories disagree

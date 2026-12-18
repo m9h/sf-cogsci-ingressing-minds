@@ -76,7 +76,7 @@ still need computation.
 |---|---|---|
 | Ciliberto | [All 256 control reports](evidence/ciliberto-256-union-20261216.json) cover 27,436 later trajectories. The [74-case replay](kinetics-validation.md#the-74-ciliberto-cases-after-all-controls-arrived) finds 72 passing cases. | Four histories in two cases exceed tolerance. Both searches agree on the trial paths. |
 | François | The [four-run Radau comparison](kinetics-validation.md#where-the-françois-calculations-first-disagree) reproduced the untreated control. Both precision settings disagreed with RoadRunner on a deliberately selected history. | The original audit still has 38 open cases out of 118. |
-| Marhl | [1,016 of 1,520 trajectories](evidence/marhl-46-20261218.json) are verified. All 882 comparisons across 147 complete histories passed. Three cases passed, including [this calcium example](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention). | Nine of twelve selected cases remain open. Of the 504 trajectories still needed at this audit, 285 had checkpoints and 219 had no saved samples. |
+| Marhl | [1,020 of 1,520 trajectories](evidence/marhl-four-20261218.json) are verified. All 906 comparisons across 151 complete histories passed. Five cases passed, including [two opposite interventions](#does-the-calcium-response-reset). | Seven of twelve selected cases remain open. Of the 500 trajectories still needed at this audit, 281 had checkpoints and 219 had no verified samples. |
 | Rohwer | [Six continuations](evidence/rohwer-continuations-20261216.json) added 99 trajectories and 26 final outcomes to the [previous count](evidence/rohwer-combined-coverage-20261212.json). This gives 16,402 trajectories and 3,772 final outcomes. | 7,902 histories lack a final outcome. The shared sham passed. The longer untreated control remains missing for all 123 cases. |
 | Fuss | [116 audited jobs](evidence/fuss-full-20261216.json) bring coverage to 3,549 of 5,236 trajectories. [All 3,635 pairs agree](kinetics-validation.md#what-the-fuss-comparisons-establish). The [first trial](kinetics-validation.md#why-equal-measurements-can-send-the-search-down-different-paths) shows how a ratio at zero changes the next decision. | Independent solvers cover 467 of 1,309 histories. Two requests timed out and 1,685 are unscheduled. All 18 cases remain open. |
 
@@ -85,34 +85,56 @@ exclude queued jobs and outputs that arrived later. The [first three runs](evide
 and [two additional submissions](evidence/additional-submissions-20261212.json)
 have separate records.
 
+### Does the calcium response reset?
+
+Lower CaM in the [Marhl model](kinetics-validation.md#two-ways-to-measure-the-effect-of-an-intervention),
+then try either lowering or raising Pr. Which intervention removes more of
+the effect of prior stimulation on cytosolic calcium?
+
+| First trial | Mean before cue → during cue | Meets the original reversal threshold? | Effect of prior stimulation after subtracting shams |
+|---|---:|---|---:|
+| Lower Pr | 0.506987 → 0.010950 | Yes | −0.019957 |
+| Raise Pr | 0.000953 → 0.000944 | No | +0.00000922 |
+
+The original rule asks whether calcium falls to two thirds of its earlier
+level or lower. Only lowering Pr meets that threshold. The last column asks
+how much earlier stimulation still changes the response to the cue. For
+each group we subtract the sham response, then compare groups with and
+without earlier stimulation. Before intervening on Pr, the difference was
++0.156275. Raising Pr brings it closest to zero. Lowering Pr reverses its sign.
+
+All four numerical settings reproduce these [first-trial scores](evidence/marhl-four-20261218.json).
+Both residuals exceed the estimated numerical resolution. Which measure
+would you use to define forgetting? What would you need to see in a living cell?
+
 ### Why a complete trajectory can leave a case open
 
 **18 December UTC.** Lowering CaM and then lowering or raising Pr in the
 Marhl calcium model produces two different paths through the experiment.
-The [new audit](evidence/marhl-46-20261218.json) distinguishes a control
+The [earlier audit](evidence/marhl-46-20261218.json) distinguishes a control
 needed for coverage from a control needed for the next decision.
 
-| Intervention after lowering CaM | Verified trajectories | What keeps the case open? |
+| Intervention after lowering CaM | Before restart | What was missing? |
 |---|---:|---|
-| Lower Pr | 143 / 144 | Both searches finished after trial one. We still need a sham for a possible third trial that raises CaPr. |
-| Raise Pr | 141 / 144 | Both searches reached trial three. The CaER increase lacks a sham. The CaPr decrease lacks both the cue and its matched sham after prior stimulation and intervention. |
+| Lower Pr | 143 / 144 | Both searches finished after trial one. A sham was missing for a possible third trial that raises CaPr. |
+| Raise Pr | 141 / 144 | Both searches reached trial three. The CaER increase lacked a sham. The CaPr decrease lacked both the cue and its matched sham after prior stimulation and intervention. |
 
-The [four interrupted trajectories](https://github.com/m9h/GRN_ODE/actions/runs/50326940887)
-have saved states. We count a result only after checking the full trajectory.
-The [reproduction instructions](kinetics-validation.md#checking-the-next-46-outputs)
-explain how we compared the saved samples.
+The [four restarts](https://github.com/m9h/GRN_ODE/actions/runs/50326940887)
+completed both cases. Each now has 144 verified trajectories. Both search
+settings followed the original choices in each case. See the
+[reproduction instructions](kinetics-validation.md#checking-the-four-restarts).
 
-#### Work scheduled after this audit
+#### Other calculations in this batch
 
 The [27 job assignments](evidence/marhl-27-assignments-20261218.json) include
 the four restarts above. The other 23 calculations are shared by five cases
 that all begin by raising CaM. We scheduled each calculation once. Seventeen
 can resume from checkpoints and [six start from the beginning](https://github.com/m9h/GRN_ODE/actions/runs/50327157625).
 This leaves 213 trajectories with no output or assignment and 264 more
-partial trajectories outside these jobs. None of the new jobs contributes
-to the 1,016 verified trajectories reported above.
+partial trajectories outside these jobs. The count of 1,020 includes only
+the first four verified restarts from this batch.
 
-#### Three cases with all controls
+#### The first three cases with all controls
 
 For Marhl, the [archive audit](evidence/marhl-archives-20261216.json)
 preserved all 860 prior trajectories and verified another 112. The
@@ -165,13 +187,13 @@ in addition to the backlog of interrupted runs.
 
 #### Why the twelve case totals overlap
 
-The [case breakdown](evidence/marhl-46-20261218.json) counts
+The [case breakdown](evidence/marhl-four-20261218.json) counts
 379 distinct histories plus a separate untreated control. Of the 379,
 352 belong to just one case and 27 are shared. One appears in all twelve.
 Each history requires four trajectories. Adding the individual case totals
 would count the shared work more than once.
 
-The [coverage checker](../scripts/marhl_coverage.py) verifies all 882
+The [coverage checker](../scripts/marhl_coverage.py) verifies all 906
 comparisons against the retained report and trajectory hashes. The four
 runs per history use two implementations at two precisions. Both use
 Taylor methods. To regenerate the breakdown from the saved audit directory,
@@ -212,6 +234,12 @@ control was ninth in a different job that reached only five histories.
 We cannot extend the sham by assuming what happens during the last 800 time
 units. All 123 open cases still need that longer calculation.
 
+On 18 December we rechecked the [latest archive for partition 362](evidence/rohwer-continuations-20261216.json).
+It holds 45 of 84 trajectories. Ten histories have all four runs, two have
+partial results and nine have yet to start. The proposed next run puts the
+long control first among the eleven unfinished histories. This check added
+no new trajectories.
+
 The [coverage script](../scripts/rohwer_progress.py) checks the previous index,
 the six archived jobs and their audited comparisons. It counts each history
 once even when every case uses it. To reproduce the update from the saved
@@ -237,7 +265,7 @@ The other is an untreated sham through time 1,410 in partition 129.
 We keep them separate because their requested endpoints differ.
 
 We [submitted partition 362](https://github.com/m9h/GRN_ODE/actions/runs/48952353894)
-after verifying its 27 saved trajectories. That partition needs 57 further
+after verifying its 27 saved trajectories. At submission it needed 57 further
 solver runs. The [updated inventory](https://github.com/m9h/GRN_ODE/tree/15615d568702e2ef34a4fa05c63e0fd1ca5d5bda/python/results/catalog-breaking-rohwer-terminal-parents-20261212)
 now covers all 279 original jobs that were pending at the first review.
 Two finished all their histories and 277 have work left, including partition 129.

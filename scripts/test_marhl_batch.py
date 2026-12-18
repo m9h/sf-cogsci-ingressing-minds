@@ -8,6 +8,53 @@ from check_marhl_batch import verify_prefix
 
 
 class MarhlBatchTest(unittest.TestCase):
+    def test_four_restarts_preserve_each_saved_observation(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        old = json.loads((root / "marhl-46-20261218.json").read_bytes())
+        new = json.loads((root / "marhl-four-20261218.json").read_bytes())
+        assignments = json.loads((root / "marhl-27-assignments-20261218.json").read_bytes())
+        jobs = assignments["runs"]["50326940887"]["job_ids"]
+        update = new["update"]
+        self.assertEqual(update["previous_collection"], old["collection_sha256"])
+        self.assertEqual(update["preserved_arrays"], old["unique_tasks"]["verified"])
+        self.assertEqual(set(jobs), set(update["new_outputs"]))
+        self.assertEqual(update["outcomes"], {"completed": 4})
+        for index, row in update["new_outputs"].items():
+            prior = old["update"]["new_outputs"][index]
+            self.assertEqual(row["job"], jobs[index])
+            self.assertEqual(row["previous_job"], prior["job"])
+            self.assertEqual(row["prefix"], prior["samples"])
+            self.assertEqual(row["samples"], 221001)
+            for key in ("branch", "label"):
+                self.assertEqual(row[key], prior[key])
+        self.assertEqual(new["agreeing_histories"], old["agreeing_histories"] + 4)
+        self.assertEqual(new["checked_comparisons"], old["checked_comparisons"] + 24)
+        self.assertEqual(set(new["passing_cases"]),
+                         set(old["passing_cases"]) | set(old["trial_context"]["cases"]))
+        for name, details in old["passing_details"].items():
+            self.assertEqual(new["passing_details"][name], details)
+
+    def test_opposite_pr_interventions(self):
+        root = Path(__file__).resolve().parents[1] / "docs/evidence"
+        new = json.loads((root / "marhl-four-20261218.json").read_bytes())
+        for direction, path_length, effect in (("down", 1, -0.01995744), ("up", 6, 0.00000922)):
+            name = "CaM__down--Pr__" + direction
+            case = new["passing_details"][name]
+            self.assertEqual(new["cases"][name]["verified"], 144)
+            self.assertTrue(case["primary_matches_original"] and case["refined_matches_original"])
+            self.assertEqual(len(case["trial_path"]), path_length)
+            scores = case["first_trial"]["scores"]
+            self.assertEqual(set(scores), {"taylor128", "taylor192", "mpmath128", "mpmath192"})
+            for results in scores.values():
+                calcium = results["Ca_cyt"]
+                raw = calcium["matlab"]
+                self.assertEqual(raw["cue_mean"] <= 2 * raw["pre_mean"] / 3, direction == "down")
+                self.assertAlmostEqual(calcium["history_effect_without_breaker"]["value"], 0.15627526)
+                residual = calcium["history_effect_with_breaker"]
+                self.assertAlmostEqual(residual["value"], effect, places=8)
+                self.assertGreater(abs(residual["value"]), residual["resolution"])
+                self.assertEqual(calcium["category"], "history_effect_reduced_by_half")
+
     def test_followup_excludes_existing_results(self):
         root = Path(__file__).resolve().parents[1] / "docs/evidence"
         data = json.loads((root / "marhl-46-20261218.json").read_bytes())
