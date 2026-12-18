@@ -71,6 +71,35 @@ hash=$(python3 -c 'import json; print(json.load(open("docs/evidence/marhl-direct
 python3 -B scripts/check_marhl_restart.py /path/to/full-audit/collection "$hash"
 ```
 
+## Checking the next 46 outputs
+
+The [18 December comparison](evidence/marhl-46-20261218.json) preserves
+all 974 previously verified trajectories. Ten continuations finished and
+preserved every earlier observation across 2,002,048 sample times. Of
+[36 calculations started from scratch](https://github.com/m9h/GRN_ODE/actions/runs/49986174703),
+32 finished and four saved checkpoints. The 42 additions completed 26
+histories. Each history requires two Taylor implementations at two precisions.
+All 156 additional pairwise comparisons passed. Three of the twelve selected
+cases have passed so far.
+
+The [two pending cases](outputs.md#why-a-complete-trajectory-can-leave-a-case-open)
+show why reporting a percentage of completed trajectories can be misleading.
+In one case, an unavailable sham belongs to an alternative path through the
+protocol. In the other, unavailable controls prevent the calculation of two
+third-trial scores on the actual path. We keep both cases open under the same
+rule.
+
+To reproduce the comparison, use the archived full audits from 17 and 18
+December, each with its collection of payloads. The [inventory](https://github.com/m9h/GRN_ODE/blob/63b97601c2c4b1deb031da277f770481651b8479/python/results/catalog-breaking-marhl-full-controls-20261118/inventory.json)
+maps the possible trials to their controls. From the hub with NumPy installed,
+run the [checker](../scripts/check_marhl_batch.py) and compare its output.
+
+```sh
+python3 -B scripts/check_marhl_batch.py "$PREVIOUS_AUDIT" "$CURRENT_AUDIT" \
+  docs/evidence/marhl-direct-20261217.json "$INVENTORY" > /tmp/marhl-replay.json
+cmp /tmp/marhl-replay.json docs/evidence/marhl-46-20261218.json
+```
+
 ## Where Ciliberto trajectories disagree
 
 **All 4,680 comparisons of window means passed. Seven comparisons of the

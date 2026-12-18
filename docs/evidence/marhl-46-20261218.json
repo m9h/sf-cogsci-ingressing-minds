@@ -1,0 +1,1581 @@
+{
+  "agreeing_histories": 147,
+  "audit_sha256": "2361858cd430830a8f9fc2cebeb2b0ac94a9045daafac7f089ca59424ff4cb96",
+  "cases": {
+    "CaER__down--CaM__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaER__up--CaM__down": {
+      "checkpointed": 33,
+      "pending": 30,
+      "required": 144,
+      "verified": 81
+    },
+    "CaM__down--CaER__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaM__down--CaPr__down": {
+      "checkpointed": 0,
+      "pending": 0,
+      "required": 144,
+      "verified": 144
+    },
+    "CaM__down--Pr__down": {
+      "checkpointed": 1,
+      "pending": 0,
+      "required": 144,
+      "verified": 143
+    },
+    "CaM__down--Pr__up": {
+      "checkpointed": 3,
+      "pending": 0,
+      "required": 144,
+      "verified": 141
+    },
+    "CaM__up--CaPr__down": {
+      "checkpointed": 57,
+      "pending": 32,
+      "required": 176,
+      "verified": 87
+    },
+    "CaM__up--CaPr__up": {
+      "checkpointed": 61,
+      "pending": 34,
+      "required": 176,
+      "verified": 81
+    },
+    "CaM__up--Ca_cyt__down": {
+      "checkpointed": 60,
+      "pending": 34,
+      "required": 176,
+      "verified": 82
+    },
+    "CaM__up--Pr__down": {
+      "checkpointed": 55,
+      "pending": 38,
+      "required": 176,
+      "verified": 83
+    },
+    "CaM__up--Pr__up": {
+      "checkpointed": 53,
+      "pending": 40,
+      "required": 176,
+      "verified": 83
+    },
+    "Ca_cyt__up--CaM__down": {
+      "checkpointed": 30,
+      "pending": 35,
+      "required": 144,
+      "verified": 79
+    }
+  },
+  "checked_at": "2026-12-18T15:32:07.565696+00:00",
+  "checked_comparisons": 882,
+  "collection_sha256": "3704c16588443705ffe5b684630c551d255c51574abb770117f61a6b535e4cab",
+  "different_integrator_family_claimed": false,
+  "historical_discrepancies": 0,
+  "histories_by_number_of_cases": {
+    "1": 352,
+    "2": 3,
+    "3": 1,
+    "4": 11,
+    "5": 11,
+    "12": 1
+  },
+  "model_id": "BIOMD0000000039",
+  "passing_cases": [
+    "CaER__down--CaM__down",
+    "CaM__down--CaER__down",
+    "CaM__down--CaPr__down"
+  ],
+  "passing_details": {
+    "CaER__down--CaM__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "d4c4c7d294e126fb9618bbd21eca3ad68af4bb1eeb88251d8d2c6d97ea572561",
+          "breaker_sham": "52c4262d15793b942c2161f29cd82d6a4d4ffc61ec63e4175ff79f1e28ef3f8d",
+          "history_breaker_cue": "9f47ac9f8f3294586689def0dce2887a452d64e27820d5b3687bcce139b34aeb",
+          "history_breaker_sham": "8a12dc69bf541e09c79db10c76f21045a7ba177b4979ec7332f0c3c10d2feee7",
+          "history_cue": "1e8ff99e183584a685e576144efbb72eb2cc85998c9c59b0d60a74667a2c4d69",
+          "history_sham": "d95764e717b96e91701dbe15a1fe0488ce69609620cbeabc766a182586a28d88",
+          "none_cue": "64563f725f00aa44caef169e1c6b4af68c2e7857eb0903b490886f9554d1aa90",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "CaM__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 7.2596226792420885e-06,
+                "resolved_direction": -1,
+                "value": -0.18799595306610564
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 1.292178168873808e-06,
+                  "resolved_direction": -1,
+                  "value": -0.032129156231524125
+                },
+                "history": {
+                  "resolution": 2.2103123042530446e-07,
+                  "resolved_direction": -1,
+                  "value": -0.000498965891358966
+                },
+                "history_breaker": {
+                  "resolution": 2.1266647940576126e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00033079100035566047
+                },
+                "none": {
+                  "resolution": 5.533746800537215e-06,
+                  "resolved_direction": -1,
+                  "value": -0.22029328418863306
+                }
+              },
+              "half_restoration_margin": 0.07809879391746859,
+              "half_restoration_resolution": 4.382233663760829e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.5048446482795693e-06,
+                "resolved_direction": 1,
+                "value": 0.03179836523116847
+              },
+              "history_effect_without_breaker": {
+                "resolution": 5.75477803096252e-06,
+                "resolved_direction": 1,
+                "value": 0.2197943182972741
+              },
+              "matlab": {
+                "break_direction": 2,
+                "cue_mean": 0.0001512664849662015,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.00048004300070524146,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "CaM__down"
+        ]
+      }
+    },
+    "CaM__down--CaER__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "10f4704bc934f3732fd3fb127e2a80059f3b392098bc50c35a8fad001626088d",
+          "breaker_sham": "56ec46e620758dbc83021d86e932f181b8892348b86290c48c1d66b0e6c2e6c9",
+          "history_breaker_cue": "3634a20f17efa7239a137a58976154cb76beb478fd997567cce39f00a3d99e79",
+          "history_breaker_sham": "7d2039d3a6b3d866c17da6a0bb5983af3390510e8b0cfaf459560a1287fca3fb",
+          "history_cue": "7375c7a5697c9917599ebed70da0e1395be392b94ec430dc07772e207552055f",
+          "history_sham": "cbf5cc21c3b109b58109937ca62273a8c7d5e4d0e0f8b0fe2b23c88765c0671c",
+          "none_cue": "b401ee515e772de44828ddcd3e01902ceffca9d3007638cf554361a4432a290d",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "CaER__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [
+          "Ca_cyt"
+        ],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 9.102072183148908e-06,
+                "resolved_direction": -1,
+                "value": -0.15442748329678177
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 8.483664088491466e-07,
+                  "resolved_direction": -1,
+                  "value": -0.0018473125117341414
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.636876610917651e-07,
+                  "resolved_direction": 1,
+                  "value": 4.5956044898969733e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07628985561229931,
+              "half_restoration_resolution": 5.15706312654491e-06,
+              "history_effect_with_breaker": {
+                "resolution": 1.2120540699409117e-06,
+                "resolved_direction": 1,
+                "value": 0.0018477720721831311
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004092421307518621,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.0038565770323925152,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "CaER__down"
+        ],
+        "second": [
+          "CaER__down",
+          "CaER__down"
+        ],
+        "third__CaPr__down": [
+          "CaER__down",
+          "CaER__down",
+          "CaPr__down"
+        ],
+        "third__CaPr__up": [
+          "CaER__down",
+          "CaER__down",
+          "CaPr__up"
+        ],
+        "third__Pr__down": [
+          "CaER__down",
+          "CaER__down",
+          "Pr__down"
+        ],
+        "third__Pr__up": [
+          "CaER__down",
+          "CaER__down",
+          "Pr__up"
+        ]
+      }
+    },
+    "CaM__down--CaPr__down": {
+      "conditional_paths_agree": true,
+      "first_trial": {
+        "branches": {
+          "breaker_cue": "3f2c20a5eb21529e8b1cb6a8149e1a451d27067569e224924da8f0727cede54f",
+          "breaker_sham": "362e5c9b04ca2e5934c58c50c05530f0a59d35b7ed408033eedc0d8f5df293e8",
+          "history_breaker_cue": "d4dd87660697325658abab82c7e7cbb715474918eb9dda15ac2403f4c36a16bc",
+          "history_breaker_sham": "7358a6440399d56fe0eaa6ab695cacb00d8ffdd12192bf970b786b15fae93312",
+          "history_cue": "7375c7a5697c9917599ebed70da0e1395be392b94ec430dc07772e207552055f",
+          "history_sham": "cbf5cc21c3b109b58109937ca62273a8c7d5e4d0e0f8b0fe2b23c88765c0671c",
+          "none_cue": "b401ee515e772de44828ddcd3e01902ceffca9d3007638cf554361a4432a290d",
+          "none_sham": "fb8e667ed7117b86f702b0948ce5168e9ecf2bc84bd91bdcbb10de0fcd020164"
+        },
+        "breakers": [
+          "CaPr__down"
+        ],
+        "controlled_classification_disagreements": [],
+        "missing_score_engines": [],
+        "passed": true,
+        "raw_reversal_disagreements": [],
+        "remaining_responses": [
+          "Ca_cyt"
+        ],
+        "responses": [
+          "Ca_cyt"
+        ],
+        "scores": {
+          "mpmath128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "mpmath192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor128": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          },
+          "taylor192": {
+            "Ca_cyt": {
+              "breaker_history_interaction": {
+                "resolution": 8.55581004787726e-06,
+                "resolved_direction": -1,
+                "value": -0.156113226649418
+              },
+              "category": "history_effect_reduced_by_half",
+              "cue_effects": {
+                "breaker": {
+                  "resolution": 2.9719575108565825e-07,
+                  "resolved_direction": -1,
+                  "value": -0.00016151759607352335
+                },
+                "history": {
+                  "resolution": 1.0758518253016964e-06,
+                  "resolved_direction": 1,
+                  "value": 2.9455487860485796e-06
+                },
+                "history_breaker": {
+                  "resolution": 3.6859618358360435e-07,
+                  "resolved_direction": 1,
+                  "value": 5.111234733460451e-07
+                },
+                "none": {
+                  "resolution": 6.8141662879063e-06,
+                  "resolved_direction": -1,
+                  "value": -0.15627230982017884
+                }
+              },
+              "half_restoration_margin": 0.07797559896493557,
+              "half_restoration_resolution": 4.610800991273261e-06,
+              "history_effect_with_breaker": {
+                "resolution": 6.657919346692626e-07,
+                "resolved_direction": 1,
+                "value": 0.0001620287195468694
+              },
+              "history_effect_without_breaker": {
+                "resolution": 7.890018113207996e-06,
+                "resolved_direction": 1,
+                "value": 0.1562752553689649
+              },
+              "matlab": {
+                "break_direction": 0,
+                "cue_mean": 0.004215160151326781,
+                "eligible": true,
+                "last_code": 1,
+                "pre_mean": 0.004340729434092442,
+                "resistance": true,
+                "sensitization": false
+              },
+              "negative_response_values": false
+            }
+          }
+        },
+        "trial": 1
+      },
+      "primary_matches_original": true,
+      "refined_matches_original": true,
+      "trial_path": {
+        "first": [
+          "CaPr__down"
+        ],
+        "second": [
+          "CaPr__down",
+          "CaPr__down"
+        ],
+        "third__CaER__down": [
+          "CaPr__down",
+          "CaPr__down",
+          "CaER__down"
+        ],
+        "third__CaER__up": [
+          "CaPr__down",
+          "CaPr__down",
+          "CaER__up"
+        ],
+        "third__Pr__down": [
+          "CaPr__down",
+          "CaPr__down",
+          "Pr__down"
+        ],
+        "third__Pr__up": [
+          "CaPr__down",
+          "CaPr__down",
+          "Pr__up"
+        ]
+      }
+    }
+  },
+  "raw_arrays_reintegrated": false,
+  "selected_cases_passed": 3,
+  "trial_context": {
+    "cases": {
+      "CaM__down--Pr__down": {
+        "controls": [
+          {
+            "role": "breaker_sham",
+            "task": 379,
+            "trial": "third__CaPr__up"
+          }
+        ],
+        "passed": false,
+        "searches": {
+          "primary_search": {
+            "complete": true,
+            "passed": true,
+            "trials": [
+              "first"
+            ],
+            "unresolved": []
+          },
+          "refined_search": {
+            "complete": true,
+            "passed": true,
+            "trials": [
+              "first"
+            ],
+            "unresolved": []
+          }
+        }
+      },
+      "CaM__down--Pr__up": {
+        "controls": [
+          {
+            "role": "breaker_sham",
+            "task": 991,
+            "trial": "third__CaER__up"
+          },
+          {
+            "role": "history_breaker_sham",
+            "task": 919,
+            "trial": "third__CaPr__down"
+          },
+          {
+            "role": "history_breaker_cue",
+            "task": 1435,
+            "trial": "third__CaPr__down"
+          }
+        ],
+        "passed": false,
+        "searches": {
+          "primary_search": {
+            "complete": false,
+            "passed": false,
+            "trials": [
+              "first",
+              "second",
+              "third__CaER__up",
+              "third__CaER__down",
+              "third__CaPr__up",
+              "third__CaPr__down"
+            ],
+            "unresolved": [
+              "third__CaER__up",
+              "third__CaPr__down"
+            ]
+          },
+          "refined_search": {
+            "complete": false,
+            "passed": false,
+            "trials": [
+              "first",
+              "second",
+              "third__CaER__up",
+              "third__CaER__down",
+              "third__CaPr__up",
+              "third__CaPr__down"
+            ],
+            "unresolved": [
+              "third__CaER__up",
+              "third__CaPr__down"
+            ]
+          }
+        }
+      }
+    },
+    "inventory_sha256": "a17f4c58c46e11aa890521874dd2dfb821f40dfacc3446bf0ba695e20afeaa42"
+  },
+  "unique_tasks": {
+    "checkpointed": 285,
+    "pending": 219,
+    "required": 1520,
+    "verified": 1016
+  },
+  "untreated_control": {
+    "checkpointed": 0,
+    "pending": 0,
+    "required": 4,
+    "verified": 4
+  },
+  "update": {
+    "new_outputs": {
+      "1080": {
+        "archive": 17089509468,
+        "archive_sha256": "sha256:3e2842952d3f71549e9afdd1e0e9508240b79d4972524fcae04f42b8ec90287f",
+        "branch": "ad0e16b1ac2dca0dad06ac59b7d04fa142eb3ad8c35d082315ab6e3b617221cd",
+        "checkpoint_sha256": "bcaf6d748a516ae70231251611e8e5ecd191b4dd3915155aeef566342000420a",
+        "job": 154081461611,
+        "label": "taylor128",
+        "previous_job": 136394118808,
+        "run": 49986174703,
+        "samples": 141001,
+        "status": "completed"
+      },
+      "1137": {
+        "archive": 17090609827,
+        "archive_sha256": "sha256:ab283aa054852f4ae760a27c52863b4443bd24de70adf73eb441cec75904cf02",
+        "branch": "b5acde861e845aa8df11eba8dff05402e623b56cb9b00fea4d329e0d230ac97d",
+        "checkpoint_sha256": "cd59732e05b2e3397c1c3cd546ae2ef7042d42287bf0ffdf0c35434233a5245a",
+        "job": 154081461857,
+        "label": "taylor192",
+        "previous_job": 136394138575,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1139": {
+        "archive": 17089878693,
+        "archive_sha256": "sha256:349063e45a8f3d16049ab304a09f9a7b0f72485b3e029ce6cdef507b05ba3eb7",
+        "branch": "b5acde861e845aa8df11eba8dff05402e623b56cb9b00fea4d329e0d230ac97d",
+        "checkpoint_sha256": "eefdd94726324d7f415108b2cf0386571b5ff18161d9934eb9dbecd51205fc52",
+        "job": 154103024351,
+        "label": "mpmath192",
+        "prefix": 213922,
+        "previous_job": 136394140027,
+        "run": 49993004441,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1144": {
+        "archive": 17091187072,
+        "archive_sha256": "sha256:7cb115e4770d46d9938d20c7a5ce6982a6a0ffced40281928ad0c05f99a053f9",
+        "branch": "b725c78bd33e47205ef76f5f03cc5f3069e911bac9228154fa81e5c8886e762a",
+        "checkpoint_sha256": "dfca7249394ed1be866f10a69a8d5f59df1d2ae8b46f27d09c1678092d22257a",
+        "job": 154081463404,
+        "label": "taylor128",
+        "previous_job": 136394141535,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "1146": {
+        "archive": 17095810223,
+        "archive_sha256": "sha256:5eee5a937ce46ad06a4cc437bdc2672cbadeae4b7181d1d860c749958cc58ead",
+        "branch": "b725c78bd33e47205ef76f5f03cc5f3069e911bac9228154fa81e5c8886e762a",
+        "checkpoint_sha256": "99cd49095b3008a1ba43b8916c84223844403d6e2975e4d04c9cf580ae2e4da5",
+        "job": 154081463449,
+        "label": "mpmath128",
+        "previous_job": 136394141790,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "1147": {
+        "archive": 17107581605,
+        "archive_sha256": "sha256:8f3f4141726b8c5a4ef560291c06126ba3194d674a9b6bdfa49fd7ea2dfaf22c",
+        "branch": "b725c78bd33e47205ef76f5f03cc5f3069e911bac9228154fa81e5c8886e762a",
+        "checkpoint_sha256": "890460db76b297285db5deb73068e7acdfbf5d5ce21994c06fe7b710244160f4",
+        "job": 154081463422,
+        "label": "mpmath192",
+        "previous_job": 136394142280,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "1170": {
+        "archive": 17097328758,
+        "archive_sha256": "sha256:dcb348e0d58db0b9c818d265f5797958586d7c1b076be506130b6de4a3271b47",
+        "branch": "bc26481e9bff6eb1024f4bae7c086e0f8f7ee2d64636b1add97050d1aad46991",
+        "checkpoint_sha256": "ea5c2e3c38891826fdd8d0b9ed34ee979938d08b95bb1f3824cd35d4b2c2e43b",
+        "job": 154081463461,
+        "label": "mpmath128",
+        "previous_job": 136394151032,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1181": {
+        "archive": 17098480394,
+        "archive_sha256": "sha256:99cde61d9253eb6f371c41216e0cac927c76b61c0d692a0ab9489bc2b3e938eb",
+        "branch": "beae5e76a4047226c5c975b2cb38b0871535c10328061bb6a0e3b832261352e7",
+        "checkpoint_sha256": "c3a152aee4d701d160ba7e02b33af6a1b800f9a7bcf0d4d503858ddbffff27d5",
+        "job": 154081463527,
+        "label": "taylor192",
+        "previous_job": 136394154846,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1193": {
+        "archive": 17098850645,
+        "archive_sha256": "sha256:656a851b0bd0d0c879a973f91c3ee0ae66fca0f59221e7b7b7b896c9d75bfea8",
+        "branch": "c25af5d1cbb107dee5c19a7836eb6c0384c72bdde6f2dff704ef98a6e55277db",
+        "checkpoint_sha256": "c2cef807f0dad0b49514e4d8369ce1bcb24929a2b9533ca186a4567ff7e2e083",
+        "job": 154081463495,
+        "label": "taylor192",
+        "previous_job": 136394159110,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1195": {
+        "archive": 17089432139,
+        "archive_sha256": "sha256:a255d2b4dfffcf4bcc09b773ebea11c4f78c3ca0b7719f99d7ff59cef7b74010",
+        "branch": "c25af5d1cbb107dee5c19a7836eb6c0384c72bdde6f2dff704ef98a6e55277db",
+        "checkpoint_sha256": "666947e3b6784df34e5fb57c99884faae7f21f88da86eea1b138082bb84a0427",
+        "job": 154103024265,
+        "label": "mpmath192",
+        "prefix": 188050,
+        "previous_job": 136394159972,
+        "run": 49993004441,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1239": {
+        "archive": 17087474751,
+        "archive_sha256": "sha256:0b4484e0d7306a19e0694989c53de9e4b949da615930c21fcfbc36888e317e88",
+        "branch": "c93dd64b6c1487f640b320bbe149a1fe2314c74f788ba6f2f719130279ef5a81",
+        "checkpoint_sha256": "1bcfdc20e5d6fdc087e0594adfc8a172b78ebd26c0cbd44a73f7a0584ded2133",
+        "job": 154103024383,
+        "label": "mpmath192",
+        "prefix": 208250,
+        "previous_job": 136394173405,
+        "run": 49993004441,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "1431": {
+        "archive": 17102965848,
+        "archive_sha256": "sha256:0cc30d6d137fc4b9cb16774bd4031291680e62300e4d6e761be2fbb777b3315d",
+        "branch": "e7337458c3d1389b74c43b5568856c7e8e78b8c8ec95d587e9f2ae019160b8e9",
+        "checkpoint_sha256": "00339ac000eb8bba5361603e5463e3a2aad4f94e81968f219afedc33e4c5fb45",
+        "job": 154081463547,
+        "label": "mpmath192",
+        "previous_job": 136398561274,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "1435": {
+        "archive": 17120160833,
+        "archive_sha256": "sha256:dd50bf1a48c61da7c120a1777e6e74f60a451dbb607af5e4af985b05ef01571e",
+        "branch": "e763fe14a64d7d717c58b128310eb891982bec117b79e07f417129d516bdf643",
+        "checkpoint_sha256": "330ea63df83493c19bf146d605d064b8f42869d84b963bb8b1a493f226ae04fc",
+        "job": 154081463743,
+        "label": "mpmath192",
+        "previous_job": 136398562541,
+        "run": 49986174703,
+        "samples": 189580,
+        "status": "checkpointed"
+      },
+      "253": {
+        "archive": 17085278078,
+        "archive_sha256": "sha256:1811765a4de1de1bb040e84c84bddbe957a1cb9c43959bea14b682e856b9a6de",
+        "branch": "1f0d85dd2f769c6922e3b5df5bbc9862be098a3000962e13931c6f25dd33637a",
+        "checkpoint_sha256": "d7e5bff99e313edfe810763a715edea5bec392bb6a0259402e99ac21dbf04f64",
+        "job": 154081459130,
+        "label": "taylor192",
+        "previous_job": 135867930386,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "254": {
+        "archive": 17089581130,
+        "archive_sha256": "sha256:219cf6fe866a9678c56ee050e256c8b05d9851ef2d9887adb9fb33d21c12cd03",
+        "branch": "1f0d85dd2f769c6922e3b5df5bbc9862be098a3000962e13931c6f25dd33637a",
+        "checkpoint_sha256": "5d40d879b6d4fcc4c56ff22f44ec33546cee9314ef1cbbb3f22e964b8a7afa64",
+        "job": 154081459117,
+        "label": "mpmath128",
+        "previous_job": 135867930662,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "255": {
+        "archive": 17101577186,
+        "archive_sha256": "sha256:f6ddcbe9b626cb220919cc644a166d5ad8f84d71c7dde842879f489be05adc30",
+        "branch": "1f0d85dd2f769c6922e3b5df5bbc9862be098a3000962e13931c6f25dd33637a",
+        "checkpoint_sha256": "bbca2b976cf4d9434fd63cbefeea899f584f1661e5b74cf062320f15d350a887",
+        "job": 154081459137,
+        "label": "mpmath192",
+        "previous_job": 135867931277,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "369": {
+        "archive": 17086180543,
+        "archive_sha256": "sha256:9a7a55d497a42aec78d3aca5401c5de9025e823a3a896ad6c70ec8654ad30f4d",
+        "branch": "324c0237bb75b818ced58352218494f2167533e76265083e659a111568629163",
+        "checkpoint_sha256": "8f7444327d047fbffc8d3916d91c33fd33778d88fb9388cc59d26a2ac43a7253",
+        "job": 154081459132,
+        "label": "taylor192",
+        "previous_job": 135896448940,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "376": {
+        "archive": 17085951085,
+        "archive_sha256": "sha256:ee4e8590c037540361cad2f8fc09b734cf87ab0acee7f0ae416c6772074d4772",
+        "branch": "33a4cf194046c3c45f4b623f0cf0314756df2500e50ff500cbaa91140fdf1613",
+        "checkpoint_sha256": "1aeca839ee69c3e1e595a6612ccb78a34dd4862d40f97705c10c27f25a91bffe",
+        "job": 154081459143,
+        "label": "taylor128",
+        "previous_job": 135896451062,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "379": {
+        "archive": 17102396753,
+        "archive_sha256": "sha256:d154830fb6c207f51b64df77caa705f20592a24b003df7eca424b7cdf6582ad5",
+        "branch": "33a4cf194046c3c45f4b623f0cf0314756df2500e50ff500cbaa91140fdf1613",
+        "checkpoint_sha256": "e58735e84725187ed11f3d45fdd181cefb0e04d2e79321215d1cc033fbd34d55",
+        "job": 154081459140,
+        "label": "mpmath192",
+        "previous_job": 135896451837,
+        "run": 49986174703,
+        "samples": 198667,
+        "status": "checkpointed"
+      },
+      "386": {
+        "archive": 17084819979,
+        "archive_sha256": "sha256:a2458f5cb734d15bee77da19c012efd43fa91a7a62fcf55f3193e7895473a8f4",
+        "branch": "33b5bd5e68defb353fc72745c524a3ff107a67e1ef55d02e0f16279559d56559",
+        "checkpoint_sha256": "abf3e99dfbe1f504817df4945a0cd851bb10ea06f2c78779b5e6c47e9d007bd3",
+        "job": 154081459083,
+        "label": "mpmath128",
+        "previous_job": 135896453897,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "471": {
+        "archive": 17090393201,
+        "archive_sha256": "sha256:4c0f4984baad6ec1091b1acfa2108e1ddc5a091d215334ee0fd67064dfb04b76",
+        "branch": "46697db5bf2dcc4803e64a4fa25ecad5e13392d55dfb00f309bbed09a1354301",
+        "checkpoint_sha256": "1fa5d88b7d4e8ce12573b9adcafad09ff9fd62e8f38ec79c99967c222992dc37",
+        "job": 154102815887,
+        "label": "mpmath192",
+        "prefix": 173074,
+        "previous_job": 135896476865,
+        "run": 49992931721,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "472": {
+        "archive": 17085558406,
+        "archive_sha256": "sha256:a37d8ecdbf60b14acb72cbac40e02780d59cd3bd1cdf357242957dc747ecfc94",
+        "branch": "472a5bef5700904a4966c1d14ec043e54faa67b812f4a345c84b52d5487a5d7b",
+        "checkpoint_sha256": "180b877866fe54261819c97648ad5d992cd87c7aef2fa414ff55453bdfe90caa",
+        "job": 154081459076,
+        "label": "taylor128",
+        "previous_job": 135896477074,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "475": {
+        "archive": 17091530528,
+        "archive_sha256": "sha256:fa3e0028d982b0c043e52e02cabd9bb529c2df665622b769863ea8c26fd599d2",
+        "branch": "472a5bef5700904a4966c1d14ec043e54faa67b812f4a345c84b52d5487a5d7b",
+        "checkpoint_sha256": "4fded1ea6b74959c3d2cfc7105f5ea711c26bb14de6b16f79e5195a8fb497c4e",
+        "job": 154102815790,
+        "label": "mpmath192",
+        "prefix": 186550,
+        "previous_job": 135896477426,
+        "run": 49992931721,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "479": {
+        "archive": 17088502007,
+        "archive_sha256": "sha256:734113db438558afeefb72c93d36c7d78dc24eb68ae911ed1e3b228b26cf3dc2",
+        "branch": "4789c3ae41ab586f214547123f8a524734a8598dfa90b84f69b3d06d6557d0e1",
+        "checkpoint_sha256": "938f2b1206e587bacd7e15b92c6dc58e16a01132e6b954dc13271be84cee9b8f",
+        "job": 154102815854,
+        "label": "mpmath192",
+        "prefix": 219405,
+        "previous_job": 135896479402,
+        "run": 49992931721,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "481": {
+        "archive": 17084868483,
+        "archive_sha256": "sha256:9d21ef9d659d5d1a6f79c6d58243233f3ce29a0f04108e2cf5ce0efbfb3b0836",
+        "branch": "48df13eca66e3fffb080cc57f7699e91176d3cfb9ddb9046564fe70e1d635502",
+        "checkpoint_sha256": "882f3cc751abd46c83a722fba602081b15af40a14a6a2458d62c57dbd75fed10",
+        "job": 154081459116,
+        "label": "taylor192",
+        "previous_job": 135896479800,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "586": {
+        "archive": 17087542170,
+        "archive_sha256": "sha256:5dda22ea56cbd07bafda3ba6e4b55db98e86e4ee31eaa76b3e9171a513833d79",
+        "branch": "5c07e203734aacf5f2b7ceed440f34fb7e33823e3ae28f54680a72a7f87f6adf",
+        "checkpoint_sha256": "5296df5a8a6bc032117cf9f28ace93cf36756978bd9b0dce96245b67fbd624b7",
+        "job": 154081459209,
+        "label": "mpmath128",
+        "previous_job": 136354830547,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "631": {
+        "archive": 17089224837,
+        "archive_sha256": "sha256:7d3b2813b609353789dcc6567ecd7bc28fb67e3630299a6dd5d7d67cd7ce9006",
+        "branch": "62645f8b86b3d1e4f07a040a1863339fa361dc378267825f28a49efb30d8a7b6",
+        "checkpoint_sha256": "c70f3bb325a82099d442e0ff2130d7923e82eb8e77fae2a42d2156d9c6943db2",
+        "job": 154081459186,
+        "label": "mpmath192",
+        "previous_job": 136354844399,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "695": {
+        "archive": 17095505957,
+        "archive_sha256": "sha256:6e5e9752b0769eb057f4a24e399c5bd5b8011ce85b02ce1d67d00315e4e8ee0d",
+        "branch": "6ee11cbdf7517e9d00cf106ede14df6b3a0a5ca4f7881cec169709897b547c2d",
+        "checkpoint_sha256": "661ff3facbdf5d1a4fc10b3444accfb3330a0451f0da243a5a7ee945a0886e11",
+        "job": 154103775754,
+        "label": "mpmath192",
+        "prefix": 196275,
+        "previous_job": 136354864083,
+        "run": 49992974878,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "704": {
+        "archive": 17085831744,
+        "archive_sha256": "sha256:4a3b953d02bdde2e1b9a02baca6e93f2f23dda06668eb4873d35ffc26bd84d59",
+        "branch": "6fe8277b488d2d201b1b01aba0e553dd166a43420b80081e7d5b9bd2a26118ff",
+        "checkpoint_sha256": "f7d956ea5e87a23fd06ede547963bae99ae82da168f6a57046ab0faa4d001a92",
+        "job": 154081459153,
+        "label": "taylor128",
+        "previous_job": 136354867313,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "744": {
+        "archive": 17085322747,
+        "archive_sha256": "sha256:271bfb7901be037eaefcd286632cfa059add92cdabdfa8f27e465863be5ecd5e",
+        "branch": "7477e68453760de57f5e851405142587b0744edb013fef62ca906a0addd31ad9",
+        "checkpoint_sha256": "941d0e0407d76edb222a1fbb341bb293d3a50952e7174d0d0086f1f6eca06acb",
+        "job": 154081459124,
+        "label": "taylor128",
+        "previous_job": 136354880111,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "745": {
+        "archive": 17086375785,
+        "archive_sha256": "sha256:673c23890b543f0fab36e622e6946f4bf5a800b8f70820d111064894acff0232",
+        "branch": "7477e68453760de57f5e851405142587b0744edb013fef62ca906a0addd31ad9",
+        "checkpoint_sha256": "e1a7ef39dba78769369c46a0b6bd78acf23b51ef2ba2d77695f0bfc01ae21f7f",
+        "job": 154081459142,
+        "label": "taylor192",
+        "previous_job": 136354880472,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "746": {
+        "archive": 17089745237,
+        "archive_sha256": "sha256:0f518176037da602e3670d0266312c0c8afc0a0f4a8fe641f16cf997720399fc",
+        "branch": "7477e68453760de57f5e851405142587b0744edb013fef62ca906a0addd31ad9",
+        "checkpoint_sha256": "3601cbafece3891fcc3e25fc1966995f5a42232e98d359889a7dde8f70a8bdaa",
+        "job": 154081459072,
+        "label": "mpmath128",
+        "previous_job": 136354880866,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "747": {
+        "archive": 17100145161,
+        "archive_sha256": "sha256:9b0419da8fe344b138dae360c506ca72772537336fe537521bf22cb94867bc5a",
+        "branch": "7477e68453760de57f5e851405142587b0744edb013fef62ca906a0addd31ad9",
+        "checkpoint_sha256": "0c75ca3e5947b5cf87e0beac6e57b2c61c54b43e8670d94b39e04723519de913",
+        "job": 154081459205,
+        "label": "mpmath192",
+        "previous_job": 136354880870,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "752": {
+        "archive": 17087255237,
+        "archive_sha256": "sha256:920b4b8bb96cc6d89fabb2334980a05c9a1c69f762a057cce1175e0fc830b7b2",
+        "branch": "77ca4e5dc21761b1a76be3e6998499baf5b446e61846fde097dfdfe355588d32",
+        "checkpoint_sha256": "d4368befd53c30de222e4440c391c277a5cb7716ffc5c90f63bdb3f09fa86416",
+        "job": 154081459259,
+        "label": "taylor128",
+        "previous_job": 136354882548,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "763": {
+        "archive": 17091701888,
+        "archive_sha256": "sha256:c8fd416e428d24331a418c1461662525eb2138566bf0163aeae64719f855b874",
+        "branch": "790d4794deaa8e0697e4830d38840465d2e72d9d8fd9b625524d8800fdd5aca8",
+        "checkpoint_sha256": "f6abb65be7fe9ce4e8dc5a9f7ca8b90292d3031d821d32bc6cb9b874e98821fe",
+        "job": 154103775773,
+        "label": "mpmath192",
+        "prefix": 201130,
+        "previous_job": 136354885632,
+        "run": 49992974878,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "851": {
+        "archive": 17088128750,
+        "archive_sha256": "sha256:e5ae1b64940b5d2a792e9f4d39e3c35ba4c37becd323c7e1d63337c83ac6d0f0",
+        "branch": "87d2f6ee9f2d33c04c5f6f5a7f1e004867a0f18fed6418f94837e43ecf70a771",
+        "checkpoint_sha256": "4d6137225242d1a1067f299b5ad86ec6612acf1f0e2b73f4581e1484acc8b6cc",
+        "job": 154103349314,
+        "label": "mpmath192",
+        "prefix": 208250,
+        "previous_job": 136355831552,
+        "run": 49992989410,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "916": {
+        "archive": 17086302802,
+        "archive_sha256": "sha256:a3ff33af5c44d91bc02a70464a4b7a937aa95e790320021785b08ba49e5dab6d",
+        "branch": "941c1fc677cd4dad59d4be00ec585cd37badf1348b1ca950fd02af1bb9d2b23b",
+        "checkpoint_sha256": "55284f35ec9e1fa883cb6d105d0afdc71390f4395016445462ef7adc0fc2096c",
+        "job": 154081459158,
+        "label": "taylor128",
+        "previous_job": 136355855364,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "919": {
+        "archive": 17103937248,
+        "archive_sha256": "sha256:6d0349f9bd2a66db0d9f7c16b1cdada5be93b5baedb0c223baefacfd9af0e243",
+        "branch": "941c1fc677cd4dad59d4be00ec585cd37badf1348b1ca950fd02af1bb9d2b23b",
+        "checkpoint_sha256": "4b868f9f330d80088657e7d3843c04ddcb8465dbf306f4bc9721f430c578404e",
+        "job": 154081461453,
+        "label": "mpmath192",
+        "previous_job": 136355856185,
+        "run": 49986174703,
+        "samples": 190870,
+        "status": "checkpointed"
+      },
+      "952": {
+        "archive": 17087991115,
+        "archive_sha256": "sha256:7c5e0d1d176c52a7518f3c0d479924343177de45fb0a2a28c0ad802787a27251",
+        "branch": "97a577f2dd1a7dfcc9acb40e7edaca66c07a3f16ba2f1aa207cf6e01e93dc8a5",
+        "checkpoint_sha256": "ce62473b4aca6e75e28681beead1a3ffddf9aa8737d8a6fbfd38341b463fd7ec",
+        "job": 154081461558,
+        "label": "taylor128",
+        "previous_job": 136355867734,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "957": {
+        "archive": 17087932337,
+        "archive_sha256": "sha256:4ec43ffa8155b95350580ac37d7a3b4b62f60eee72f35ed116de5ab9752759a3",
+        "branch": "980a3a975c1b28b301b7459a67bcd04b92eeffc07a1b07a7692db8f8e73ef3cb",
+        "checkpoint_sha256": "e2e33d657a3a359e65fdeced634d61e2d9021dbc0ec875baf062073f32c953e2",
+        "job": 154081461526,
+        "label": "taylor192",
+        "previous_job": 136355868916,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "959": {
+        "archive": 17090953087,
+        "archive_sha256": "sha256:cf96773af0cb398450853263dc1c3b212c91da1c2e1e44ecac4bf1a7ac3303ea",
+        "branch": "980a3a975c1b28b301b7459a67bcd04b92eeffc07a1b07a7692db8f8e73ef3cb",
+        "checkpoint_sha256": "2095ac321d58387731786fc97e7b1e2a4b54b477c369c7c04a1f6697720fc70b",
+        "job": 154103349295,
+        "label": "mpmath192",
+        "prefix": 207142,
+        "previous_job": 136355869340,
+        "run": 49992989410,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "989": {
+        "archive": 17087654755,
+        "archive_sha256": "sha256:43385c858040ca5bcf9357883c60e5b2d77800107459ea7b689f16d26c6b56a1",
+        "branch": "9d78d165d351f12a791d6ba38c4dee0a4f941a56da33df4f47615d322c5e7b23",
+        "checkpoint_sha256": "99add191a04822eec2a77a17300c34cc4dfdcb2bf3e46bc38e866660a4a42797",
+        "job": 154081461468,
+        "label": "taylor192",
+        "previous_job": 136355879262,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "990": {
+        "archive": 17095230586,
+        "archive_sha256": "sha256:90f1937c072995bcad0ce4e22e0316d0a810f1f64ffee772d6d1bd03deaa861d",
+        "branch": "9d78d165d351f12a791d6ba38c4dee0a4f941a56da33df4f47615d322c5e7b23",
+        "checkpoint_sha256": "b746b39c8faea9a4d38a5a46b24e608e638dddd66b8649b44c07851414ab7be3",
+        "job": 154081461501,
+        "label": "mpmath128",
+        "previous_job": 136355880763,
+        "run": 49986174703,
+        "samples": 221001,
+        "status": "completed"
+      },
+      "991": {
+        "archive": 17106801624,
+        "archive_sha256": "sha256:5cedfc5e1c33251bb09442410cc933b0b7c2d6a9cb12dbd03c7528307e668cb5",
+        "branch": "9d78d165d351f12a791d6ba38c4dee0a4f941a56da33df4f47615d322c5e7b23",
+        "checkpoint_sha256": "1aba90d558da6b988e09d4847a0f7087765d8a4de413ffd4318916852f5adc95",
+        "job": 154081461602,
+        "label": "mpmath192",
+        "previous_job": 136355879617,
+        "run": 49986174703,
+        "samples": 193383,
+        "status": "checkpointed"
+      },
+      "996": {
+        "archive": 17089856262,
+        "archive_sha256": "sha256:19b1d3261b721547049d7a24ee5a14ca6ab70299aff57f3257baa7a70425f7d7",
+        "branch": "9de822d299b3af2365a861c73639bac0e20983e91583911f4515fa95fc1c56c9",
+        "checkpoint_sha256": "a426255b0266d5c353c3e488c04e7bebbb3f0eb057071703065dc857c90b8bde",
+        "job": 154081461509,
+        "label": "taylor128",
+        "previous_job": 136355881447,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      },
+      "999": {
+        "archive": 17098995210,
+        "archive_sha256": "sha256:c9d07573974d4f0557dd89ad16460555990cea5a03cdbb4b7c05df0674fe3261",
+        "branch": "9de822d299b3af2365a861c73639bac0e20983e91583911f4515fa95fc1c56c9",
+        "checkpoint_sha256": "84b86e2cb8fc5bbe531875d0e4d4b641388f8ca8910302f7cba485d2323f290c",
+        "job": 154081461448,
+        "label": "mpmath192",
+        "previous_job": 136355883126,
+        "run": 49986174703,
+        "samples": 181001,
+        "status": "completed"
+      }
+    },
+    "outcomes": {
+      "checkpointed": 4,
+      "completed": 42
+    },
+    "preserved_arrays": 974,
+    "preserved_samples": 2002048,
+    "previous_collection": "f999e60810874983d1cd4924d667197a0445cb98feb823a1963fb1ab06ee9ce4"
+  }
+}
